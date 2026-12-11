@@ -1,0 +1,2 @@
+/home/user/work/shepkin/artifacts/lab03/ordinary:    ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=294b6c46a2db7877394b4a1908e8070ce1c15c2c, for GNU/Linux 3.2.0, with debug_info, not stripped
+/home/user/work/shepkin/artifacts/lab03/full-static: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=bc8092fffd92b36f99aa9235e28de44e5d52e4e8, for GNU/Linux 3.2.0, with debug_info, not stripped

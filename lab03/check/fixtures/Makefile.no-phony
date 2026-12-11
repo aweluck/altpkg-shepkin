@@ -1,0 +1,20 @@
+CC = gcc
+CFLAGS = -Wall
+LDLIBS =
+OBJECTS = main.o print.o counter.o
+
+shepkin: $(OBJECTS)
+	$(CC) $(LDFLAGS) -o $@ $^ $(LDLIBS)
+
+%.o: %.c
+	$(CC) $(CPPFLAGS) $(CFLAGS) -c $< -o $@
+
+$(OBJECTS): project.h
+
+.PHONY: distclean
+clean:
+	$(RM) $(OBJECTS)
+
+distclean: clean
+	$(RM) shepkin
+

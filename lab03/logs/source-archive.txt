@@ -1,0 +1,6 @@
+multifile-shepkin-1.0/
+multifile-shepkin-1.0/counter.c
+multifile-shepkin-1.0/Makefile
+multifile-shepkin-1.0/main.c
+multifile-shepkin-1.0/print.c
+multifile-shepkin-1.0/project.h

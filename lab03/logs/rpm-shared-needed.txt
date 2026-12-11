@@ -1,0 +1,2 @@
+ 0x0000000000000001 (NEEDED)             Shared library: [libshepkin.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]

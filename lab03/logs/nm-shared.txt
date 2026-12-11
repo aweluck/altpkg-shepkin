@@ -1,0 +1,10 @@
+                 w _ITM_deregisterTMCloneTable
+                 w _ITM_registerTMCloneTable
+                 w __cxa_finalize@GLIBC_2.2.5
+                 w __gmon_start__
+0000000000004014 B counter
+                 U fprintf@GLIBC_2.2.5
+0000000000001119 T print_argument
+0000000000001160 T print_help
+                 U printf@GLIBC_2.2.5
+                 U stderr@GLIBC_2.2.5

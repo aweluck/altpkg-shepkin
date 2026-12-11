@@ -1,0 +1,37 @@
+
+File: main.o
+
+Symbol table '.symtab' contains 9 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS main.c
+     2: 0000000000000000     0 SECTION LOCAL  DEFAULT    1 .text
+     3: 0000000000000000     0 SECTION LOCAL  DEFAULT    5 .rodata
+     4: 0000000000000000   132 FUNC    GLOBAL DEFAULT    1 main
+     5: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND print_help
+     6: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND counter
+     7: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND puts
+     8: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND print_argument
+
+File: print.o
+
+Symbol table '.symtab' contains 10 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS print.c
+     2: 0000000000000000     0 SECTION LOCAL  DEFAULT    1 .text
+     3: 0000000000000000     0 SECTION LOCAL  DEFAULT    5 .rodata
+     4: 0000000000000000    62 FUNC    GLOBAL DEFAULT    1 print_argument
+     5: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND counter
+     6: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND printf
+     7: 000000000000003e    44 FUNC    GLOBAL DEFAULT    1 print_help
+     8: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND stderr
+     9: 0000000000000000     0 NOTYPE  GLOBAL DEFAULT  UND fprintf
+
+File: counter.o
+
+Symbol table '.symtab' contains 3 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS counter.c
+     2: 0000000000000000     4 OBJECT  GLOBAL DEFAULT    3 counter

@@ -1,0 +1,7 @@
+ar rvU libshepkin.a print.o
+ar: creating libshepkin.a
+a - print.o
+ar rvU libshepkin.a counter.o
+a - counter.o
+ranlib libshepkin.a
+gcc  -o shepkin-static main.o -L. -l:libshepkin.a 

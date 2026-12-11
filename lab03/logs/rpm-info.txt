@@ -1,0 +1,19 @@
+Name        : multifile-shepkin
+Version     : 1.0
+Release     : alt1
+Architecture: x86_64
+Install Date: (not installed)
+Group       : Development/Other
+Size        : 43704
+License     : MIT
+Signature   : (none)
+Source RPM  : multifile-shepkin-1.0-alt1.src.rpm
+Build Date  : Fri Dec 11 14:56:49 2026
+Build Host  : user.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Shepkin V.A. <shepkin@altlinux.org>
+Vendor      : ALT Linux Team
+Summary     : Multifile C example with static and shared variants
+Description :
+Two builds of the same command-line example demonstrate linking
+against a project archive and against a shared project library.

@@ -1,0 +1,2 @@
+libshepkin.so()(64bit) = set:fdpWnUM0
+multifile-shepkin = 1.0-alt1

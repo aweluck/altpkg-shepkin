@@ -1,0 +1,3 @@
+   36 logs/nm-ordinary.txt
+ 1934 logs/nm-full-static.txt
+ 1970 total

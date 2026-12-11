@@ -1,0 +1,6 @@
+/usr/src/RPM/RPMS/x86_64/multifile-shepkin-1.0-alt1.x86_64.rpm: signature not found
+sisyphus_check: check-gpg ERROR: package signatures violation
+/usr/src/RPM/RPMS/x86_64/multifile-shepkin-debuginfo-1.0-alt1.x86_64.rpm: signature not found
+sisyphus_check: check-gpg ERROR: package signatures violation
+/usr/src/RPM/SRPMS/multifile-shepkin-1.0-alt1.src.rpm: signature not found
+sisyphus_check: check-gpg ERROR: package signatures violation

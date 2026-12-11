@@ -1,0 +1,8 @@
+CC = gcc
+CFLAGS = -Wall
+LDLIBS =
+OBJECTS = main.o print.o counter.o
+
+shepkin: $(OBJECTS)
+	$(CC) $(LDFLAGS) -o $@ $^ $(LDLIBS)
+

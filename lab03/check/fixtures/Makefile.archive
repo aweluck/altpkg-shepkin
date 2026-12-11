@@ -1,0 +1,22 @@
+CC = gcc
+CFLAGS = -Wall
+ARFLAGS = rvU
+LDLIBS =
+OBJECTS = main.o print.o counter.o
+
+shepkin: $(OBJECTS)
+	$(CC) $(LDFLAGS) -o $@ $^ $(LDLIBS)
+
+%.o: %.c
+	$(CC) $(CPPFLAGS) $(CFLAGS) -c $< -o $@
+
+$(OBJECTS): project.h
+
+.SECONDARY: print.o counter.o
+.NOTPARALLEL: libshepkin.a
+libshepkin.a: libshepkin.a(print.o) libshepkin.a(counter.o)
+	ranlib $@
+
+shepkin-static: main.o libshepkin.a
+	$(CC) $(LDFLAGS) -o $@ $< -L. -l:libshepkin.a $(LDLIBS)
+

@@ -1,0 +1,111 @@
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.GAX1Gl
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf multifile-shepkin-1.0
++ echo 'Source #0 (multifile-shepkin-1.0.tar.gz):'
+Source #0 (multifile-shepkin-1.0.tar.gz):
++ /usr/bin/gzip -dc /usr/src/RPM/SOURCES/multifile-shepkin-1.0.tar.gz
++ /bin/tar -xf -
++ cd multifile-shepkin-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpmb-tmp.YBDjLc
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd multifile-shepkin-1.0
++ make -j2 'CFLAGS=-pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+gcc  -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -c main.c -o main.o
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+gcc  -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -c print.c -o print.o
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+ar: creating libshepkin.a
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+ar rvU libshepkin.a print.o
+a - print.o
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+gcc  -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -c counter.c -o counter.o
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+gcc  -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -fPIC -c print.c -o print.pic.o
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+gcc  -pipe -frecord-gcc-switches -Wall -g -O2 -flto=auto -fPIC -c counter.c -o counter.pic.o
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+ar rvU libshepkin.a counter.o
+a - counter.o
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+gcc  -o shepkin main.o print.o counter.o 
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+gcc  -shared -Wl,-soname,libshepkin.so -o libshepkin.so print.pic.o counter.pic.o 
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+gcc  -o shepkin-shared main.o -L. -lshepkin 
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+make: Entering directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
+gcc  -o shepkin-static main.o -L. -l:libshepkin.a 
+make: Leaving directory '/usr/src/RPM/BUILD/multifile-shepkin-1.0'
++ exit 0
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.MPtYbd
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/multifile-shepkin-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/multifile-shepkin-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/bin:/bin:/usr/local/bin
++ cd multifile-shepkin-1.0
++ install -Dpm0755 shepkin-static /usr/src/tmp/multifile-shepkin-buildroot/usr/bin/shepkin-static
++ install -Dpm0755 shepkin-shared /usr/src/tmp/multifile-shepkin-buildroot/usr/bin/shepkin-shared
++ install -Dpm0755 libshepkin.so /usr/src/tmp/multifile-shepkin-buildroot/usr/lib64/libshepkin.so
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/multifile-shepkin-buildroot (auto)
+mode of './usr/lib64/libshepkin.so' changed from 0755 (rwxr-xr-x) to 0644 (rw-r--r--)
+Verifying and fixing files in /usr/src/tmp/multifile-shepkin-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/multifile-shepkin-buildroot/ (default)
+Compressing files in /usr/src/tmp/multifile-shepkin-buildroot (auto)
+Adjusting library links in /usr/src/tmp/multifile-shepkin-buildroot
+./usr/lib64: (from <cmdline>:0)
+	libshepkin.so -> libshepkin.so
+Verifying ELF objects in /usr/src/tmp/multifile-shepkin-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/multifile-shepkin-buildroot
+Executing(%check): /bin/sh -e /usr/src/tmp/rpmb-tmp.w0SkDb
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd multifile-shepkin-1.0
++ make -j2 test-built
++ exit 0
+Processing files: multifile-shepkin-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.IjuAtG
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+lib.prov: /usr/src/tmp/multifile-shepkin-buildroot/usr/lib64/libshepkin.so: 3 symbols, 12 bpp
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.DjJZVN
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+Provides: libshepkin.so()(64bit) = set:fdpWnUM0
+Requires: /lib64/ld-linux-x86-64.so.2, libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.3.4)(64bit), libc.so.6(GLIBC_2.34)(64bit), rtld(GNU_HASH)
+Finding debuginfo files (using /usr/lib/rpm/find-debuginfo-files)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.c17T2o
+Creating multifile-shepkin-debuginfo package
+Processing files: multifile-shepkin-debuginfo-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.vZI9E0
+find-provides: running scripts (debuginfo)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.C4wt47
+find-requires: running scripts (debuginfo)
+Provides: debug64(libshepkin.so)
+Requires: multifile-shepkin = 1.0-alt1, /usr/lib/debug/lib64/ld-linux-x86-64.so.2.debug, debug64(libc.so.6)
+Wrote: /usr/src/RPM/SRPMS/multifile-shepkin-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/multifile-shepkin-1.0-alt1.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/multifile-shepkin-debuginfo-1.0-alt1.x86_64.rpm (w2.lzdio)

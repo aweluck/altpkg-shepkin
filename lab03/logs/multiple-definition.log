@@ -1,0 +1,5 @@
+ld: /tmp/.private/user/ccFbCUQp.o: in function `print_help':
+print.c:(.text+0x0): multiple definition of `print_help'; /tmp/.private/user/ccRYMg8m.o:main.c:(.text+0x0): first defined here
+ld: /tmp/.private/user/ccoEz2eh.o: in function `print_help':
+counter.c:(.text+0x0): multiple definition of `print_help'; /tmp/.private/user/ccRYMg8m.o:main.c:(.text+0x0): first defined here
+collect2: error: ld returned 1 exit status

@@ -1,0 +1,3 @@
+/usr/bin/shepkin-shared
+/usr/bin/shepkin-static
+/usr/lib64/libshepkin.so

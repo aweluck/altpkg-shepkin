@@ -1,0 +1,5 @@
+Dir::Etc::sourcelist "@SOURCES@";
+Dir::Etc::sourceparts "/var/empty";
+Acquire::Retries "1";
+Acquire::http::Timeout "25";
+

@@ -1,0 +1,10 @@
+gcc  -Wall -c main.c -o main.o
+ar rvU libshepkin.a print.o
+ar: creating libshepkin.a
+a - print.o
+gcc  -shared -Wl,-soname,libshepkin.so -o libshepkin.so print.pic.o counter.pic.o 
+gcc  -o shepkin main.o print.o counter.o 
+ar rvU libshepkin.a counter.o
+a - counter.o
+gcc  -o shepkin-shared main.o -L. -lshepkin 
+gcc  -o shepkin-static main.o -L. -l:libshepkin.a 

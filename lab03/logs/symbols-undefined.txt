@@ -1,0 +1,7 @@
+counter
+fprintf
+print_argument
+print_help
+printf
+puts
+stderr

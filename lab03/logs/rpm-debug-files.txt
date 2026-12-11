@@ -1,0 +1,17 @@
+/usr/lib/debug/.build-id/9c
+/usr/lib/debug/.build-id/9c/e2e1fce0db8fa8e3e5ad749c923ce5573c2203
+/usr/lib/debug/.build-id/9c/e2e1fce0db8fa8e3e5ad749c923ce5573c2203.debug
+/usr/lib/debug/.build-id/b2
+/usr/lib/debug/.build-id/b2/3f2027137efccd2e19f59c1cceca5fbb5920b6
+/usr/lib/debug/.build-id/b2/3f2027137efccd2e19f59c1cceca5fbb5920b6.debug
+/usr/lib/debug/.build-id/ea
+/usr/lib/debug/.build-id/ea/81e0c91fd9ac375a9d4b68deeeabe664cd2345
+/usr/lib/debug/.build-id/ea/81e0c91fd9ac375a9d4b68deeeabe664cd2345.debug
+/usr/lib/debug/usr/bin/shepkin-shared.debug
+/usr/lib/debug/usr/bin/shepkin-static.debug
+/usr/lib/debug/usr/lib64/libshepkin.so.debug
+/usr/src/debug/multifile-shepkin-1.0
+/usr/src/debug/multifile-shepkin-1.0/counter.c
+/usr/src/debug/multifile-shepkin-1.0/main.c
+/usr/src/debug/multifile-shepkin-1.0/print.c
+/usr/src/debug/multifile-shepkin-1.0/project.h

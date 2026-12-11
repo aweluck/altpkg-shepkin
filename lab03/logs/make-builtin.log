@@ -1,0 +1,4 @@
+gcc -Wall   -c -o main.o main.c
+gcc -Wall   -c -o print.o print.c
+gcc -Wall   -c -o counter.o counter.c
+gcc  -o shepkin main.o print.o counter.o 

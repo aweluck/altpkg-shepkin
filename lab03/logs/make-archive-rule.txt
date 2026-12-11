@@ -1,0 +1,11 @@
+ARFLAGS = rvU
+# default
+AS = as
+# environment
+LC_ALL = C
+--
+(%): %
+#  recipe to execute (built-in):
+	$(AR) $(ARFLAGS) $@ $<
+
+%.out: %

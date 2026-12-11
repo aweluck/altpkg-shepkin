@@ -1,0 +1,29 @@
+PASS 1: one-command build
+PASS 1: help on stderr
+PASS 1: independent argument output and five lines
+PASS 1: preprocessed declaration
+PASS 1: three relocatable objects
+PASS 1: compiler, assembler and linker trace
+PASS 1: repeated definition and restoration
+PASS 2: one counter definition and two references
+PASS 2: libc present, dependencies resolved
+PASS 2: external symbols from libc
+PASS 3: explicit rules
+PASS 3: equivalent pattern rule
+PASS 3: builtin rule
+PASS 3: selective rebuild, exactly two commands
+PASS 3: header dependency
+PASS 3: command-line CFLAGS
+PASS 3: .PHONY with a conflicting file
+PASS 4: project archive and retained objects
+PASS 4: identical normal and archive-based output
+PASS 5: link failure without PIC
+PASS 5: PIC library exports
+PASS 5: loader error without local path
+PASS 5: resolved loading and matching output
+PASS 6: three programs, nine outputs, expected results
+PASS 6: changed variant causes actual mismatch
+PASS 6: rebuild and restore tests
+PASS 6: complete cleanup
+PASS 7: source archive layout
+Hasher: /home/user/.tmp/.private/shepkin-lab03-check-static.MWqJWD /home/user/.tmp/.private/shepkin-lab03-check-rpm.rgIyiK

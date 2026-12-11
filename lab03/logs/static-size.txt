@@ -1,0 +1,2 @@
+/home/user/work/shepkin/artifacts/lab03/ordinary 18784
+/home/user/work/shepkin/artifacts/lab03/full-static 3048088

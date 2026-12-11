@@ -1,0 +1,6 @@
+                 U counter
+                 U fprintf
+0000000000000000 T print_argument
+                 U printf
+000000000000003e T print_help
+                 U stderr
