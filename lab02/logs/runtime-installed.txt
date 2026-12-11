@@ -1,0 +1,2 @@
+show-shepkin-1.0-alt1.x86_64
+libncurses6-6.5.20250705-alt1.x86_64

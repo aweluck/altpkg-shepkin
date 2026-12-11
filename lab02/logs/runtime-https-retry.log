@@ -1,0 +1,7 @@
+W: Release files for some repositories could not be retrieved or authenticated. Such repositories are being ignored.
+E: Failed to fetch https://ftp.altlinux.org/pub/distributions/ALTLinux/p11/branch/x86_64/base/release  Could not handshake: The TLS connection was non-properly terminated.
+E: Some index files failed to download. They have been ignored, or old ones used instead.
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object
+E: Tried to dequeue a fetching object

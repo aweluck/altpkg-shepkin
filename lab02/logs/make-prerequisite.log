@@ -1,0 +1,2 @@
+gcc  -O2 -g -Wall -Wextra -c -o Show.o Show.c
+make: *** No rule to make target 'missing-input.file', needed by 'Show'.  Stop.

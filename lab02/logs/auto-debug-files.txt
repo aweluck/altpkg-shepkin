@@ -1,0 +1,6 @@
+/usr/lib/debug/.build-id/35
+/usr/lib/debug/.build-id/35/0149e849af8250b9657e6cc557c39b2009774b
+/usr/lib/debug/.build-id/35/0149e849af8250b9657e6cc557c39b2009774b.debug
+/usr/lib/debug/usr/bin/Show.debug
+/usr/src/debug/show-shepkin-1.0
+/usr/src/debug/show-shepkin-1.0/Show.c

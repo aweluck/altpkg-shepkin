@@ -1,0 +1,3 @@
+/usr/src/in/srpm/show-shepkin-1.0-alt1.src.rpm: wrong PACKAGER: Automated package hasher <hasher@localhost>
+sisyphus_check: check-packager ERROR: packager name violation
+hsh-rebuild: show-shepkin-1.0-alt1.src.rpm: sisyphus_check failed.

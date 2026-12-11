@@ -1,0 +1,2 @@
+error: Failed dependencies:
+	libncurses.so.6()(64bit) >= set:mi6NHG6g0s3RqjjBDzrQUglOP21pZa1XI2 is needed by show-shepkin-1.0-alt1.x86_64

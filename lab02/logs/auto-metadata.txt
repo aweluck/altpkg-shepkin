@@ -1,0 +1,54 @@
+Name        : show-shepkin
+Version     : 1.0
+Release     : alt1
+Architecture: x86_64
+Install Date: (not installed)
+Group       : Text tools
+Size        : 14600
+License     : MIT
+Signature   : (none)
+Source RPM  : show-shepkin-1.0-alt1.src.rpm
+Build Date  : Пт 11 дек 2026 11:25:56
+Build Host  : user.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Shepkin V.A. <shepkin@altlinux.org>
+Vendor      : ALT Linux Team
+Summary     : A simple terminal text pager
+Description :
+Show opens a text file and displays it one page at a time in a terminal.
+Name        : show-shepkin-debuginfo
+Version     : 1.0
+Release     : alt1
+Architecture: x86_64
+Install Date: (not installed)
+Group       : Development/Debug
+Size        : 17699
+License     : MIT
+Signature   : (none)
+Source RPM  : show-shepkin-1.0-alt1.src.rpm
+Build Date  : Пт 11 дек 2026 11:25:56
+Build Host  : user.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Shepkin V.A. <shepkin@altlinux.org>
+Vendor      : ALT Linux Team
+Summary     : A simple terminal text pager (debug files)
+Description :
+This package provides debug information for package show-shepkin.
+Name        : show-shepkin
+Version     : 1.0
+Release     : alt1
+Architecture: x86_64
+Install Date: (not installed)
+Group       : Text tools
+Size        : 1757
+License     : MIT
+Signature   : (none)
+Source RPM  : (none)
+Build Date  : Пт 11 дек 2026 11:05:48
+Build Host  : user.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Shepkin V.A. <shepkin@altlinux.org>
+Vendor      : ALT Linux Team
+Summary     : A simple terminal text pager
+Description :
+Show opens a text file and displays it one page at a time in a terminal.

@@ -1,0 +1,23 @@
+ld: /tmp/.private/user/ccXQUVhI.o: предупреждение: перемещение указывает на «COLS» из раздела только для чтения «.text»
+ld: /tmp/.private/user/ccXQUVhI.o: в функции «main»:
+/home/user/work/shepkin/lab02-work/lab02/sources/Show.c:46:(.text+0x1f5): undefined reference to `initscr'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:47:(.text+0x1fa): undefined reference to `noecho'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:48:(.text+0x1ff): undefined reference to `cbreak'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:49:(.text+0x205): undefined reference to `LINES'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:50:(.text+0x211): undefined reference to `COLS'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:51:(.text+0x231): undefined reference to `newwin'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:53:(.text+0x248): undefined reference to `endwin'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:57:(.text+0x281): undefined reference to `keypad'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:58:(.text+0x296): undefined reference to `stdscr'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:58:(.text+0x2a4): undefined reference to `waddnstr'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:59:(.text+0x2ab): undefined reference to `stdscr'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:59:(.text+0x2b3): undefined reference to `wrefresh'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:64:(.text+0x2c7): undefined reference to `werase'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:67:(.text+0x30c): undefined reference to `wmove'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:70:(.text+0x358): undefined reference to `waddch'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:73:(.text+0x39e): undefined reference to `wrefresh'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:74:(.text+0x3aa): undefined reference to `wgetch'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:79:(.text+0x3eb): undefined reference to `delwin'
+ld: /home/user/work/shepkin/lab02-work/lab02/sources/Show.c:80:(.text+0x3f0): undefined reference to `endwin'
+ld: предупреждение: создаётся DT_TEXTREL в PIE
+collect2: error: ld returned 1 exit status

@@ -1,0 +1,49 @@
+PASS 1. stty control characters
+PASS 1. clear sequences
+PASS 1. distinct terminfo descriptions
+PASS 1. man overstrike and underline
+PASS 2. linker error without ncurses
+PASS 2. link with ncurses
+PASS 2. missing argument uses stderr
+PASS 2. absent file uses stderr
+PASS 2. PTY exits successfully
+PASS 2. PTY shows filename, page changes and clipping
+PASS 2. terminal settings restored
+PASS 3. clean build and executable
+PASS 3. no unnecessary rebuild
+PASS 3. rebuild after touch
+PASS 3. clean removes products
+PASS 3. recipe uses a real tab
+PASS 3. damaged tab is rejected
+PASS 3. missing prerequisite is rejected
+libncurses-devel-6.5.20250705-alt1.x86_64
+PASS 4. installed development package
+PASS 4. headers, linker script and shared-library symlink
+PASS 4. invalid Packager rejected by sisyphus_check
+%packager Shepkin V.A. <shepkin@altlinux.org>
+PASS 4. configured packager in RPM macros
+PASS 4. Packager metadata after build
+PASS 5. source archive structure
+PASS 5. build binary and source RPM in Hasher
+PASS 5. sole /usr/bin/Show payload
+PASS 5. installed Show in PTY
+PASS 5. installed and manual sessions match
+PASS 6. runtime shared library and no devel requirement
+PASS 6. dependency failure against clean RPM database
+show-shepkin-1.0-alt1.x86_64
+libncurses6-6.5.20250705-alt1.x86_64
+PASS 6. installed Show and libncurses6 without devel
+PASS 6. runtime Show in PTY
+PASS 6. runtime paging and clipping
+PASS 7. matching binary RPM and SRPM identity
+PASS 7. automated SRPM matches current sources
+/usr/lib/debug/.build-id/35
+/usr/lib/debug/.build-id/35/0149e849af8250b9657e6cc557c39b2009774b
+/usr/lib/debug/.build-id/35/0149e849af8250b9657e6cc557c39b2009774b.debug
+/usr/lib/debug/usr/bin/Show.debug
+/usr/src/debug/show-shepkin-1.0
+/usr/src/debug/show-shepkin-1.0/Show.c
+PASS 7. debug payload is present
+PASS 7. binary and debug payloads do not intersect
+PASS 7. repository and binary match host architecture
+PASS=38 FAIL=0 SKIP=0 TOTAL=38

@@ -1,0 +1,9 @@
+.
+├── SRPMS.hasher
+│   └── show-shepkin-1.0-alt1.src.rpm
+└── x86_64
+    └── RPMS.hasher
+        ├── show-shepkin-1.0-alt1.x86_64.rpm
+        └── show-shepkin-debuginfo-1.0-alt1.x86_64.rpm
+
+4 directories, 3 files

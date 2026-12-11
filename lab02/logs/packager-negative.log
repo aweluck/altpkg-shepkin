@@ -1,0 +1,14 @@
+<86>Dec 11 08:23:41 userdel[279391]: delete user 'rooter'
+<86>Dec 11 08:23:41 groupadd[279398]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 11 08:23:41 groupadd[279398]: group added to /etc/gshadow: name=rooter
+<86>Dec 11 08:23:41 groupadd[279398]: new group: name=rooter, GID=1003
+<86>Dec 11 08:23:41 useradd[279404]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 11 08:23:41 userdel[279414]: delete user 'builder'
+<86>Dec 11 08:23:41 userdel[279414]: removed shadow group 'builder' owned by 'builder'
+<86>Dec 11 08:23:41 groupadd[279421]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 11 08:23:41 groupadd[279421]: group added to /etc/gshadow: name=builder
+<86>Dec 11 08:23:41 groupadd[279421]: new group: name=builder, GID=1004
+<86>Dec 11 08:23:41 useradd[279427]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+/usr/src/in/srpm/show-shepkin-1.0-alt1.src.rpm: wrong PACKAGER: Automated package hasher <hasher@localhost>
+sisyphus_check: check-packager ERROR: packager name violation
+hsh-rebuild: show-shepkin-1.0-alt1.src.rpm: sisyphus_check failed.

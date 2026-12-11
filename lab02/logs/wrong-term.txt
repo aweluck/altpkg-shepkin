@@ -1,0 +1,1 @@
+ncurses: cannot initialize terminal type ($TERM="invalid-lab02"); exiting
