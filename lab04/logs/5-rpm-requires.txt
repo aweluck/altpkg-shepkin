@@ -1,0 +1,7 @@
+/bin/bash
+coreutils
+dialog
+grep
+sed
+util-linux
+rpmlib(PayloadIsLzma)

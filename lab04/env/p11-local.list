@@ -1,0 +1,2 @@
+rpm [p11] http://127.0.0.1:8761 p11/branch/x86_64 classic
+rpm [p11] http://127.0.0.1:8761 p11/branch/noarch classic

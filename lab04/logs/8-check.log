@@ -1,0 +1,1318 @@
+
+Локальные проверки
+PASS 1.2 Классы и владельцы команд
+PASS 1.3 Наследование окружения
+PASS 1.4 Подстановки параметров
+PASS 1.5 Порядок перенаправлений
+PASS 1.6 Конвейер и эталон
+PASS 2.1 Уникальные имена
+PASS 2.4 Права временных объектов
+PASS 2.3 Штатное завершение
+PASS 2.3 Завершение с ошибкой
+PASS 2.3 Очистка после SIGINT
+PASS 2.3 Очистка после SIGTERM
+PASS 2.5 Сухой прогон и шаблоны
+PASS 3.2 Диагностика порядка сортировки
+PASS 3.2 Объединение в C и эталон
+PASS 3.2 Количество совпавших процессов
+PASS 3.3 Текстовые преобразования
+PASS 3.4 Байты трёх представлений
+PASS 3.4 Пакеты-владельцы преобразователей
+PASS 3.5 Потеря данных при записи через >
+PASS 4.3 Первое создание каталога и файла
+Добавлена задача 1.
+Добавлена задача 2.
+Добавлена задача 3.
+Выполнена задача 2.
+PASS 4.4 Список, пробелы, статус и повторный запуск
+PASS 4.4 Диагностика и различение одинакового текста
+
+Дополнительные утилиты
+PASS 3.5 Восстановление потока через sponge
+/tmp/.private/user/tmp.YSwKq9o5LJ/invalid-utf8: line 1, char 1, byte 0: Expecting bytes in the following ranges: 00..7F C2..F4.
+PASS 3.5 Корректный и некорректный UTF-8
+
+Псевдотерминал
+PASS 4.5 Меню, протокол и удаление временного файла
+
+Hasher и RPM
+PASS 5.2 Источник и отсутствие явных зависимостей
+PASS 5.1 Выделенное окружение Hasher
+Wrote: /tmp/.private/user/tmp.YSwKq9o5LJ/RPM/SRPMS/shepkin-todo-1.0-alt1.src.rpm (w2.lzdio)
+/.host/cpio: ./usr/bin/cat not created: newer or same age version exists
+/.host/cpio: ./usr/bin/cut not created: newer or same age version exists
+/.host/cpio: ./usr/bin/du not created: newer or same age version exists
+/.host/cpio: ./usr/bin/head not created: newer or same age version exists
+/.host/cpio: ./usr/bin/install not created: newer or same age version exists
+/.host/cpio: ./usr/bin/kill not created: newer or same age version exists
+/.host/cpio: ./usr/bin/mkfifo not created: newer or same age version exists
+/.host/cpio: ./usr/bin/sort not created: newer or same age version exists
+/.host/cpio: ./usr/bin/tail not created: newer or same age version exists
+/.host/cpio: ./usr/bin/wc not created: newer or same age version exists
+/.host/cpio: ./usr/sbin/chroot not created: newer or same age version exists
+/.host/cpio: ./usr/bin/getopt not created: newer or same age version exists
+/.host/cpio: ./usr/bin/find not created: newer or same age version exists
+/.host/cpio: ./usr/bin/xargs not created: newer or same age version exists
+/.host/cpio: ./usr/bin/awk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/gawk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/rpm not created: newer or same age version exists
+<13>Dec 11 22:38:38 rpmi: setup-2.2.21-alt1 p11+348780.100.1.1 1716835182 installed
+<13>Dec 11 22:38:38 rpmi: filesystem-3.1-alt1 p11+348780.200.1.1 1716835208 installed
+<13>Dec 11 22:38:38 rpmi: glibc-preinstall-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:38 rpmi: glibc-core-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:38 rpmi: libgcc1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:39 rpmi: libacl-2.3.1.0.20.d265-alt1 p11+348779.300.1.1 1716502641 installed
+<13>Dec 11 22:38:39 rpmi: libcap-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:38:39 rpmi: libpcre2-10.46-alt1 p11+393424.100.2.1 1757182560 installed
+<13>Dec 11 22:38:39 rpmi: libselinux-1:3.8-alt2 p11+375090.100.2.1 1741857925 installed
+<13>Dec 11 22:38:39 rpmi: getopt-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:38:39 rpmi: zlib-1.3.1-alt1 sisyphus+342532.100.1.1 1710232285 installed
+<13>Dec 11 22:38:39 rpmi: libzstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:38:39 rpmi: libpopt-1:1.18-alt1 p11+348963.100.1.1 1716579157 installed
+<13>Dec 11 22:38:39 rpmi: libelf-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:38:39 rpmi: findutils-4.9.0.0.9.e5c6-alt1 sisyphus+327286.4700.14.1 1711486980 installed
+<13>Dec 11 22:38:39 rpmi: sed-1:4.9.0.32.5420-alt1 sisyphus+336930.2500.1.1 1703107483 installed
+<13>Dec 11 22:38:39 rpmi: bzlib-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:38:39 rpmi: libattr-2.5.1-alt2 p11+348779.400.1.1 1716502692 installed
+<13>Dec 11 22:38:39 rpmi: libgmp10-6.3.0-alt1 sisyphus+328118.100.2.1 1693294124 installed
+<13>Dec 11 22:38:39 rpmi: libdb4.7-4.7.25-alt13 sisyphus+341099.200.4.1 1709732031 installed
+<13>Dec 11 22:38:39 rpmi: libgpg-error-1.61-alt2 p11+429274.100.10.1 1791562137 installed
+<13>Dec 11 22:38:39 rpmi: libgcrypt20-1.12.2-alt3 p11+429274.200.10.1 1791562269 installed
+<13>Dec 11 22:38:39 rpmi: liblua5.3-5.3.6-alt3 p11+349176.100.1.1 1716623083 installed
+<13>Dec 11 22:38:39 rpmi: liblzma-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:38:39 rpmi: libsha1detectcoll1-1.0.3-alt1 p11+349540.100.1.1 1716808625 installed
+<13>Dec 11 22:38:39 rpmi: librpm7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:38:39 rpmi: bashrc-1.0-alt1 1533298978 installed
+<13>Dec 11 22:38:39 rpmi: sh5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:38:39 rpmi: sh-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:38:39 rpmi: grep-3.11.0.20.dd8f-alt1 p11+348779.1000.1.1 1716503040 installed
+<13>Dec 11 22:38:39 rpmi: terminfo-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:38:39 rpmi: libtinfo6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:38:39 rpmi: libreadline8-8.2.10-alt1 sisyphus+338911.100.4.1 1706717067 installed
+<13>Dec 11 22:38:39 rpmi: coreutils-9.4.0.75.7f2c97-alt1 p11+350390.200.2.1 1717585049 installed
+<13>Dec 11 22:38:39 rpmi: bash5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:38:39 rpmi: bash-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:38:39 rpmi: gawk-5.1.0.0.213.d04f-alt1 p11+348780.1000.1.1 1716836074 installed
+<13>Dec 11 22:38:39 rpmi: rpm-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:38:39 rpmi: fakeroot-1.29-alt3 p11+348779.600.1.1 1716502783 installed
+<13>Dec 11 22:38:41 rpmi: libcrypt-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:38:41 rpmi: perl-parent-0.241-alt1 sisyphus+315289.100.1.1 1676475376 installed
+<13>Dec 11 22:38:41 rpmi: perl-base-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:38:41 rpmi: diffutils-3.10.0.207.774b-alt1 sisyphus+336930.1000.1.1 1703105501 installed
+<13>Dec 11 22:38:41 rpmi: glibc-pthread-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:41 rpmi: gnu-config-2023.01.21-alt1 sisyphus+313857.100.1.1 1674301506 installed
+<13>Dec 11 22:38:41 rpmi: libstdc++6-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:41 rpmi: automake-common-0.4.2-alt1 sisyphus+264199.200.1.1 1609281542 installed
+<13>Dec 11 22:38:41 rpmi: m4-1.4.19.0.15.bb35-alt1 sisyphus+336930.2000.1.1 1703106995 installed
+<13>Dec 11 22:38:41 rpmi: xz-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:38:41 rpmi: tar-1.35.0.20.1cdad4cc-alt1 p11+348780.1400.1.1 1716837788 installed
+<13>Dec 11 22:38:42 rpmi: libtcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:38:42 rpmi: glibc-utils-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:42 rpmi: glibc-kernheaders-generic-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:38:42 rpmi: glibc-kernheaders-x86-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:38:42 rpmi: glibc-kernheaders-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:38:42 rpmi: libmagic-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:38:42 rpmi: libseccomp-2.6.1-alt1 p11+431709.100.2.1 1789652265 installed
+<13>Dec 11 22:38:42 rpmi: psmisc-23.6-alt3 p11+349381.100.1.1 1716737260 installed
+<13>Dec 11 22:38:42 rpmi: libdw-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:38:42 rpmi: libmpfr6-4.2.1-alt1 sisyphus+327740.100.1.1 1692720847 installed
+<13>Dec 11 22:38:42 rpmi: autoconf-common-0.3.2-alt1 sisyphus+264199.100.1.1 1609281515 installed
+<13>Dec 11 22:38:42 rpmi: gzip-1.13-alt3 p11+348780.1100.1.1 1716836206 installed
+<13>Dec 11 22:38:42 rpmi: common-licenses-3.29.0-alt1 p11+434193.100.2.2 1790914544 installed
+<13>Dec 11 22:38:42 rpmi: libcap-ng-0.8.5-alt1 sisyphus+348204.100.1.1 1715863011 installed
+<13>Dec 11 22:38:42 rpmi: autoconf_2.71-2.71-alt3 sisyphus+327753.100.1.1 1692735633 installed
+<13>Dec 11 22:38:42 rpmi: autoconf-2:2.71-alt1 sisyphus+325013.300.1.1 1690141700 installed
+<13>Dec 11 22:38:42 rpmi: libmpc3-1.3.1-alt1 sisyphus+322962.200.2.1 1686691678 installed
+<13>Dec 11 22:38:42 rpmi: debugedit-5.0.0.27.6dd2-alt1 sisyphus+347441.100.1.1 1714777408 installed
+<13>Dec 11 22:38:42 rpmi: libasm-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:38:42 rpmi: elfutils-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:38:42 rpmi: file-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:38:43 rpmi: librpmbuild7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:38:43 rpmi: rpmspec-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:38:43 rpmi: nss_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:38:43 rpmi: libubsan1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:43 rpmi: glibc-nss-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:44 rpmi: glibc-locales-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:45 rpmi: glibc-gconv-modules-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:45 rpmi: iconv-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:45 rpmi: tzdata-2026e-alt0.p11.1 p11+436974.140.3.1 1792498903 installed
+<13>Dec 11 22:38:45 rpmi: glibc-timezones-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:45 rpmi: glibc-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:45 rpmi: perl-threads-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:38:45 rpmi: automake_1.16-1.16.5-alt1 sisyphus+325642.300.5.1 1690582104 installed
+<13>Dec 11 22:38:45 rpmi: automake-1:1.16-alt1 sisyphus+226889.100.2.1 1554763109 installed
+<13>Dec 11 22:38:45 rpmi: perl-CPAN-Meta-Requirements-2.143-alt1 sisyphus+323462.100.1.1 1687421801 installed
+<13>Dec 11 22:38:45 rpmi: rpm-build-perl-0.85-alt6 sisyphus+335974.100.1.1 1701887945 installed
+<13>Dec 11 22:38:45 rpmi: which-2.20-alt2.qa1 p11+349768.100.1.1 1716936615 installed
+<13>Dec 11 22:38:45 rpmi: rpm-macros-systemd-6-alt2 p11+356646.100.26.1 1729360985 installed
+<13>Dec 11 22:38:45 rpmi: rpm-macros-python-0.43.2-alt1 sisyphus+271106.100.1.1 1619868598 installed
+<13>Dec 11 22:38:45 rpmi: rpm-build-file-4.26-alt18 p11+349465.100.1.1 1716791164 installed
+<13>Dec 11 22:38:45 rpmi: patch-2.7.6.0.27.7623-alt1 sisyphus+336930.2300.1.1 1703107341 installed
+<13>Dec 11 22:38:45 rpmi: make-2:4.4.0-alt2 p11+349160.100.1.1 1716618644 installed
+<13>Dec 11 22:38:45 rpmi: libtool-common-0.2.3-alt1 p11+349000.100.1.1 1716588432 installed
+<13>Dec 11 22:38:45 rpmi: libproc2_1-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:38:45 rpmi: libbeecrypt7-4.2.1-alt8 p11+348779.500.1.1 1716502739 installed
+<13>Dec 11 22:38:45 rpmi: librpm-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:38:46 rpmi: librpmbuild-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:38:46 rpmi: libzio-1.06-alt1 p11+349029.100.1.2 1716613752 installed
+<13>Dec 11 22:38:46 rpmi: info-install-7.1-alt1 sisyphus+338907.200.3.1 1706718831 installed
+<13>Dec 11 22:38:46 rpmi: xml-common-0.6.3-alt15 sisyphus+276099.100.1.1 1624817971 installed
+<13>Dec 11 22:38:46 rpmi: libxml2-1:2.12.10-alt3 p11+438062.100.4.1 1793344761 installed
+<13>Dec 11 22:38:46 rpmi: libunistring2-0.9.10-alt1 p11+349006.100.1.2 1716604783 installed
+<13>Dec 11 22:38:46 rpmi: gettext-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:38:46 rpmi: libvtv0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:46 rpmi: liblsan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:46 rpmi: libhwasan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:46 rpmi: libitm1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:46 rpmi: libtsan2-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:46 rpmi: libasan8-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:46 rpmi: libatomic1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:46 rpmi: libffi8-1:3.5.1-alt1 p11+392680.100.2.1 1757920520 installed
+<13>Dec 11 22:38:46 rpmi: glib2-locales-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:38:46 rpmi: glib2-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:38:46 rpmi: pkg-config-0.29.2-alt3 p11+349359.100.1.1 1716728182 installed
+<13>Dec 11 22:38:46 rpmi: libcrypt-devel-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:38:46 rpmi: sysvinit-utils-3.00-alt2 p11+349606.100.1.1 1716833073 installed
+<13>Dec 11 22:38:46 rpmi: emacs-base-0.0.11-alt1 sisyphus+307458.200.1.1 1664286951 installed
+<13>Dec 11 22:38:46 rpmi: gcc-common-1.4.28-alt1 sisyphus+348678.100.1.1 1716396142 installed
+<13>Dec 11 22:38:47 rpmi: cpp13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:47 rpmi: cpp-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:38:47 rpmi: cpio-2.15-alt1 sisyphus+338924.100.1.1 1706126736 installed
+<13>Dec 11 22:38:47 rpmi: chkconfig-1.3.59-alt4 p11+348779.100.1.1 1716502552 installed
+<13>Dec 11 22:38:47 rpmi: bzip2-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:38:47 rpmi: bison-runtime-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:38:47 rpmi: bison-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:38:47 rpmi: libsframe1-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:38:47 rpmi: libctf-nobfd0-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:38:48 rpmi: binutils-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:38:48 rpmi: gettext-tools-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:38:48 rpmi: libtool_2.4-2.4.7-alt5 sisyphus+341963.200.3.1 1711659208 installed
+<13>Dec 11 22:38:48 rpmi: libtool-3:2.4.2-alt7 1533461531 installed
+<13>Dec 11 22:38:48 rpmi: zstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:38:48 rpmi: vim-minimal-4:9.2.1067-alt1 p11+432562.100.1.1 1789141908 installed
+<13>Dec 11 22:38:48 rpmi: vitmp-1.0-alt4.qa1 p11+349756.100.1.1 1716928764 installed
+<13>Dec 11 22:38:48 rpmi: rootfiles-alt-alt14 p11+370924.100.1.1 1737597750 installed
+<13>Dec 11 22:38:48 rpmi: setarch-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:38:48 rpmi: libsmartcols-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:38:48 rpmi: libuuid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:38:48 rpmi: libblkid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:38:48 rpmi: libmount-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:38:48 rpmi: libudev1-1:258.9-alt1 p11+424648.100.13.1 1791305222 installed
+<13>Dec 11 22:38:48 rpmi: libgpm-1.20.1-alt19 sisyphus+328124.100.1.1 1693248097 installed
+<13>Dec 11 22:38:48 rpmi: libncursesw6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:38:48 rpmi: procps-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:38:48 rpmi: libaudit-common-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:38:48 rpmi: libaudit1-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:38:48 rpmi: shadow-convert-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:38:48 rpmi: libcap-utils-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:38:48 rpmi: control-0.8.0-alt3 p11+361706.100.1.1 1730789114 installed
+<13>Dec 11 22:38:48 rpmi: passwdqc-control-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:38:49 rpmi: libpasswdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:38:49 rpmi: pam-config-control-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:38:49 rpmi: pam0_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:38:49 rpmi: pam-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:38:49 rpmi: pam0_mktemp-1.1.1-alt4 p11+349331.100.1.1 1716719151 installed
+<13>Dec 11 22:38:49 rpmi: pam0_passwdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:38:49 rpmi: pam-config-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:38:49 rpmi: libpam0-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:38:49 rpmi: pam0_userpass-1.0.2-alt7 p11+349333.100.1.1 1716720034 installed
+<13>Dec 11 22:38:49 rpmi: tcb-utils-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:38:49 rpmi: shadow-utils-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:38:49 rpmi: etcskel-2.0.17-alt1 p11+348780.700.1.1 1716836002 installed
+<13>Dec 11 22:38:49 rpmi: util-linux-control-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:38:50 rpmi: util-linux-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:38:50 rpmi: libtic6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:38:50 rpmi: termutils-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:38:50 rpmi: libshell-0.4.13-alt1 sisyphus+340108.100.1.1 1707399175 installed
+<13>Dec 11 22:38:50 rpmi: service-0.5.34-alt1 p11+404496.100.1.1 1767600927 installed
+<13>Dec 11 22:38:50 rpmi: kernel-headers-common-1.2.9-alt1 sisyphus+320648.100.1.1 1684309073 installed
+<13>Dec 11 22:38:50 rpmi: glibc-devel-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:38:51 rpmi: gcc13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:38:51 rpmi: gcc-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:38:51 rpmi: alt-os-release-0.3.0-alt1 p11+397470.100.2.1 1762855343 installed
+<13>Dec 11 22:38:51 rpmi: branding-xalt-kworkstation-release-11.5.0-alt1 p11+437105.200.3.1 1794834239 installed
+<13>Dec 11 22:38:51 rpmi: rpm-macros-python3-0.1.29-alt1 p11+398031.540.1.1 1762796334 installed
+<13>Dec 11 22:38:51 rpmi: rpm-build-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:38:51 rpmi: basesystem-1:sisyphus-alt25 p11+349623.100.2.1 1716844434 installed
+<13>Dec 11 22:38:51 rpmi: time-1:1.7-alt4 p11+349641.100.1.1 1716880527 installed
+<13>Dec 11 22:38:51 rpmi: sisyphus_check-0.8.71-alt1 p11+383039.100.3.1 1749570640 installed
+<86>Dec 11 22:38:56 groupadd[395165]: group added to /etc/group: name=caller, GID=1000
+<86>Dec 11 22:38:56 groupadd[395165]: group added to /etc/gshadow: name=caller
+<86>Dec 11 22:38:56 groupadd[395165]: new group: name=caller, GID=1000
+<86>Dec 11 22:38:56 useradd[395171]: new user: name=caller, UID=1000, GID=1000, home=/, shell=/bin/bash, from=none
+<86>Dec 11 22:38:56 groupadd[395180]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 11 22:38:56 groupadd[395180]: group added to /etc/gshadow: name=rooter
+<86>Dec 11 22:38:56 groupadd[395180]: new group: name=rooter, GID=1003
+<86>Dec 11 22:38:56 useradd[395186]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 11 22:38:56 groupadd[395195]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 11 22:38:56 groupadd[395195]: group added to /etc/gshadow: name=builder
+<86>Dec 11 22:38:56 groupadd[395195]: new group: name=builder, GID=1004
+<86>Dec 11 22:38:56 useradd[395201]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+warning: user user does not exist - using root
+warning: group user does not exist - using root
+warning: user user does not exist - using root
+warning: group user does not exist - using root
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/nosrpm/shepkin-todo-1.0-alt1.nosrc.rpm (w1.gzdio)
+Installing shepkin-todo-1.0-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.HZlyVE
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/shepkin-todo-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/shepkin-todo-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ install -D -m755 /usr/src/RPM/SOURCES/shepkin-todo /usr/src/tmp/shepkin-todo-buildroot/usr/bin/shepkin-todo
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/shepkin-todo-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/shepkin-todo-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/shepkin-todo-buildroot/ (default)
+Compressing files in /usr/src/tmp/shepkin-todo-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/shepkin-todo-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/shepkin-todo-buildroot
+Processing files: shepkin-todo-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.30JGy3
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.k4XezO
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+find-requires: FINDPACKAGE-COMMANDS: cat dialog flock grep mkdir mktemp sed
+Requires: /bin/bash, coreutils, dialog, grep, sed, util-linux
+Wrote: /usr/src/RPM/SRPMS/shepkin-todo-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/noarch/shepkin-todo-1.0-alt1.noarch.rpm (w2.lzdio)
+0.60user 0.31system 0:02.34elapsed 39%CPU (0avgtext+0avgdata 8708maxresident)k
+128inputs+280outputs (2major+93317minor)pagefaults 0swaps
+package dialog is not installed
+PASS 5.3 Сборка SRPM и RPM, отсутствие dialog
+PASS 5.4 Автоматические зависимости
+/.host/cpio: ./usr/bin/cat not created: newer or same age version exists
+/.host/cpio: ./usr/bin/cut not created: newer or same age version exists
+/.host/cpio: ./usr/bin/du not created: newer or same age version exists
+/.host/cpio: ./usr/bin/head not created: newer or same age version exists
+/.host/cpio: ./usr/bin/install not created: newer or same age version exists
+/.host/cpio: ./usr/bin/kill not created: newer or same age version exists
+/.host/cpio: ./usr/bin/mkfifo not created: newer or same age version exists
+/.host/cpio: ./usr/bin/sort not created: newer or same age version exists
+/.host/cpio: ./usr/bin/tail not created: newer or same age version exists
+/.host/cpio: ./usr/bin/wc not created: newer or same age version exists
+/.host/cpio: ./usr/sbin/chroot not created: newer or same age version exists
+/.host/cpio: ./usr/bin/getopt not created: newer or same age version exists
+/.host/cpio: ./usr/bin/find not created: newer or same age version exists
+/.host/cpio: ./usr/bin/xargs not created: newer or same age version exists
+/.host/cpio: ./usr/bin/awk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/gawk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/rpm not created: newer or same age version exists
+<13>Dec 11 22:39:26 rpmi: setup-2.2.21-alt1 p11+348780.100.1.1 1716835182 installed
+<13>Dec 11 22:39:26 rpmi: filesystem-3.1-alt1 p11+348780.200.1.1 1716835208 installed
+<13>Dec 11 22:39:26 rpmi: glibc-preinstall-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:26 rpmi: glibc-core-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:26 rpmi: libgcc1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:26 rpmi: libacl-2.3.1.0.20.d265-alt1 p11+348779.300.1.1 1716502641 installed
+<13>Dec 11 22:39:26 rpmi: libcap-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:39:26 rpmi: libpcre2-10.46-alt1 p11+393424.100.2.1 1757182560 installed
+<13>Dec 11 22:39:26 rpmi: libselinux-1:3.8-alt2 p11+375090.100.2.1 1741857925 installed
+<13>Dec 11 22:39:27 rpmi: getopt-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:39:27 rpmi: zlib-1.3.1-alt1 sisyphus+342532.100.1.1 1710232285 installed
+<13>Dec 11 22:39:27 rpmi: libzstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:39:27 rpmi: libpopt-1:1.18-alt1 p11+348963.100.1.1 1716579157 installed
+<13>Dec 11 22:39:27 rpmi: libelf-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:39:27 rpmi: findutils-4.9.0.0.9.e5c6-alt1 sisyphus+327286.4700.14.1 1711486980 installed
+<13>Dec 11 22:39:27 rpmi: sed-1:4.9.0.32.5420-alt1 sisyphus+336930.2500.1.1 1703107483 installed
+<13>Dec 11 22:39:27 rpmi: bzlib-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:39:27 rpmi: libattr-2.5.1-alt2 p11+348779.400.1.1 1716502692 installed
+<13>Dec 11 22:39:27 rpmi: libgmp10-6.3.0-alt1 sisyphus+328118.100.2.1 1693294124 installed
+<13>Dec 11 22:39:27 rpmi: libdb4.7-4.7.25-alt13 sisyphus+341099.200.4.1 1709732031 installed
+<13>Dec 11 22:39:27 rpmi: libgpg-error-1.61-alt2 p11+429274.100.10.1 1791562137 installed
+<13>Dec 11 22:39:27 rpmi: libgcrypt20-1.12.2-alt3 p11+429274.200.10.1 1791562269 installed
+<13>Dec 11 22:39:27 rpmi: liblua5.3-5.3.6-alt3 p11+349176.100.1.1 1716623083 installed
+<13>Dec 11 22:39:27 rpmi: liblzma-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:39:27 rpmi: libsha1detectcoll1-1.0.3-alt1 p11+349540.100.1.1 1716808625 installed
+<13>Dec 11 22:39:27 rpmi: librpm7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:39:27 rpmi: bashrc-1.0-alt1 1533298978 installed
+<13>Dec 11 22:39:27 rpmi: sh5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:39:27 rpmi: sh-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:39:27 rpmi: grep-3.11.0.20.dd8f-alt1 p11+348779.1000.1.1 1716503040 installed
+<13>Dec 11 22:39:27 rpmi: terminfo-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:39:27 rpmi: libtinfo6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:39:27 rpmi: libreadline8-8.2.10-alt1 sisyphus+338911.100.4.1 1706717067 installed
+<13>Dec 11 22:39:27 rpmi: coreutils-9.4.0.75.7f2c97-alt1 p11+350390.200.2.1 1717585049 installed
+<13>Dec 11 22:39:27 rpmi: bash5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:39:27 rpmi: bash-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:39:27 rpmi: gawk-5.1.0.0.213.d04f-alt1 p11+348780.1000.1.1 1716836074 installed
+<13>Dec 11 22:39:27 rpmi: rpm-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:39:27 rpmi: fakeroot-1.29-alt3 p11+348779.600.1.1 1716502783 installed
+<13>Dec 11 22:39:29 rpmi: libcrypt-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:39:29 rpmi: perl-parent-0.241-alt1 sisyphus+315289.100.1.1 1676475376 installed
+<13>Dec 11 22:39:29 rpmi: perl-base-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:39:29 rpmi: diffutils-3.10.0.207.774b-alt1 sisyphus+336930.1000.1.1 1703105501 installed
+<13>Dec 11 22:39:29 rpmi: glibc-pthread-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:29 rpmi: gnu-config-2023.01.21-alt1 sisyphus+313857.100.1.1 1674301506 installed
+<13>Dec 11 22:39:29 rpmi: libstdc++6-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:29 rpmi: automake-common-0.4.2-alt1 sisyphus+264199.200.1.1 1609281542 installed
+<13>Dec 11 22:39:29 rpmi: m4-1.4.19.0.15.bb35-alt1 sisyphus+336930.2000.1.1 1703106995 installed
+<13>Dec 11 22:39:30 rpmi: xz-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:39:30 rpmi: tar-1.35.0.20.1cdad4cc-alt1 p11+348780.1400.1.1 1716837788 installed
+<13>Dec 11 22:39:30 rpmi: libtcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:39:30 rpmi: glibc-utils-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:30 rpmi: glibc-kernheaders-generic-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:39:30 rpmi: glibc-kernheaders-x86-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:39:30 rpmi: glibc-kernheaders-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:39:30 rpmi: libmagic-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:39:30 rpmi: libseccomp-2.6.1-alt1 p11+431709.100.2.1 1789652265 installed
+<13>Dec 11 22:39:30 rpmi: psmisc-23.6-alt3 p11+349381.100.1.1 1716737260 installed
+<13>Dec 11 22:39:30 rpmi: libdw-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:39:30 rpmi: libmpfr6-4.2.1-alt1 sisyphus+327740.100.1.1 1692720847 installed
+<13>Dec 11 22:39:30 rpmi: autoconf-common-0.3.2-alt1 sisyphus+264199.100.1.1 1609281515 installed
+<13>Dec 11 22:39:30 rpmi: gzip-1.13-alt3 p11+348780.1100.1.1 1716836206 installed
+<13>Dec 11 22:39:30 rpmi: common-licenses-3.29.0-alt1 p11+434193.100.2.2 1790914544 installed
+<13>Dec 11 22:39:30 rpmi: libcap-ng-0.8.5-alt1 sisyphus+348204.100.1.1 1715863011 installed
+<13>Dec 11 22:39:30 rpmi: autoconf_2.71-2.71-alt3 sisyphus+327753.100.1.1 1692735633 installed
+<13>Dec 11 22:39:30 rpmi: autoconf-2:2.71-alt1 sisyphus+325013.300.1.1 1690141700 installed
+<13>Dec 11 22:39:30 rpmi: libmpc3-1.3.1-alt1 sisyphus+322962.200.2.1 1686691678 installed
+<13>Dec 11 22:39:30 rpmi: debugedit-5.0.0.27.6dd2-alt1 sisyphus+347441.100.1.1 1714777408 installed
+<13>Dec 11 22:39:31 rpmi: libasm-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:39:31 rpmi: elfutils-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:39:31 rpmi: file-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:39:31 rpmi: librpmbuild7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:39:31 rpmi: rpmspec-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:39:31 rpmi: nss_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:39:31 rpmi: libubsan1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:31 rpmi: glibc-nss-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:33 rpmi: glibc-locales-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:33 rpmi: glibc-gconv-modules-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:33 rpmi: iconv-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:33 rpmi: tzdata-2026e-alt0.p11.1 p11+436974.140.3.1 1792498903 installed
+<13>Dec 11 22:39:33 rpmi: glibc-timezones-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:33 rpmi: glibc-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:33 rpmi: perl-threads-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:39:33 rpmi: automake_1.16-1.16.5-alt1 sisyphus+325642.300.5.1 1690582104 installed
+<13>Dec 11 22:39:33 rpmi: automake-1:1.16-alt1 sisyphus+226889.100.2.1 1554763109 installed
+<13>Dec 11 22:39:33 rpmi: perl-CPAN-Meta-Requirements-2.143-alt1 sisyphus+323462.100.1.1 1687421801 installed
+<13>Dec 11 22:39:34 rpmi: rpm-build-perl-0.85-alt6 sisyphus+335974.100.1.1 1701887945 installed
+<13>Dec 11 22:39:34 rpmi: which-2.20-alt2.qa1 p11+349768.100.1.1 1716936615 installed
+<13>Dec 11 22:39:34 rpmi: rpm-macros-systemd-6-alt2 p11+356646.100.26.1 1729360985 installed
+<13>Dec 11 22:39:34 rpmi: rpm-macros-python-0.43.2-alt1 sisyphus+271106.100.1.1 1619868598 installed
+<13>Dec 11 22:39:34 rpmi: rpm-build-file-4.26-alt18 p11+349465.100.1.1 1716791164 installed
+<13>Dec 11 22:39:34 rpmi: patch-2.7.6.0.27.7623-alt1 sisyphus+336930.2300.1.1 1703107341 installed
+<13>Dec 11 22:39:34 rpmi: make-2:4.4.0-alt2 p11+349160.100.1.1 1716618644 installed
+<13>Dec 11 22:39:34 rpmi: libtool-common-0.2.3-alt1 p11+349000.100.1.1 1716588432 installed
+<13>Dec 11 22:39:34 rpmi: libproc2_1-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:39:34 rpmi: libbeecrypt7-4.2.1-alt8 p11+348779.500.1.1 1716502739 installed
+<13>Dec 11 22:39:34 rpmi: librpm-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:39:34 rpmi: librpmbuild-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:39:34 rpmi: libzio-1.06-alt1 p11+349029.100.1.2 1716613752 installed
+<13>Dec 11 22:39:34 rpmi: info-install-7.1-alt1 sisyphus+338907.200.3.1 1706718831 installed
+<13>Dec 11 22:39:34 rpmi: xml-common-0.6.3-alt15 sisyphus+276099.100.1.1 1624817971 installed
+<13>Dec 11 22:39:34 rpmi: libxml2-1:2.12.10-alt3 p11+438062.100.4.1 1793344761 installed
+<13>Dec 11 22:39:34 rpmi: libunistring2-0.9.10-alt1 p11+349006.100.1.2 1716604783 installed
+<13>Dec 11 22:39:34 rpmi: gettext-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:39:34 rpmi: libvtv0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:34 rpmi: liblsan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:34 rpmi: libhwasan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:34 rpmi: libitm1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:34 rpmi: libtsan2-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:34 rpmi: libasan8-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:34 rpmi: libatomic1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:34 rpmi: libffi8-1:3.5.1-alt1 p11+392680.100.2.1 1757920520 installed
+<13>Dec 11 22:39:34 rpmi: glib2-locales-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:39:35 rpmi: glib2-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:39:35 rpmi: pkg-config-0.29.2-alt3 p11+349359.100.1.1 1716728182 installed
+<13>Dec 11 22:39:35 rpmi: libcrypt-devel-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:39:35 rpmi: sysvinit-utils-3.00-alt2 p11+349606.100.1.1 1716833073 installed
+<13>Dec 11 22:39:35 rpmi: emacs-base-0.0.11-alt1 sisyphus+307458.200.1.1 1664286951 installed
+<13>Dec 11 22:39:35 rpmi: gcc-common-1.4.28-alt1 sisyphus+348678.100.1.1 1716396142 installed
+<13>Dec 11 22:39:35 rpmi: cpp13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:35 rpmi: cpp-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:39:35 rpmi: cpio-2.15-alt1 sisyphus+338924.100.1.1 1706126736 installed
+<13>Dec 11 22:39:35 rpmi: chkconfig-1.3.59-alt4 p11+348779.100.1.1 1716502552 installed
+<13>Dec 11 22:39:35 rpmi: bzip2-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:39:36 rpmi: bison-runtime-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:39:36 rpmi: bison-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:39:36 rpmi: libsframe1-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:39:36 rpmi: libctf-nobfd0-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:39:36 rpmi: binutils-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:39:36 rpmi: gettext-tools-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:39:36 rpmi: libtool_2.4-2.4.7-alt5 sisyphus+341963.200.3.1 1711659208 installed
+<13>Dec 11 22:39:36 rpmi: libtool-3:2.4.2-alt7 1533461531 installed
+<13>Dec 11 22:39:36 rpmi: zstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:39:36 rpmi: vim-minimal-4:9.2.1067-alt1 p11+432562.100.1.1 1789141908 installed
+<13>Dec 11 22:39:36 rpmi: vitmp-1.0-alt4.qa1 p11+349756.100.1.1 1716928764 installed
+<13>Dec 11 22:39:36 rpmi: rootfiles-alt-alt14 p11+370924.100.1.1 1737597750 installed
+<13>Dec 11 22:39:36 rpmi: setarch-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:39:36 rpmi: libsmartcols-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:39:37 rpmi: libuuid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:39:37 rpmi: libblkid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:39:37 rpmi: libmount-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:39:37 rpmi: libudev1-1:258.9-alt1 p11+424648.100.13.1 1791305222 installed
+<13>Dec 11 22:39:37 rpmi: libgpm-1.20.1-alt19 sisyphus+328124.100.1.1 1693248097 installed
+<13>Dec 11 22:39:37 rpmi: libncursesw6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:39:37 rpmi: procps-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:39:37 rpmi: libaudit-common-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:39:37 rpmi: libaudit1-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:39:37 rpmi: shadow-convert-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:39:37 rpmi: libcap-utils-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:39:37 rpmi: control-0.8.0-alt3 p11+361706.100.1.1 1730789114 installed
+<13>Dec 11 22:39:37 rpmi: passwdqc-control-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:39:37 rpmi: libpasswdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:39:37 rpmi: pam-config-control-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:39:37 rpmi: pam0_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:39:37 rpmi: pam-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:39:37 rpmi: pam0_mktemp-1.1.1-alt4 p11+349331.100.1.1 1716719151 installed
+<13>Dec 11 22:39:37 rpmi: pam0_passwdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:39:37 rpmi: pam-config-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:39:37 rpmi: libpam0-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:39:38 rpmi: pam0_userpass-1.0.2-alt7 p11+349333.100.1.1 1716720034 installed
+<13>Dec 11 22:39:38 rpmi: tcb-utils-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:39:38 rpmi: shadow-utils-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:39:38 rpmi: etcskel-2.0.17-alt1 p11+348780.700.1.1 1716836002 installed
+<13>Dec 11 22:39:38 rpmi: util-linux-control-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:39:38 rpmi: util-linux-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:39:38 rpmi: libtic6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:39:38 rpmi: termutils-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:39:38 rpmi: libshell-0.4.13-alt1 sisyphus+340108.100.1.1 1707399175 installed
+<13>Dec 11 22:39:38 rpmi: service-0.5.34-alt1 p11+404496.100.1.1 1767600927 installed
+<13>Dec 11 22:39:38 rpmi: kernel-headers-common-1.2.9-alt1 sisyphus+320648.100.1.1 1684309073 installed
+<13>Dec 11 22:39:38 rpmi: glibc-devel-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:39:39 rpmi: gcc13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:39:39 rpmi: gcc-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:39:39 rpmi: alt-os-release-0.3.0-alt1 p11+397470.100.2.1 1762855343 installed
+<13>Dec 11 22:39:39 rpmi: branding-xalt-kworkstation-release-11.5.0-alt1 p11+437105.200.3.1 1794834239 installed
+<13>Dec 11 22:39:39 rpmi: rpm-macros-python3-0.1.29-alt1 p11+398031.540.1.1 1762796334 installed
+<13>Dec 11 22:39:39 rpmi: rpm-build-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:39:39 rpmi: basesystem-1:sisyphus-alt25 p11+349623.100.2.1 1716844434 installed
+<13>Dec 11 22:39:39 rpmi: time-1:1.7-alt4 p11+349641.100.1.1 1716880527 installed
+<13>Dec 11 22:39:39 rpmi: sisyphus_check-0.8.71-alt1 p11+383039.100.3.1 1749570640 installed
+<86>Dec 11 22:39:44 groupadd[398562]: group added to /etc/group: name=caller, GID=1000
+<86>Dec 11 22:39:44 groupadd[398562]: group added to /etc/gshadow: name=caller
+<86>Dec 11 22:39:44 groupadd[398562]: new group: name=caller, GID=1000
+<86>Dec 11 22:39:45 useradd[398568]: new user: name=caller, UID=1000, GID=1000, home=/, shell=/bin/bash, from=none
+<86>Dec 11 22:39:45 groupadd[398577]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 11 22:39:45 groupadd[398577]: group added to /etc/gshadow: name=rooter
+<86>Dec 11 22:39:45 groupadd[398577]: new group: name=rooter, GID=1003
+<86>Dec 11 22:39:45 useradd[398583]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 11 22:39:45 groupadd[398592]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 11 22:39:45 groupadd[398592]: group added to /etc/gshadow: name=builder
+<86>Dec 11 22:39:45 groupadd[398592]: new group: name=builder, GID=1004
+<86>Dec 11 22:39:45 useradd[398598]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+package dialog is not installed
+error: Failed dependencies:
+	dialog is needed by shepkin-todo-1.0-alt1.noarch
+PASS 5.5 Отказ RPM без dialog
+<13>Dec 11 22:39:58 rpmi: libdialog-1.3.20171209-alt2 sisyphus+328094.100.1.1 1693228848 installed
+<13>Dec 11 22:39:58 rpmi: dialog-1.3.20171209-alt2 sisyphus+328094.100.1.1 1693228848 installed
+<13>Dec 11 22:39:58 rpm: shepkin-todo-1.0-alt1 1797028747 installed
+Добавлена задача 1.
+Добавлена задача 2.
+Добавлена задача 3.
+Выполнена задача 2.
+PASS 5.5 Установка dialog и запуск пакета
+
+GEAR
+f407afbfd8616f812a24247aafc2522f27887bcd
+206eead8214404643efea9e5149482905e7c6abd
+PASS 6.3, 7.3 Ветви и оба тега
+Version: 1.0
+PASS 6.4 Правила, сценарий и spec-файл
+PASS 7.3 Сообщение коммита из changelog
+warning: refs/tags/1.0-alt1 027f4b599b8fc656d3386a54094fa6288f241ffe is not a commit!
+Note: switching to 'f407afbfd8616f812a24247aafc2522f27887bcd'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+/.host/cpio: ./usr/bin/cat not created: newer or same age version exists
+/.host/cpio: ./usr/bin/cut not created: newer or same age version exists
+/.host/cpio: ./usr/bin/du not created: newer or same age version exists
+/.host/cpio: ./usr/bin/head not created: newer or same age version exists
+/.host/cpio: ./usr/bin/install not created: newer or same age version exists
+/.host/cpio: ./usr/bin/kill not created: newer or same age version exists
+/.host/cpio: ./usr/bin/mkfifo not created: newer or same age version exists
+/.host/cpio: ./usr/bin/sort not created: newer or same age version exists
+/.host/cpio: ./usr/bin/tail not created: newer or same age version exists
+/.host/cpio: ./usr/bin/wc not created: newer or same age version exists
+/.host/cpio: ./usr/sbin/chroot not created: newer or same age version exists
+/.host/cpio: ./usr/bin/getopt not created: newer or same age version exists
+/.host/cpio: ./usr/bin/find not created: newer or same age version exists
+/.host/cpio: ./usr/bin/xargs not created: newer or same age version exists
+/.host/cpio: ./usr/bin/awk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/gawk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/rpm not created: newer or same age version exists
+<13>Dec 11 22:40:18 rpmi: setup-2.2.21-alt1 p11+348780.100.1.1 1716835182 installed
+<13>Dec 11 22:40:18 rpmi: filesystem-3.1-alt1 p11+348780.200.1.1 1716835208 installed
+<13>Dec 11 22:40:18 rpmi: glibc-preinstall-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:18 rpmi: glibc-core-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:18 rpmi: libgcc1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:18 rpmi: libacl-2.3.1.0.20.d265-alt1 p11+348779.300.1.1 1716502641 installed
+<13>Dec 11 22:40:18 rpmi: libcap-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:40:18 rpmi: libpcre2-10.46-alt1 p11+393424.100.2.1 1757182560 installed
+<13>Dec 11 22:40:18 rpmi: libselinux-1:3.8-alt2 p11+375090.100.2.1 1741857925 installed
+<13>Dec 11 22:40:18 rpmi: getopt-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:40:18 rpmi: zlib-1.3.1-alt1 sisyphus+342532.100.1.1 1710232285 installed
+<13>Dec 11 22:40:18 rpmi: libzstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:40:18 rpmi: libpopt-1:1.18-alt1 p11+348963.100.1.1 1716579157 installed
+<13>Dec 11 22:40:18 rpmi: libelf-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:40:18 rpmi: findutils-4.9.0.0.9.e5c6-alt1 sisyphus+327286.4700.14.1 1711486980 installed
+<13>Dec 11 22:40:18 rpmi: sed-1:4.9.0.32.5420-alt1 sisyphus+336930.2500.1.1 1703107483 installed
+<13>Dec 11 22:40:18 rpmi: bzlib-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:40:18 rpmi: libattr-2.5.1-alt2 p11+348779.400.1.1 1716502692 installed
+<13>Dec 11 22:40:18 rpmi: libgmp10-6.3.0-alt1 sisyphus+328118.100.2.1 1693294124 installed
+<13>Dec 11 22:40:18 rpmi: libdb4.7-4.7.25-alt13 sisyphus+341099.200.4.1 1709732031 installed
+<13>Dec 11 22:40:18 rpmi: libgpg-error-1.61-alt2 p11+429274.100.10.1 1791562137 installed
+<13>Dec 11 22:40:18 rpmi: libgcrypt20-1.12.2-alt3 p11+429274.200.10.1 1791562269 installed
+<13>Dec 11 22:40:18 rpmi: liblua5.3-5.3.6-alt3 p11+349176.100.1.1 1716623083 installed
+<13>Dec 11 22:40:18 rpmi: liblzma-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:40:18 rpmi: libsha1detectcoll1-1.0.3-alt1 p11+349540.100.1.1 1716808625 installed
+<13>Dec 11 22:40:18 rpmi: librpm7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:40:18 rpmi: bashrc-1.0-alt1 1533298978 installed
+<13>Dec 11 22:40:18 rpmi: sh5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:40:18 rpmi: sh-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:40:18 rpmi: grep-3.11.0.20.dd8f-alt1 p11+348779.1000.1.1 1716503040 installed
+<13>Dec 11 22:40:18 rpmi: terminfo-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:40:18 rpmi: libtinfo6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:40:18 rpmi: libreadline8-8.2.10-alt1 sisyphus+338911.100.4.1 1706717067 installed
+<13>Dec 11 22:40:19 rpmi: coreutils-9.4.0.75.7f2c97-alt1 p11+350390.200.2.1 1717585049 installed
+<13>Dec 11 22:40:19 rpmi: bash5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:40:19 rpmi: bash-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:40:19 rpmi: gawk-5.1.0.0.213.d04f-alt1 p11+348780.1000.1.1 1716836074 installed
+<13>Dec 11 22:40:19 rpmi: rpm-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:40:19 rpmi: fakeroot-1.29-alt3 p11+348779.600.1.1 1716502783 installed
+<13>Dec 11 22:40:20 rpmi: libcrypt-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:40:20 rpmi: perl-parent-0.241-alt1 sisyphus+315289.100.1.1 1676475376 installed
+<13>Dec 11 22:40:21 rpmi: perl-base-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:40:21 rpmi: diffutils-3.10.0.207.774b-alt1 sisyphus+336930.1000.1.1 1703105501 installed
+<13>Dec 11 22:40:21 rpmi: glibc-pthread-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:21 rpmi: gnu-config-2023.01.21-alt1 sisyphus+313857.100.1.1 1674301506 installed
+<13>Dec 11 22:40:21 rpmi: libstdc++6-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:21 rpmi: automake-common-0.4.2-alt1 sisyphus+264199.200.1.1 1609281542 installed
+<13>Dec 11 22:40:21 rpmi: m4-1.4.19.0.15.bb35-alt1 sisyphus+336930.2000.1.1 1703106995 installed
+<13>Dec 11 22:40:21 rpmi: xz-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:40:21 rpmi: tar-1.35.0.20.1cdad4cc-alt1 p11+348780.1400.1.1 1716837788 installed
+<13>Dec 11 22:40:21 rpmi: libtcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:40:21 rpmi: glibc-utils-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:21 rpmi: glibc-kernheaders-generic-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:40:21 rpmi: glibc-kernheaders-x86-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:40:21 rpmi: glibc-kernheaders-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:40:21 rpmi: libmagic-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:40:21 rpmi: libseccomp-2.6.1-alt1 p11+431709.100.2.1 1789652265 installed
+<13>Dec 11 22:40:21 rpmi: psmisc-23.6-alt3 p11+349381.100.1.1 1716737260 installed
+<13>Dec 11 22:40:21 rpmi: libdw-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:40:21 rpmi: libmpfr6-4.2.1-alt1 sisyphus+327740.100.1.1 1692720847 installed
+<13>Dec 11 22:40:22 rpmi: autoconf-common-0.3.2-alt1 sisyphus+264199.100.1.1 1609281515 installed
+<13>Dec 11 22:40:22 rpmi: gzip-1.13-alt3 p11+348780.1100.1.1 1716836206 installed
+<13>Dec 11 22:40:22 rpmi: common-licenses-3.29.0-alt1 p11+434193.100.2.2 1790914544 installed
+<13>Dec 11 22:40:22 rpmi: libcap-ng-0.8.5-alt1 sisyphus+348204.100.1.1 1715863011 installed
+<13>Dec 11 22:40:22 rpmi: autoconf_2.71-2.71-alt3 sisyphus+327753.100.1.1 1692735633 installed
+<13>Dec 11 22:40:22 rpmi: autoconf-2:2.71-alt1 sisyphus+325013.300.1.1 1690141700 installed
+<13>Dec 11 22:40:22 rpmi: libmpc3-1.3.1-alt1 sisyphus+322962.200.2.1 1686691678 installed
+<13>Dec 11 22:40:22 rpmi: debugedit-5.0.0.27.6dd2-alt1 sisyphus+347441.100.1.1 1714777408 installed
+<13>Dec 11 22:40:22 rpmi: libasm-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:40:22 rpmi: elfutils-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:40:22 rpmi: file-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:40:22 rpmi: librpmbuild7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:40:22 rpmi: rpmspec-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:40:22 rpmi: nss_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:40:22 rpmi: libubsan1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:22 rpmi: glibc-nss-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:24 rpmi: glibc-locales-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:24 rpmi: glibc-gconv-modules-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:24 rpmi: iconv-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:25 rpmi: tzdata-2026e-alt0.p11.1 p11+436974.140.3.1 1792498903 installed
+<13>Dec 11 22:40:25 rpmi: glibc-timezones-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:25 rpmi: glibc-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:25 rpmi: perl-threads-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:40:25 rpmi: automake_1.16-1.16.5-alt1 sisyphus+325642.300.5.1 1690582104 installed
+<13>Dec 11 22:40:25 rpmi: automake-1:1.16-alt1 sisyphus+226889.100.2.1 1554763109 installed
+<13>Dec 11 22:40:25 rpmi: perl-CPAN-Meta-Requirements-2.143-alt1 sisyphus+323462.100.1.1 1687421801 installed
+<13>Dec 11 22:40:25 rpmi: rpm-build-perl-0.85-alt6 sisyphus+335974.100.1.1 1701887945 installed
+<13>Dec 11 22:40:25 rpmi: which-2.20-alt2.qa1 p11+349768.100.1.1 1716936615 installed
+<13>Dec 11 22:40:25 rpmi: rpm-macros-systemd-6-alt2 p11+356646.100.26.1 1729360985 installed
+<13>Dec 11 22:40:25 rpmi: rpm-macros-python-0.43.2-alt1 sisyphus+271106.100.1.1 1619868598 installed
+<13>Dec 11 22:40:25 rpmi: rpm-build-file-4.26-alt18 p11+349465.100.1.1 1716791164 installed
+<13>Dec 11 22:40:25 rpmi: patch-2.7.6.0.27.7623-alt1 sisyphus+336930.2300.1.1 1703107341 installed
+<13>Dec 11 22:40:25 rpmi: make-2:4.4.0-alt2 p11+349160.100.1.1 1716618644 installed
+<13>Dec 11 22:40:25 rpmi: libtool-common-0.2.3-alt1 p11+349000.100.1.1 1716588432 installed
+<13>Dec 11 22:40:25 rpmi: libproc2_1-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:40:25 rpmi: libbeecrypt7-4.2.1-alt8 p11+348779.500.1.1 1716502739 installed
+<13>Dec 11 22:40:25 rpmi: librpm-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:40:25 rpmi: librpmbuild-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:40:25 rpmi: libzio-1.06-alt1 p11+349029.100.1.2 1716613752 installed
+<13>Dec 11 22:40:25 rpmi: info-install-7.1-alt1 sisyphus+338907.200.3.1 1706718831 installed
+<13>Dec 11 22:40:25 rpmi: xml-common-0.6.3-alt15 sisyphus+276099.100.1.1 1624817971 installed
+<13>Dec 11 22:40:25 rpmi: libxml2-1:2.12.10-alt3 p11+438062.100.4.1 1793344761 installed
+<13>Dec 11 22:40:26 rpmi: libunistring2-0.9.10-alt1 p11+349006.100.1.2 1716604783 installed
+<13>Dec 11 22:40:26 rpmi: gettext-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:40:26 rpmi: libvtv0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:26 rpmi: liblsan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:26 rpmi: libhwasan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:26 rpmi: libitm1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:26 rpmi: libtsan2-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:26 rpmi: libasan8-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:26 rpmi: libatomic1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:26 rpmi: libffi8-1:3.5.1-alt1 p11+392680.100.2.1 1757920520 installed
+<13>Dec 11 22:40:26 rpmi: glib2-locales-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:40:26 rpmi: glib2-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:40:26 rpmi: pkg-config-0.29.2-alt3 p11+349359.100.1.1 1716728182 installed
+<13>Dec 11 22:40:26 rpmi: libcrypt-devel-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:40:26 rpmi: sysvinit-utils-3.00-alt2 p11+349606.100.1.1 1716833073 installed
+<13>Dec 11 22:40:26 rpmi: emacs-base-0.0.11-alt1 sisyphus+307458.200.1.1 1664286951 installed
+<13>Dec 11 22:40:26 rpmi: gcc-common-1.4.28-alt1 sisyphus+348678.100.1.1 1716396142 installed
+<13>Dec 11 22:40:27 rpmi: cpp13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:27 rpmi: cpp-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:40:27 rpmi: cpio-2.15-alt1 sisyphus+338924.100.1.1 1706126736 installed
+<13>Dec 11 22:40:27 rpmi: chkconfig-1.3.59-alt4 p11+348779.100.1.1 1716502552 installed
+<13>Dec 11 22:40:27 rpmi: bzip2-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:40:27 rpmi: bison-runtime-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:40:27 rpmi: bison-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:40:27 rpmi: libsframe1-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:40:27 rpmi: libctf-nobfd0-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:40:28 rpmi: binutils-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:40:28 rpmi: gettext-tools-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:40:28 rpmi: libtool_2.4-2.4.7-alt5 sisyphus+341963.200.3.1 1711659208 installed
+<13>Dec 11 22:40:28 rpmi: libtool-3:2.4.2-alt7 1533461531 installed
+<13>Dec 11 22:40:28 rpmi: zstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:40:28 rpmi: vim-minimal-4:9.2.1067-alt1 p11+432562.100.1.1 1789141908 installed
+<13>Dec 11 22:40:28 rpmi: vitmp-1.0-alt4.qa1 p11+349756.100.1.1 1716928764 installed
+<13>Dec 11 22:40:28 rpmi: rootfiles-alt-alt14 p11+370924.100.1.1 1737597750 installed
+<13>Dec 11 22:40:28 rpmi: setarch-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:40:28 rpmi: libsmartcols-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:40:28 rpmi: libuuid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:40:28 rpmi: libblkid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:40:28 rpmi: libmount-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:40:28 rpmi: libudev1-1:258.9-alt1 p11+424648.100.13.1 1791305222 installed
+<13>Dec 11 22:40:28 rpmi: libgpm-1.20.1-alt19 sisyphus+328124.100.1.1 1693248097 installed
+<13>Dec 11 22:40:28 rpmi: libncursesw6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:40:28 rpmi: procps-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:40:28 rpmi: libaudit-common-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:40:28 rpmi: libaudit1-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:40:28 rpmi: shadow-convert-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:40:28 rpmi: libcap-utils-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:40:28 rpmi: control-0.8.0-alt3 p11+361706.100.1.1 1730789114 installed
+<13>Dec 11 22:40:29 rpmi: passwdqc-control-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:40:29 rpmi: libpasswdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:40:29 rpmi: pam-config-control-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:40:29 rpmi: pam0_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:40:29 rpmi: pam-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:40:29 rpmi: pam0_mktemp-1.1.1-alt4 p11+349331.100.1.1 1716719151 installed
+<13>Dec 11 22:40:29 rpmi: pam0_passwdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:40:29 rpmi: pam-config-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:40:29 rpmi: libpam0-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:40:29 rpmi: pam0_userpass-1.0.2-alt7 p11+349333.100.1.1 1716720034 installed
+<13>Dec 11 22:40:29 rpmi: tcb-utils-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:40:29 rpmi: shadow-utils-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:40:29 rpmi: etcskel-2.0.17-alt1 p11+348780.700.1.1 1716836002 installed
+<13>Dec 11 22:40:29 rpmi: util-linux-control-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:40:30 rpmi: util-linux-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:40:30 rpmi: libtic6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:40:30 rpmi: termutils-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:40:30 rpmi: libshell-0.4.13-alt1 sisyphus+340108.100.1.1 1707399175 installed
+<13>Dec 11 22:40:30 rpmi: service-0.5.34-alt1 p11+404496.100.1.1 1767600927 installed
+<13>Dec 11 22:40:30 rpmi: kernel-headers-common-1.2.9-alt1 sisyphus+320648.100.1.1 1684309073 installed
+<13>Dec 11 22:40:30 rpmi: glibc-devel-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:40:31 rpmi: gcc13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:40:31 rpmi: gcc-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:40:31 rpmi: alt-os-release-0.3.0-alt1 p11+397470.100.2.1 1762855343 installed
+<13>Dec 11 22:40:31 rpmi: branding-xalt-kworkstation-release-11.5.0-alt1 p11+437105.200.3.1 1794834239 installed
+<13>Dec 11 22:40:31 rpmi: rpm-macros-python3-0.1.29-alt1 p11+398031.540.1.1 1762796334 installed
+<13>Dec 11 22:40:31 rpmi: rpm-build-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:40:31 rpmi: basesystem-1:sisyphus-alt25 p11+349623.100.2.1 1716844434 installed
+<13>Dec 11 22:40:31 rpmi: time-1:1.7-alt4 p11+349641.100.1.1 1716880527 installed
+<13>Dec 11 22:40:31 rpmi: sisyphus_check-0.8.71-alt1 p11+383039.100.3.1 1749570640 installed
+<86>Dec 11 22:40:36 groupadd[401994]: group added to /etc/group: name=caller, GID=1000
+<86>Dec 11 22:40:36 groupadd[401994]: group added to /etc/gshadow: name=caller
+<86>Dec 11 22:40:36 groupadd[401994]: new group: name=caller, GID=1000
+<86>Dec 11 22:40:36 useradd[402000]: new user: name=caller, UID=1000, GID=1000, home=/, shell=/bin/bash, from=none
+<86>Dec 11 22:40:36 groupadd[402009]: group added to /etc/group: name=rooter, GID=1001
+<86>Dec 11 22:40:36 groupadd[402009]: group added to /etc/gshadow: name=rooter
+<86>Dec 11 22:40:36 groupadd[402009]: new group: name=rooter, GID=1001
+<86>Dec 11 22:40:36 useradd[402015]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Dec 11 22:40:36 groupadd[402024]: group added to /etc/group: name=builder, GID=1002
+<86>Dec 11 22:40:36 groupadd[402024]: group added to /etc/gshadow: name=builder
+<86>Dec 11 22:40:36 groupadd[402024]: new group: name=builder, GID=1002
+<86>Dec 11 22:40:36 useradd[402030]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/shepkin-todo-1.0-alt1.src.rpm (w1.gzdio)
+Installing shepkin-todo-1.0-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.iW7tAc
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/shepkin-todo-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/shepkin-todo-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ install -D -m755 /usr/src/RPM/SOURCES/shepkin-todo /usr/src/tmp/shepkin-todo-buildroot/usr/bin/shepkin-todo
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/shepkin-todo-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/shepkin-todo-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/shepkin-todo-buildroot/ (default)
+Compressing files in /usr/src/tmp/shepkin-todo-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/shepkin-todo-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/shepkin-todo-buildroot
+Processing files: shepkin-todo-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.t8x7vA
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.vF4oJE
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+find-requires: FINDPACKAGE-COMMANDS: cat dialog flock grep mkdir mktemp sed
+Requires: /bin/bash, coreutils, dialog, grep, sed, util-linux
+Wrote: /usr/src/RPM/SRPMS/shepkin-todo-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/noarch/shepkin-todo-1.0-alt1.noarch.rpm (w2.lzdio)
+0.58user 0.32system 0:02.42elapsed 37%CPU (0avgtext+0avgdata 8428maxresident)k
+0inputs+280outputs (0major+93430minor)pagefaults 0swaps
+PASS 6.5 Сборка первоначального тега
+PASS 6.6 Метаданные, файлы и зависимости
+warning: refs/tags/1.1-alt2 5e4e4aa7ea4179b8759e7ddd99dc6b0842ebf115 is not a commit!
+Note: switching to '206eead8214404643efea9e5149482905e7c6abd'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+/.host/cpio: ./usr/bin/cat not created: newer or same age version exists
+/.host/cpio: ./usr/bin/cut not created: newer or same age version exists
+/.host/cpio: ./usr/bin/du not created: newer or same age version exists
+/.host/cpio: ./usr/bin/head not created: newer or same age version exists
+/.host/cpio: ./usr/bin/install not created: newer or same age version exists
+/.host/cpio: ./usr/bin/kill not created: newer or same age version exists
+/.host/cpio: ./usr/bin/mkfifo not created: newer or same age version exists
+/.host/cpio: ./usr/bin/sort not created: newer or same age version exists
+/.host/cpio: ./usr/bin/tail not created: newer or same age version exists
+/.host/cpio: ./usr/bin/wc not created: newer or same age version exists
+/.host/cpio: ./usr/sbin/chroot not created: newer or same age version exists
+/.host/cpio: ./usr/bin/getopt not created: newer or same age version exists
+/.host/cpio: ./usr/bin/find not created: newer or same age version exists
+/.host/cpio: ./usr/bin/xargs not created: newer or same age version exists
+/.host/cpio: ./usr/bin/awk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/gawk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/rpm not created: newer or same age version exists
+<13>Dec 11 22:41:02 rpmi: setup-2.2.21-alt1 p11+348780.100.1.1 1716835182 installed
+<13>Dec 11 22:41:02 rpmi: filesystem-3.1-alt1 p11+348780.200.1.1 1716835208 installed
+<13>Dec 11 22:41:02 rpmi: glibc-preinstall-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:02 rpmi: glibc-core-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:02 rpmi: libgcc1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:02 rpmi: libacl-2.3.1.0.20.d265-alt1 p11+348779.300.1.1 1716502641 installed
+<13>Dec 11 22:41:02 rpmi: libcap-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:41:02 rpmi: libpcre2-10.46-alt1 p11+393424.100.2.1 1757182560 installed
+<13>Dec 11 22:41:02 rpmi: libselinux-1:3.8-alt2 p11+375090.100.2.1 1741857925 installed
+<13>Dec 11 22:41:02 rpmi: getopt-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:41:02 rpmi: zlib-1.3.1-alt1 sisyphus+342532.100.1.1 1710232285 installed
+<13>Dec 11 22:41:02 rpmi: libzstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:41:02 rpmi: libpopt-1:1.18-alt1 p11+348963.100.1.1 1716579157 installed
+<13>Dec 11 22:41:02 rpmi: libelf-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:41:02 rpmi: findutils-4.9.0.0.9.e5c6-alt1 sisyphus+327286.4700.14.1 1711486980 installed
+<13>Dec 11 22:41:02 rpmi: sed-1:4.9.0.32.5420-alt1 sisyphus+336930.2500.1.1 1703107483 installed
+<13>Dec 11 22:41:02 rpmi: bzlib-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:41:02 rpmi: libattr-2.5.1-alt2 p11+348779.400.1.1 1716502692 installed
+<13>Dec 11 22:41:02 rpmi: libgmp10-6.3.0-alt1 sisyphus+328118.100.2.1 1693294124 installed
+<13>Dec 11 22:41:02 rpmi: libdb4.7-4.7.25-alt13 sisyphus+341099.200.4.1 1709732031 installed
+<13>Dec 11 22:41:02 rpmi: libgpg-error-1.61-alt2 p11+429274.100.10.1 1791562137 installed
+<13>Dec 11 22:41:03 rpmi: libgcrypt20-1.12.2-alt3 p11+429274.200.10.1 1791562269 installed
+<13>Dec 11 22:41:03 rpmi: liblua5.3-5.3.6-alt3 p11+349176.100.1.1 1716623083 installed
+<13>Dec 11 22:41:03 rpmi: liblzma-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:41:03 rpmi: libsha1detectcoll1-1.0.3-alt1 p11+349540.100.1.1 1716808625 installed
+<13>Dec 11 22:41:03 rpmi: librpm7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:41:03 rpmi: bashrc-1.0-alt1 1533298978 installed
+<13>Dec 11 22:41:03 rpmi: sh5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:41:03 rpmi: sh-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:41:03 rpmi: grep-3.11.0.20.dd8f-alt1 p11+348779.1000.1.1 1716503040 installed
+<13>Dec 11 22:41:03 rpmi: terminfo-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:41:03 rpmi: libtinfo6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:41:03 rpmi: libreadline8-8.2.10-alt1 sisyphus+338911.100.4.1 1706717067 installed
+<13>Dec 11 22:41:03 rpmi: coreutils-9.4.0.75.7f2c97-alt1 p11+350390.200.2.1 1717585049 installed
+<13>Dec 11 22:41:03 rpmi: bash5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:41:03 rpmi: bash-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:41:03 rpmi: gawk-5.1.0.0.213.d04f-alt1 p11+348780.1000.1.1 1716836074 installed
+<13>Dec 11 22:41:03 rpmi: rpm-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:41:03 rpmi: fakeroot-1.29-alt3 p11+348779.600.1.1 1716502783 installed
+<13>Dec 11 22:41:05 rpmi: libcrypt-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:41:05 rpmi: perl-parent-0.241-alt1 sisyphus+315289.100.1.1 1676475376 installed
+<13>Dec 11 22:41:05 rpmi: perl-base-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:41:05 rpmi: diffutils-3.10.0.207.774b-alt1 sisyphus+336930.1000.1.1 1703105501 installed
+<13>Dec 11 22:41:05 rpmi: glibc-pthread-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:05 rpmi: gnu-config-2023.01.21-alt1 sisyphus+313857.100.1.1 1674301506 installed
+<13>Dec 11 22:41:05 rpmi: libstdc++6-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:05 rpmi: automake-common-0.4.2-alt1 sisyphus+264199.200.1.1 1609281542 installed
+<13>Dec 11 22:41:05 rpmi: m4-1.4.19.0.15.bb35-alt1 sisyphus+336930.2000.1.1 1703106995 installed
+<13>Dec 11 22:41:05 rpmi: xz-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:41:05 rpmi: tar-1.35.0.20.1cdad4cc-alt1 p11+348780.1400.1.1 1716837788 installed
+<13>Dec 11 22:41:05 rpmi: libtcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:41:05 rpmi: glibc-utils-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:05 rpmi: glibc-kernheaders-generic-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:41:05 rpmi: glibc-kernheaders-x86-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:41:05 rpmi: glibc-kernheaders-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:41:05 rpmi: libmagic-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:41:05 rpmi: libseccomp-2.6.1-alt1 p11+431709.100.2.1 1789652265 installed
+<13>Dec 11 22:41:05 rpmi: psmisc-23.6-alt3 p11+349381.100.1.1 1716737260 installed
+<13>Dec 11 22:41:05 rpmi: libdw-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:41:06 rpmi: libmpfr6-4.2.1-alt1 sisyphus+327740.100.1.1 1692720847 installed
+<13>Dec 11 22:41:06 rpmi: autoconf-common-0.3.2-alt1 sisyphus+264199.100.1.1 1609281515 installed
+<13>Dec 11 22:41:06 rpmi: gzip-1.13-alt3 p11+348780.1100.1.1 1716836206 installed
+<13>Dec 11 22:41:06 rpmi: common-licenses-3.29.0-alt1 p11+434193.100.2.2 1790914544 installed
+<13>Dec 11 22:41:06 rpmi: libcap-ng-0.8.5-alt1 sisyphus+348204.100.1.1 1715863011 installed
+<13>Dec 11 22:41:06 rpmi: autoconf_2.71-2.71-alt3 sisyphus+327753.100.1.1 1692735633 installed
+<13>Dec 11 22:41:06 rpmi: autoconf-2:2.71-alt1 sisyphus+325013.300.1.1 1690141700 installed
+<13>Dec 11 22:41:06 rpmi: libmpc3-1.3.1-alt1 sisyphus+322962.200.2.1 1686691678 installed
+<13>Dec 11 22:41:06 rpmi: debugedit-5.0.0.27.6dd2-alt1 sisyphus+347441.100.1.1 1714777408 installed
+<13>Dec 11 22:41:06 rpmi: libasm-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:41:06 rpmi: elfutils-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:41:06 rpmi: file-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:41:06 rpmi: librpmbuild7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:41:06 rpmi: rpmspec-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:41:06 rpmi: nss_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:41:06 rpmi: libubsan1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:06 rpmi: glibc-nss-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:08 rpmi: glibc-locales-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:08 rpmi: glibc-gconv-modules-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:08 rpmi: iconv-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:08 rpmi: tzdata-2026e-alt0.p11.1 p11+436974.140.3.1 1792498903 installed
+<13>Dec 11 22:41:09 rpmi: glibc-timezones-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:09 rpmi: glibc-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:09 rpmi: perl-threads-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:41:09 rpmi: automake_1.16-1.16.5-alt1 sisyphus+325642.300.5.1 1690582104 installed
+<13>Dec 11 22:41:09 rpmi: automake-1:1.16-alt1 sisyphus+226889.100.2.1 1554763109 installed
+<13>Dec 11 22:41:09 rpmi: perl-CPAN-Meta-Requirements-2.143-alt1 sisyphus+323462.100.1.1 1687421801 installed
+<13>Dec 11 22:41:09 rpmi: rpm-build-perl-0.85-alt6 sisyphus+335974.100.1.1 1701887945 installed
+<13>Dec 11 22:41:09 rpmi: which-2.20-alt2.qa1 p11+349768.100.1.1 1716936615 installed
+<13>Dec 11 22:41:09 rpmi: rpm-macros-systemd-6-alt2 p11+356646.100.26.1 1729360985 installed
+<13>Dec 11 22:41:09 rpmi: rpm-macros-python-0.43.2-alt1 sisyphus+271106.100.1.1 1619868598 installed
+<13>Dec 11 22:41:09 rpmi: rpm-build-file-4.26-alt18 p11+349465.100.1.1 1716791164 installed
+<13>Dec 11 22:41:09 rpmi: patch-2.7.6.0.27.7623-alt1 sisyphus+336930.2300.1.1 1703107341 installed
+<13>Dec 11 22:41:09 rpmi: make-2:4.4.0-alt2 p11+349160.100.1.1 1716618644 installed
+<13>Dec 11 22:41:09 rpmi: libtool-common-0.2.3-alt1 p11+349000.100.1.1 1716588432 installed
+<13>Dec 11 22:41:09 rpmi: libproc2_1-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:41:09 rpmi: libbeecrypt7-4.2.1-alt8 p11+348779.500.1.1 1716502739 installed
+<13>Dec 11 22:41:09 rpmi: librpm-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:41:09 rpmi: librpmbuild-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:41:09 rpmi: libzio-1.06-alt1 p11+349029.100.1.2 1716613752 installed
+<13>Dec 11 22:41:09 rpmi: info-install-7.1-alt1 sisyphus+338907.200.3.1 1706718831 installed
+<13>Dec 11 22:41:09 rpmi: xml-common-0.6.3-alt15 sisyphus+276099.100.1.1 1624817971 installed
+<13>Dec 11 22:41:09 rpmi: libxml2-1:2.12.10-alt3 p11+438062.100.4.1 1793344761 installed
+<13>Dec 11 22:41:09 rpmi: libunistring2-0.9.10-alt1 p11+349006.100.1.2 1716604783 installed
+<13>Dec 11 22:41:09 rpmi: gettext-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:41:09 rpmi: libvtv0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:09 rpmi: liblsan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:09 rpmi: libhwasan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:09 rpmi: libitm1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:09 rpmi: libtsan2-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:09 rpmi: libasan8-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:09 rpmi: libatomic1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:09 rpmi: libffi8-1:3.5.1-alt1 p11+392680.100.2.1 1757920520 installed
+<13>Dec 11 22:41:10 rpmi: glib2-locales-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:41:10 rpmi: glib2-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:41:10 rpmi: pkg-config-0.29.2-alt3 p11+349359.100.1.1 1716728182 installed
+<13>Dec 11 22:41:10 rpmi: libcrypt-devel-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:41:10 rpmi: sysvinit-utils-3.00-alt2 p11+349606.100.1.1 1716833073 installed
+<13>Dec 11 22:41:10 rpmi: emacs-base-0.0.11-alt1 sisyphus+307458.200.1.1 1664286951 installed
+<13>Dec 11 22:41:10 rpmi: gcc-common-1.4.28-alt1 sisyphus+348678.100.1.1 1716396142 installed
+<13>Dec 11 22:41:10 rpmi: cpp13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:10 rpmi: cpp-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:41:10 rpmi: cpio-2.15-alt1 sisyphus+338924.100.1.1 1706126736 installed
+<13>Dec 11 22:41:10 rpmi: chkconfig-1.3.59-alt4 p11+348779.100.1.1 1716502552 installed
+<13>Dec 11 22:41:10 rpmi: bzip2-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:41:11 rpmi: bison-runtime-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:41:11 rpmi: bison-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:41:11 rpmi: libsframe1-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:41:11 rpmi: libctf-nobfd0-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:41:11 rpmi: binutils-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:41:11 rpmi: gettext-tools-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:41:11 rpmi: libtool_2.4-2.4.7-alt5 sisyphus+341963.200.3.1 1711659208 installed
+<13>Dec 11 22:41:11 rpmi: libtool-3:2.4.2-alt7 1533461531 installed
+<13>Dec 11 22:41:11 rpmi: zstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:41:11 rpmi: vim-minimal-4:9.2.1067-alt1 p11+432562.100.1.1 1789141908 installed
+<13>Dec 11 22:41:11 rpmi: vitmp-1.0-alt4.qa1 p11+349756.100.1.1 1716928764 installed
+<13>Dec 11 22:41:11 rpmi: rootfiles-alt-alt14 p11+370924.100.1.1 1737597750 installed
+<13>Dec 11 22:41:11 rpmi: setarch-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:41:11 rpmi: libsmartcols-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:41:11 rpmi: libuuid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:41:11 rpmi: libblkid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:41:12 rpmi: libmount-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:41:12 rpmi: libudev1-1:258.9-alt1 p11+424648.100.13.1 1791305222 installed
+<13>Dec 11 22:41:12 rpmi: libgpm-1.20.1-alt19 sisyphus+328124.100.1.1 1693248097 installed
+<13>Dec 11 22:41:12 rpmi: libncursesw6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:41:12 rpmi: procps-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:41:12 rpmi: libaudit-common-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:41:12 rpmi: libaudit1-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:41:12 rpmi: shadow-convert-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:41:12 rpmi: libcap-utils-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:41:12 rpmi: control-0.8.0-alt3 p11+361706.100.1.1 1730789114 installed
+<13>Dec 11 22:41:12 rpmi: passwdqc-control-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:41:12 rpmi: libpasswdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:41:12 rpmi: pam-config-control-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:41:12 rpmi: pam0_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:41:12 rpmi: pam-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:41:12 rpmi: pam0_mktemp-1.1.1-alt4 p11+349331.100.1.1 1716719151 installed
+<13>Dec 11 22:41:12 rpmi: pam0_passwdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:41:12 rpmi: pam-config-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:41:12 rpmi: libpam0-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:41:12 rpmi: pam0_userpass-1.0.2-alt7 p11+349333.100.1.1 1716720034 installed
+<13>Dec 11 22:41:12 rpmi: tcb-utils-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:41:12 rpmi: shadow-utils-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:41:12 rpmi: etcskel-2.0.17-alt1 p11+348780.700.1.1 1716836002 installed
+<13>Dec 11 22:41:13 rpmi: util-linux-control-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:41:13 rpmi: util-linux-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:41:13 rpmi: libtic6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:41:13 rpmi: termutils-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:41:13 rpmi: libshell-0.4.13-alt1 sisyphus+340108.100.1.1 1707399175 installed
+<13>Dec 11 22:41:13 rpmi: service-0.5.34-alt1 p11+404496.100.1.1 1767600927 installed
+<13>Dec 11 22:41:13 rpmi: kernel-headers-common-1.2.9-alt1 sisyphus+320648.100.1.1 1684309073 installed
+<13>Dec 11 22:41:13 rpmi: glibc-devel-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:14 rpmi: gcc13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:14 rpmi: gcc-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:41:14 rpmi: alt-os-release-0.3.0-alt1 p11+397470.100.2.1 1762855343 installed
+<13>Dec 11 22:41:14 rpmi: branding-xalt-kworkstation-release-11.5.0-alt1 p11+437105.200.3.1 1794834239 installed
+<13>Dec 11 22:41:14 rpmi: rpm-macros-python3-0.1.29-alt1 p11+398031.540.1.1 1762796334 installed
+<13>Dec 11 22:41:14 rpmi: rpm-build-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:41:14 rpmi: basesystem-1:sisyphus-alt25 p11+349623.100.2.1 1716844434 installed
+<13>Dec 11 22:41:14 rpmi: time-1:1.7-alt4 p11+349641.100.1.1 1716880527 installed
+<13>Dec 11 22:41:14 rpmi: sisyphus_check-0.8.71-alt1 p11+383039.100.3.1 1749570640 installed
+<86>Dec 11 22:41:18 groupadd[405404]: group added to /etc/group: name=caller, GID=1000
+<86>Dec 11 22:41:18 groupadd[405404]: group added to /etc/gshadow: name=caller
+<86>Dec 11 22:41:18 groupadd[405404]: new group: name=caller, GID=1000
+<86>Dec 11 22:41:18 useradd[405410]: new user: name=caller, UID=1000, GID=1000, home=/, shell=/bin/bash, from=none
+<86>Dec 11 22:41:18 groupadd[405419]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 11 22:41:18 groupadd[405419]: group added to /etc/gshadow: name=rooter
+<86>Dec 11 22:41:18 groupadd[405419]: new group: name=rooter, GID=1003
+<86>Dec 11 22:41:18 useradd[405425]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 11 22:41:18 groupadd[405434]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 11 22:41:18 groupadd[405434]: group added to /etc/gshadow: name=builder
+<86>Dec 11 22:41:18 groupadd[405434]: new group: name=builder, GID=1004
+<86>Dec 11 22:41:18 useradd[405440]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/shepkin-todo-1.1-alt2.src.rpm (w1.gzdio)
+Installing shepkin-todo-1.1-alt2.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.cDsxfM
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/shepkin-todo-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/shepkin-todo-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ install -D -m755 /usr/src/RPM/SOURCES/shepkin-todo /usr/src/tmp/shepkin-todo-buildroot/usr/bin/shepkin-todo
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/shepkin-todo-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/shepkin-todo-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/shepkin-todo-buildroot/ (default)
+Compressing files in /usr/src/tmp/shepkin-todo-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/shepkin-todo-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/shepkin-todo-buildroot
+Processing files: shepkin-todo-1.1-alt2
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.6tW4fF
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.j5TKsl
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+find-requires: FINDPACKAGE-COMMANDS: cat dialog flock grep mkdir mktemp sed
+Requires: /bin/bash, coreutils, dialog, grep, sed, util-linux
+Wrote: /usr/src/RPM/SRPMS/shepkin-todo-1.1-alt2.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/noarch/shepkin-todo-1.1-alt2.noarch.rpm (w2.lzdio)
+0.55user 0.26system 0:02.34elapsed 34%CPU (0avgtext+0avgdata 8432maxresident)k
+920inputs+288outputs (11major+93625minor)pagefaults 0swaps
+PASS 7.4 Сборка и метаданные новой версии
+<13>Dec 11 22:41:32 rpmi: libdialog-1.3.20171209-alt2 sisyphus+328094.100.1.1 1693228848 installed
+<13>Dec 11 22:41:32 rpmi: dialog-1.3.20171209-alt2 sisyphus+328094.100.1.1 1693228848 installed
+<13>Dec 11 22:41:32 rpm: shepkin-todo-1.1-alt2 1797028889 installed
+Добавлена задача 1.
+Добавлена задача 2.
+Добавлена задача 3.
+Выполнена задача 2.
+Выполнена задача 1.
+Выполнена задача 3.
+PASS 7.4 Установленная новая версия и count
+<13>Dec 11 22:41:36 rpmi: libdialog-1.3.20171209-alt2 sisyphus+328094.100.1.1 1693228848 installed
+<13>Dec 11 22:41:36 rpmi: dialog-1.3.20171209-alt2 sisyphus+328094.100.1.1 1693228848 installed
+<13>Dec 11 22:41:37 rpm: shepkin-todo-1.0-alt1 1797028847 installed
+Добавлена задача 1.
+Добавлена задача 2.
+Добавлена задача 3.
+Выполнена задача 2.
+PASS 7.5 Установленная старая версия без count
+
+Сетевые проверки
+027f4b599b8fc656d3386a54094fa6288f241ffe	refs/tags/1.0-alt1
+5e4e4aa7ea4179b8759e7ddd99dc6b0842ebf115	refs/tags/1.1-alt2
+PASS 7.6 Оба опубликованных тега
+/.host/cpio: ./usr/bin/cat not created: newer or same age version exists
+/.host/cpio: ./usr/bin/cut not created: newer or same age version exists
+/.host/cpio: ./usr/bin/du not created: newer or same age version exists
+/.host/cpio: ./usr/bin/head not created: newer or same age version exists
+/.host/cpio: ./usr/bin/install not created: newer or same age version exists
+/.host/cpio: ./usr/bin/kill not created: newer or same age version exists
+/.host/cpio: ./usr/bin/mkfifo not created: newer or same age version exists
+/.host/cpio: ./usr/bin/sort not created: newer or same age version exists
+/.host/cpio: ./usr/bin/tail not created: newer or same age version exists
+/.host/cpio: ./usr/bin/wc not created: newer or same age version exists
+/.host/cpio: ./usr/sbin/chroot not created: newer or same age version exists
+/.host/cpio: ./usr/bin/getopt not created: newer or same age version exists
+/.host/cpio: ./usr/bin/find not created: newer or same age version exists
+/.host/cpio: ./usr/bin/xargs not created: newer or same age version exists
+/.host/cpio: ./usr/bin/awk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/gawk not created: newer or same age version exists
+/.host/cpio: ./usr/bin/rpm not created: newer or same age version exists
+<13>Dec 11 22:41:53 rpmi: setup-2.2.21-alt1 p11+348780.100.1.1 1716835182 installed
+<13>Dec 11 22:41:53 rpmi: filesystem-3.1-alt1 p11+348780.200.1.1 1716835208 installed
+<13>Dec 11 22:41:53 rpmi: glibc-preinstall-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:54 rpmi: glibc-core-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:54 rpmi: libgcc1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:54 rpmi: libacl-2.3.1.0.20.d265-alt1 p11+348779.300.1.1 1716502641 installed
+<13>Dec 11 22:41:54 rpmi: libcap-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:41:54 rpmi: libpcre2-10.46-alt1 p11+393424.100.2.1 1757182560 installed
+<13>Dec 11 22:41:54 rpmi: libselinux-1:3.8-alt2 p11+375090.100.2.1 1741857925 installed
+<13>Dec 11 22:41:54 rpmi: getopt-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:41:54 rpmi: zlib-1.3.1-alt1 sisyphus+342532.100.1.1 1710232285 installed
+<13>Dec 11 22:41:54 rpmi: libzstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:41:54 rpmi: libpopt-1:1.18-alt1 p11+348963.100.1.1 1716579157 installed
+<13>Dec 11 22:41:54 rpmi: libelf-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:41:54 rpmi: findutils-4.9.0.0.9.e5c6-alt1 sisyphus+327286.4700.14.1 1711486980 installed
+<13>Dec 11 22:41:54 rpmi: sed-1:4.9.0.32.5420-alt1 sisyphus+336930.2500.1.1 1703107483 installed
+<13>Dec 11 22:41:54 rpmi: bzlib-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:41:54 rpmi: libattr-2.5.1-alt2 p11+348779.400.1.1 1716502692 installed
+<13>Dec 11 22:41:54 rpmi: libgmp10-6.3.0-alt1 sisyphus+328118.100.2.1 1693294124 installed
+<13>Dec 11 22:41:54 rpmi: libdb4.7-4.7.25-alt13 sisyphus+341099.200.4.1 1709732031 installed
+<13>Dec 11 22:41:54 rpmi: libgpg-error-1.61-alt2 p11+429274.100.10.1 1791562137 installed
+<13>Dec 11 22:41:54 rpmi: libgcrypt20-1.12.2-alt3 p11+429274.200.10.1 1791562269 installed
+<13>Dec 11 22:41:54 rpmi: liblua5.3-5.3.6-alt3 p11+349176.100.1.1 1716623083 installed
+<13>Dec 11 22:41:54 rpmi: liblzma-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:41:54 rpmi: libsha1detectcoll1-1.0.3-alt1 p11+349540.100.1.1 1716808625 installed
+<13>Dec 11 22:41:54 rpmi: librpm7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:41:54 rpmi: bashrc-1.0-alt1 1533298978 installed
+<13>Dec 11 22:41:54 rpmi: sh5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:41:54 rpmi: sh-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:41:54 rpmi: grep-3.11.0.20.dd8f-alt1 p11+348779.1000.1.1 1716503040 installed
+<13>Dec 11 22:41:54 rpmi: terminfo-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:41:54 rpmi: libtinfo6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:41:54 rpmi: libreadline8-8.2.10-alt1 sisyphus+338911.100.4.1 1706717067 installed
+<13>Dec 11 22:41:54 rpmi: coreutils-9.4.0.75.7f2c97-alt1 p11+350390.200.2.1 1717585049 installed
+<13>Dec 11 22:41:54 rpmi: bash5-5.2.37-alt1 p11+364786.100.1.1 1733981156 installed
+<13>Dec 11 22:41:54 rpmi: bash-5.2.15-alt1 p11+348780.500.1.1 1716835625 installed
+<13>Dec 11 22:41:54 rpmi: gawk-5.1.0.0.213.d04f-alt1 p11+348780.1000.1.1 1716836074 installed
+<13>Dec 11 22:41:54 rpmi: rpm-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:41:54 rpmi: fakeroot-1.29-alt3 p11+348779.600.1.1 1716502783 installed
+<13>Dec 11 22:41:56 rpmi: libcrypt-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:41:56 rpmi: perl-parent-0.241-alt1 sisyphus+315289.100.1.1 1676475376 installed
+<13>Dec 11 22:41:56 rpmi: perl-base-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:41:56 rpmi: diffutils-3.10.0.207.774b-alt1 sisyphus+336930.1000.1.1 1703105501 installed
+<13>Dec 11 22:41:56 rpmi: glibc-pthread-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:56 rpmi: gnu-config-2023.01.21-alt1 sisyphus+313857.100.1.1 1674301506 installed
+<13>Dec 11 22:41:56 rpmi: libstdc++6-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:56 rpmi: automake-common-0.4.2-alt1 sisyphus+264199.200.1.1 1609281542 installed
+<13>Dec 11 22:41:56 rpmi: m4-1.4.19.0.15.bb35-alt1 sisyphus+336930.2000.1.1 1703106995 installed
+<13>Dec 11 22:41:56 rpmi: xz-5.4.5-alt1 p11+348780.1600.1.1 1716837944 installed
+<13>Dec 11 22:41:57 rpmi: tar-1.35.0.20.1cdad4cc-alt1 p11+348780.1400.1.1 1716837788 installed
+<13>Dec 11 22:41:57 rpmi: libtcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:41:57 rpmi: glibc-utils-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:57 rpmi: glibc-kernheaders-generic-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:41:57 rpmi: glibc-kernheaders-x86-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:41:57 rpmi: glibc-kernheaders-6.18-alt1 p11+413702.100.2.1 1775223363 installed
+<13>Dec 11 22:41:57 rpmi: libmagic-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:41:57 rpmi: libseccomp-2.6.1-alt1 p11+431709.100.2.1 1789652265 installed
+<13>Dec 11 22:41:57 rpmi: psmisc-23.6-alt3 p11+349381.100.1.1 1716737260 installed
+<13>Dec 11 22:41:57 rpmi: libdw-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:41:57 rpmi: libmpfr6-4.2.1-alt1 sisyphus+327740.100.1.1 1692720847 installed
+<13>Dec 11 22:41:57 rpmi: autoconf-common-0.3.2-alt1 sisyphus+264199.100.1.1 1609281515 installed
+<13>Dec 11 22:41:57 rpmi: gzip-1.13-alt3 p11+348780.1100.1.1 1716836206 installed
+<13>Dec 11 22:41:57 rpmi: common-licenses-3.29.0-alt1 p11+434193.100.2.2 1790914544 installed
+<13>Dec 11 22:41:57 rpmi: libcap-ng-0.8.5-alt1 sisyphus+348204.100.1.1 1715863011 installed
+<13>Dec 11 22:41:57 rpmi: autoconf_2.71-2.71-alt3 sisyphus+327753.100.1.1 1692735633 installed
+<13>Dec 11 22:41:57 rpmi: autoconf-2:2.71-alt1 sisyphus+325013.300.1.1 1690141700 installed
+<13>Dec 11 22:41:57 rpmi: libmpc3-1.3.1-alt1 sisyphus+322962.200.2.1 1686691678 installed
+<13>Dec 11 22:41:57 rpmi: debugedit-5.0.0.27.6dd2-alt1 sisyphus+347441.100.1.1 1714777408 installed
+<13>Dec 11 22:41:57 rpmi: libasm-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:41:57 rpmi: elfutils-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 11 22:41:58 rpmi: file-5.45-alt1 p11+348779.700.1.1 1716502839 installed
+<13>Dec 11 22:41:58 rpmi: librpmbuild7-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:41:58 rpmi: rpmspec-4.13.0.1-alt45 p11+418689.100.2.1 1781016121 installed
+<13>Dec 11 22:41:58 rpmi: nss_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:41:58 rpmi: libubsan1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:41:58 rpmi: glibc-nss-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:41:59 rpmi: glibc-locales-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:42:00 rpmi: glibc-gconv-modules-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:42:00 rpmi: iconv-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:42:00 rpmi: tzdata-2026e-alt0.p11.1 p11+436974.140.3.1 1792498903 installed
+<13>Dec 11 22:42:00 rpmi: glibc-timezones-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:42:00 rpmi: glibc-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:42:00 rpmi: perl-threads-1:5.38.4-alt1.p11 p11+415674.400.4.1 1776697020 installed
+<13>Dec 11 22:42:00 rpmi: automake_1.16-1.16.5-alt1 sisyphus+325642.300.5.1 1690582104 installed
+<13>Dec 11 22:42:00 rpmi: automake-1:1.16-alt1 sisyphus+226889.100.2.1 1554763109 installed
+<13>Dec 11 22:42:00 rpmi: perl-CPAN-Meta-Requirements-2.143-alt1 sisyphus+323462.100.1.1 1687421801 installed
+<13>Dec 11 22:42:00 rpmi: rpm-build-perl-0.85-alt6 sisyphus+335974.100.1.1 1701887945 installed
+<13>Dec 11 22:42:00 rpmi: which-2.20-alt2.qa1 p11+349768.100.1.1 1716936615 installed
+<13>Dec 11 22:42:00 rpmi: rpm-macros-systemd-6-alt2 p11+356646.100.26.1 1729360985 installed
+<13>Dec 11 22:42:00 rpmi: rpm-macros-python-0.43.2-alt1 sisyphus+271106.100.1.1 1619868598 installed
+<13>Dec 11 22:42:00 rpmi: rpm-build-file-4.26-alt18 p11+349465.100.1.1 1716791164 installed
+<13>Dec 11 22:42:00 rpmi: patch-2.7.6.0.27.7623-alt1 sisyphus+336930.2300.1.1 1703107341 installed
+<13>Dec 11 22:42:00 rpmi: make-2:4.4.0-alt2 p11+349160.100.1.1 1716618644 installed
+<13>Dec 11 22:42:00 rpmi: libtool-common-0.2.3-alt1 p11+349000.100.1.1 1716588432 installed
+<13>Dec 11 22:42:00 rpmi: libproc2_1-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:42:00 rpmi: libbeecrypt7-4.2.1-alt8 p11+348779.500.1.1 1716502739 installed
+<13>Dec 11 22:42:00 rpmi: librpm-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:42:00 rpmi: librpmbuild-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:42:00 rpmi: libzio-1.06-alt1 p11+349029.100.1.2 1716613752 installed
+<13>Dec 11 22:42:00 rpmi: info-install-7.1-alt1 sisyphus+338907.200.3.1 1706718831 installed
+<13>Dec 11 22:42:00 rpmi: xml-common-0.6.3-alt15 sisyphus+276099.100.1.1 1624817971 installed
+<13>Dec 11 22:42:00 rpmi: libxml2-1:2.12.10-alt3 p11+438062.100.4.1 1793344761 installed
+<13>Dec 11 22:42:00 rpmi: libunistring2-0.9.10-alt1 p11+349006.100.1.2 1716604783 installed
+<13>Dec 11 22:42:00 rpmi: gettext-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:42:00 rpmi: libvtv0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:42:01 rpmi: liblsan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:42:01 rpmi: libhwasan0-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:42:01 rpmi: libitm1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:42:01 rpmi: libtsan2-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:42:01 rpmi: libasan8-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:42:01 rpmi: libatomic1-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:42:01 rpmi: libffi8-1:3.5.1-alt1 p11+392680.100.2.1 1757920520 installed
+<13>Dec 11 22:42:01 rpmi: glib2-locales-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:42:01 rpmi: glib2-2.84.4-alt1.1 p11+443787.100.2.1 1797327668 installed
+<13>Dec 11 22:42:01 rpmi: pkg-config-0.29.2-alt3 p11+349359.100.1.1 1716728182 installed
+<13>Dec 11 22:42:01 rpmi: libcrypt-devel-4.4.36-alt1 sisyphus+335411.100.1.1 1701329049 installed
+<13>Dec 11 22:42:01 rpmi: sysvinit-utils-3.00-alt2 p11+349606.100.1.1 1716833073 installed
+<13>Dec 11 22:42:01 rpmi: emacs-base-0.0.11-alt1 sisyphus+307458.200.1.1 1664286951 installed
+<13>Dec 11 22:42:01 rpmi: gcc-common-1.4.28-alt1 sisyphus+348678.100.1.1 1716396142 installed
+<13>Dec 11 22:42:02 rpmi: cpp13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:42:02 rpmi: cpp-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:42:02 rpmi: cpio-2.15-alt1 sisyphus+338924.100.1.1 1706126736 installed
+<13>Dec 11 22:42:02 rpmi: chkconfig-1.3.59-alt4 p11+348779.100.1.1 1716502552 installed
+<13>Dec 11 22:42:02 rpmi: bzip2-1:1.0.8-alt3 sisyphus+327286.5000.14.1 1711487039 installed
+<13>Dec 11 22:42:02 rpmi: bison-runtime-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:42:02 rpmi: bison-3.8.2-alt1 sisyphus+336930.400.1.1 1703105149 installed
+<13>Dec 11 22:42:02 rpmi: libsframe1-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:42:02 rpmi: libctf-nobfd0-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:42:02 rpmi: binutils-1:2.41-alt2 p11+425562.100.1.1 1784279362 installed
+<13>Dec 11 22:42:02 rpmi: gettext-tools-0.21-alt2 sisyphus+328153.300.3.1 1693315380 installed
+<13>Dec 11 22:42:02 rpmi: libtool_2.4-2.4.7-alt5 sisyphus+341963.200.3.1 1711659208 installed
+<13>Dec 11 22:42:02 rpmi: libtool-3:2.4.2-alt7 1533461531 installed
+<13>Dec 11 22:42:02 rpmi: zstd-1.5.5-alt3 p11+442992.200.4.1 1796754010 installed
+<13>Dec 11 22:42:02 rpmi: vim-minimal-4:9.2.1067-alt1 p11+432562.100.1.1 1789141908 installed
+<13>Dec 11 22:42:02 rpmi: vitmp-1.0-alt4.qa1 p11+349756.100.1.1 1716928764 installed
+<13>Dec 11 22:42:02 rpmi: rootfiles-alt-alt14 p11+370924.100.1.1 1737597750 installed
+<13>Dec 11 22:42:02 rpmi: setarch-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:42:02 rpmi: libsmartcols-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:42:02 rpmi: libuuid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:42:02 rpmi: libblkid-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:42:03 rpmi: libmount-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:42:03 rpmi: libudev1-1:258.9-alt1 p11+424648.100.13.1 1791305222 installed
+<13>Dec 11 22:42:03 rpmi: libgpm-1.20.1-alt19 sisyphus+328124.100.1.1 1693248097 installed
+<13>Dec 11 22:42:03 rpmi: libncursesw6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:42:03 rpmi: procps-4.0.7-alt2 p11+438925.200.2.1 1794384209 installed
+<13>Dec 11 22:42:03 rpmi: libaudit-common-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:42:03 rpmi: libaudit1-4.2.2-alt1 p11+443402.100.2.1 1796829241 installed
+<13>Dec 11 22:42:03 rpmi: shadow-convert-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:42:03 rpmi: libcap-utils-1:2.69-alt2 p11+364189.200.11.1 1738139020 installed
+<13>Dec 11 22:42:03 rpmi: control-0.8.0-alt3 p11+361706.100.1.1 1730789114 installed
+<13>Dec 11 22:42:03 rpmi: passwdqc-control-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:42:03 rpmi: libpasswdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:42:03 rpmi: pam-config-control-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:42:03 rpmi: pam0_tcb-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:42:03 rpmi: pam-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:42:03 rpmi: pam0_mktemp-1.1.1-alt4 p11+349331.100.1.1 1716719151 installed
+<13>Dec 11 22:42:03 rpmi: pam0_passwdqc-2.0.3-alt3 p11+405461.100.1.1 1768762099 installed
+<13>Dec 11 22:42:03 rpmi: pam-config-1.10.0-alt0.p11.2 p11+405959.20.5.1 1781550898 installed
+<13>Dec 11 22:42:03 rpmi: libpam0-1.7.1-alt1 p11+390642.100.1.1 1753279873 installed
+<13>Dec 11 22:42:03 rpmi: pam0_userpass-1.0.2-alt7 p11+349333.100.1.1 1716720034 installed
+<13>Dec 11 22:42:03 rpmi: tcb-utils-1.2-alt2 p11+349608.100.1.3 1716834520 installed
+<13>Dec 11 22:42:03 rpmi: shadow-utils-1:4.17.4-alt4 p11+434070.200.2.1 1790187847 installed
+<13>Dec 11 22:42:03 rpmi: etcskel-2.0.17-alt1 p11+348780.700.1.1 1716836002 installed
+<13>Dec 11 22:42:03 rpmi: util-linux-control-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:42:04 rpmi: util-linux-2.39.2-alt2 p11+375427.100.8.1 1744210694 installed
+<13>Dec 11 22:42:04 rpmi: libtic6-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:42:04 rpmi: termutils-6.5.20250705-alt1 p11+414777.100.1.1 1775807998 installed
+<13>Dec 11 22:42:04 rpmi: libshell-0.4.13-alt1 sisyphus+340108.100.1.1 1707399175 installed
+<13>Dec 11 22:42:04 rpmi: service-0.5.34-alt1 p11+404496.100.1.1 1767600927 installed
+<13>Dec 11 22:42:04 rpmi: kernel-headers-common-1.2.9-alt1 sisyphus+320648.100.1.1 1684309073 installed
+<13>Dec 11 22:42:04 rpmi: glibc-devel-6:2.38.0.223.f053ff-alt1.p11.1 p11+422743.100.3.2 1782898848 installed
+<13>Dec 11 22:42:05 rpmi: gcc13-13.2.1-alt3 sisyphus+339335.100.1.1 1706563486 installed
+<13>Dec 11 22:42:05 rpmi: gcc-13-alt1 sisyphus+323337.300.1.1 1687267966 installed
+<13>Dec 11 22:42:05 rpmi: alt-os-release-0.3.0-alt1 p11+397470.100.2.1 1762855343 installed
+<13>Dec 11 22:42:05 rpmi: branding-xalt-kworkstation-release-11.5.0-alt1 p11+437105.200.3.1 1794834239 installed
+<13>Dec 11 22:42:05 rpmi: rpm-macros-python3-0.1.29-alt1 p11+398031.540.1.1 1762796334 installed
+<13>Dec 11 22:42:05 rpmi: rpm-build-4.0.4.212-alt1 p11+418655.300.5.1 1782823081 installed
+<13>Dec 11 22:42:05 rpmi: basesystem-1:sisyphus-alt25 p11+349623.100.2.1 1716844434 installed
+<13>Dec 11 22:42:05 rpmi: time-1:1.7-alt4 p11+349641.100.1.1 1716880527 installed
+<13>Dec 11 22:42:05 rpmi: sisyphus_check-0.8.71-alt1 p11+383039.100.3.1 1749570640 installed
+<86>Dec 11 22:42:09 groupadd[410048]: group added to /etc/group: name=caller, GID=1000
+<86>Dec 11 22:42:09 groupadd[410048]: group added to /etc/gshadow: name=caller
+<86>Dec 11 22:42:09 groupadd[410048]: new group: name=caller, GID=1000
+<86>Dec 11 22:42:09 useradd[410054]: new user: name=caller, UID=1000, GID=1000, home=/, shell=/bin/bash, from=none
+<86>Dec 11 22:42:09 groupadd[410063]: group added to /etc/group: name=rooter, GID=1001
+<86>Dec 11 22:42:09 groupadd[410063]: group added to /etc/gshadow: name=rooter
+<86>Dec 11 22:42:09 groupadd[410063]: new group: name=rooter, GID=1001
+<86>Dec 11 22:42:09 useradd[410069]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Dec 11 22:42:09 groupadd[410078]: group added to /etc/group: name=builder, GID=1002
+<86>Dec 11 22:42:09 groupadd[410078]: group added to /etc/gshadow: name=builder
+<86>Dec 11 22:42:09 groupadd[410078]: new group: name=builder, GID=1002
+<86>Dec 11 22:42:09 useradd[410084]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/shepkin-todo-1.1-alt2.src.rpm (w1.gzdio)
+Installing shepkin-todo-1.1-alt2.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.w6Eh25
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/shepkin-todo-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/shepkin-todo-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ install -D -m755 /usr/src/RPM/SOURCES/shepkin-todo /usr/src/tmp/shepkin-todo-buildroot/usr/bin/shepkin-todo
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/shepkin-todo-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/shepkin-todo-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/shepkin-todo-buildroot/ (default)
+Compressing files in /usr/src/tmp/shepkin-todo-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/shepkin-todo-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/shepkin-todo-buildroot
+Processing files: shepkin-todo-1.1-alt2
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.C82WZ2
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.X5Juyu
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+find-requires: FINDPACKAGE-COMMANDS: cat dialog flock grep mkdir mktemp sed
+Requires: /bin/bash, coreutils, dialog, grep, sed, util-linux
+Wrote: /usr/src/RPM/SRPMS/shepkin-todo-1.1-alt2.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/noarch/shepkin-todo-1.1-alt2.noarch.rpm (w2.lzdio)
+0.53user 0.23system 0:02.31elapsed 33%CPU (0avgtext+0avgdata 8584maxresident)k
+128inputs+288outputs (2major+94104minor)pagefaults 0swaps
+PASS 7.6 Сборка из свежего клона
+
+PASS=41 FAIL=0 SKIP=0 TOTAL=41

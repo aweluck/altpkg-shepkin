@@ -1,0 +1,7 @@
+W: Release files for some repositories could not be retrieved or authenticated. Such repositories are being ignored.
+E: Failed to fetch http://ftp.altlinux.org/pub/distributions/ALTLinux/p11/branch/x86_64/base/release  Connection failed
+W: Release files for some repositories could not be retrieved or authenticated. Such repositories are being ignored.
+E: Failed to fetch http://ftp.altlinux.org/pub/distributions/ALTLinux/p11/branch/x86_64-i586/base/release  Connection failed
+W: Release files for some repositories could not be retrieved or authenticated. Such repositories are being ignored.
+E: Failed to fetch http://ftp.altlinux.org/pub/distributions/ALTLinux/p11/branch/noarch/base/release  Connection failed
+E: Some index files failed to download. They have been ignored, or old ones used instead.

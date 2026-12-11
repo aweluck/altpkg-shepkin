@@ -1,0 +1,14 @@
+cd — это встроенная команда bash
+read — это встроенная команда bash
+echo — это встроенная команда bash
+echo является /usr/bin/echo
+echo является /bin/echo
+grep является /usr/bin/grep
+grep является /bin/grep
+ls — это псевдонимом для «ls --color=auto»
+ls является /usr/bin/ls
+ls является /bin/ls
+sort является /usr/bin/sort
+sort является /bin/sort
+ll — это псевдонимом для «ls -l»
+alias ll='ls -l'

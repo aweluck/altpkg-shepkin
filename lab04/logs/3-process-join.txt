@@ -1,0 +1,8 @@
+1 root systemd
+2 root kthreadd
+3 root pool_workqueue_release
+4 root kworker/R-kvfree_rcu_reclaim
+5 root kworker/R-rcu_gp
+6 root kworker/R-sync_wq
+7 root kworker/R-slub_flushwq
+8 root kworker/R-netns

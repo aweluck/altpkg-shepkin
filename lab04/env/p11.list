@@ -1,0 +1,2 @@
+rpm [p11] https://mirror.yandex.ru/altlinux p11/branch/x86_64 classic
+rpm [p11] https://mirror.yandex.ru/altlinux p11/branch/noarch classic

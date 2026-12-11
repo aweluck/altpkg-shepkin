@@ -1,0 +1,2 @@
+b9fb37338044d31aa97a1eef12a1432324a19bb9e0181dd6702b31db0c48b8c5  /home/user/work/shepkin/artifacts/lab04/direct/shepkin-todo-1.0-alt1.noarch.rpm
+7804b76a17e97ebf8aa05ab6a6f179ace5673dbcf7983136ccb026a6f92da1d4  /home/user/work/shepkin/artifacts/lab04/RPM/SRPMS/shepkin-todo-1.0-alt1.src.rpm

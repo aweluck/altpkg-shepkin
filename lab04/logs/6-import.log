@@ -1,0 +1,7 @@
+[srpms (root-commit) f407afb] 1.0-alt1
+ 3 files changed, 185 insertions(+)
+ create mode 100644 .gear/rules
+ create mode 100755 shepkin-todo
+ create mode 100644 shepkin-todo.spec
+gear-srpmimport: Imported /home/user/work/shepkin/artifacts/lab04/RPM/SRPMS/shepkin-todo-1.0-alt1.src.rpm
+gear-srpmimport: Created master branch

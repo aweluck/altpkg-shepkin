@@ -1,0 +1,1 @@
+shepkin-todo 1.0-alt1 noarch Shepkin V.A. <shepkin@altlinux.org>

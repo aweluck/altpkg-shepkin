@@ -1,0 +1,35 @@
+Script started on 2026-12-12 00:08:02+03:00 [TERM="xterm-256color" TTY="/dev/pts/8" COLUMNS="158" LINES="37"]
+]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0m[K[32m[user@alt lab04]$ [0m./sources/temp-demo.sh normal wait
+[?2004lFile: /home/user/work/shepkin/artifacts/lab04/signal/tmp.jfzj5ImWQp
+PID: 341122
+3
+Press Enter to continue: 
+]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0mecho $?
+[?2004l0
+]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0mclear
+[?2004l[H[2J[3J]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0m./sources/temp-demo.sh error wait
+[?2004lFile: /home/user/work/shepkin/artifacts/lab04/signal/tmp.cO0K7YDMFe
+PID: 341131
+3
+Press Enter to continue: 
+Requested error
+]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0mecho $?
+[?2004l7
+]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0mclear
+[?2004l[H[2J[3J]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0m./sources/temp-demo.sh normal wait
+[?2004lFile: /home/user/work/shepkin/artifacts/lab04/signal/tmp.740WODPUpu
+PID: 341140
+3
+Press Enter to continue: ^C]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0mecho $?
+[?2004l130
+]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0mclear
+[?2004l[H[2J[3J]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0m./sources/temp-demo.sh normal wait
+[?2004lFile: /home/user/work/shepkin/artifacts/lab04/signal/tmp.CgkkQEZXKC
+PID: 341149
+3
+Press Enter to continue: ]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0mecho $?
+[?2004l143
+]0;user@alt: /home/user/work/shepkin/lab04-work/lab04[?2004h[32m[user@alt lab04]$ [0m[K[32m[user@alt lab04]$ [0mexit
+[?2004lexit
+
+Script done on 2026-12-12 00:12:31+03:00 [COMMAND_EXIT_CODE="0"]

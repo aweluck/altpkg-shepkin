@@ -1,0 +1,1 @@
+mktemp: слишком мало X в шаблоне «/tmp/.private/user/tmp.eiUd8pMtnl/demo.XX»

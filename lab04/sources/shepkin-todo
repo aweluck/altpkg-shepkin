@@ -1,0 +1,161 @@
+#!/bin/bash
+# SPDX-License-Identifier: MIT
+
+umask 077
+dir="${XDG_CONFIG_HOME:-$HOME/.config}/shepkin-todo"
+tasks="$dir/tasks.txt"
+
+fail() {
+    echo "$1" >&2
+    return 2
+}
+
+with_tasks() (
+    mkdir -p -- "$dir" || return 1
+    exec 9>"$dir/.lock" || return 1
+    flock -x 9 || return 1
+    if [[ ! -e $tasks ]]; then
+        : > "$tasks" || return 1
+    fi
+    "$@"
+)
+
+add_task() {
+    local text=$1 id last=0
+    [[ $text == *[![:space:]]* && $text != *'|'* &&
+        $text != *$'\n'* && $text != *$'\r'* ]] ||
+        { fail 'Введите текст без символа | и перевода строки.'; return 2; }
+    while IFS='|' read -r id _; do
+        last=$id
+    done < "$tasks"
+    id=$((last + 1))
+    printf '%s|todo|%s\n' "$id" "$text" >> "$tasks" || return 1
+    printf 'Добавлена задача %s.\n' "$id"
+}
+
+list_tasks() {
+    local id status text state
+    for state in todo 'done'; do
+        if [[ $state == todo ]]; then
+            echo 'Невыполненные:'
+        else
+            echo 'Выполненные:'
+        fi
+        while IFS='|' read -r id status text; do
+            if [[ $status == "$state" ]]; then
+                printf '%s. %s\n' "$id" "$text"
+            fi
+        done < "$tasks"
+    done
+}
+
+done_task() {
+    local id=$1
+    [[ $id =~ ^[1-9][0-9]*$ ]] ||
+        { fail 'Идентификатор должен быть положительным целым числом.'; return 2; }
+    grep -q "^$id|" "$tasks" ||
+        { fail "Задача $id не найдена."; return 2; }
+    sed -i "s/^$id|todo|/$id|done|/" "$tasks" || return 1
+    printf 'Выполнена задача %s.\n' "$id"
+}
+
+pending_tasks() {
+    local id state text
+    while IFS='|' read -r id state text; do
+        if [[ $state == todo ]]; then
+            printf '%s|%s\n' "$id" "$text"
+        fi
+    done < "$tasks"
+}
+
+menu() {
+    local action text id result pending status
+    local -a args
+    choice=$(mktemp) || return 1
+    trap 'rm -f -- "$choice"' EXIT
+    trap 'exit 130' INT
+    trap 'exit 143' TERM
+    with_tasks : || return 1
+
+    while true; do
+        dialog --clear --title 'Shepkin TODO' --menu 'Выберите действие' 15 62 5 \
+        add 'Добавить задачу' list 'Показать список задач' \
+        'done' 'Отметить задачу выполненной' exit 'Выход' 2>"$choice"
+        status=$?
+        if (( status != 0 )); then
+            if [[ -s $choice ]]; then
+                cat "$choice" >&2
+                return 1
+            fi
+            return 0
+        fi
+        IFS= read -r action < "$choice"
+        case "$action" in
+            add)
+                if ! dialog --inputbox 'Текст задачи' 9 62 2>"$choice"; then
+                    continue
+                fi
+                IFS= read -r text < "$choice"
+                result=$(with_tasks add_task "$text" 2>&1) ;;
+            list)
+                result=$(with_tasks list_tasks 2>&1) ;;
+            done)
+                pending=$(with_tasks pending_tasks) || return 1
+                args=()
+                if [[ -z $pending ]]; then
+                    result='Нет невыполненных задач.'
+                else
+                    while IFS='|' read -r id text; do
+                        args+=("$id" "Задача: $text")
+                    done <<< "$pending"
+                    if ! dialog --menu 'Невыполненные задачи' 15 70 8 \
+                        "${args[@]}" 2>"$choice"; then
+                        continue
+                    fi
+                    IFS= read -r id < "$choice"
+                    result=$(with_tasks done_task "$id" 2>&1)
+                fi ;;
+            exit) return 0 ;;
+        esac
+        dialog --msgbox "$result" 17 70
+    done
+}
+
+if (( $# == 0 )); then
+    menu
+    exit $?
+fi
+
+case "$1" in
+    add)
+        (( $# == 2 )) || { fail 'Использование: shepkin-todo add ТЕКСТ'; exit 2; }
+        with_tasks add_task "$2" ;;
+    list)
+        (( $# == 1 )) || { fail 'Использование: shepkin-todo list'; exit 2; }
+        with_tasks list_tasks ;;
+    done)
+        (( $# == 2 )) || { fail 'Использование: shepkin-todo done ID'; exit 2; }
+        with_tasks done_task "$2" ;;
+    *)
+        fail "Неизвестная команда: $1" ;;
+esac
+
+# Copyright (c) 2026 Shepkin V. A.
+#
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+#
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+#
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.

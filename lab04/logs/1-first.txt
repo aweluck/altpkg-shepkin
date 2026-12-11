@@ -1,0 +1,2 @@
+ls: cannot access 'no-such-path': No such file or directory
+sources

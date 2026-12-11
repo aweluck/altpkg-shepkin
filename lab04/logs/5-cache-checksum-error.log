@@ -1,0 +1,338 @@
+Чтение списков пакетов...
+Построение дерева зависимостей...
+Selected version rpm-build#4.0.4.212-alt1:p11+418655.300.5.1@1782823081 for rpm-build>=0:4.0.4-alt21
+Version kernel-headers-common#1.2.9-alt1:sisyphus+320648.100.1.1@1684309073 for kernel-headers-common>=0:1.1.4-alt1 is already selected for install
+Selected version sisyphus_check#0.8.71-alt1:p11+383039.100.3.1@1749570640 for sisyphus_check>=0:0.7.3
+Следующие дополнительные пакеты будут установлены:
+  alt-os-release                      libmount
+  autoconf                            libmpc3
+  autoconf-common                     libmpfr6
+  autoconf_2.71                       libncursesw6
+  automake                            libpam0
+  automake-common                     libpasswdqc
+  automake_1.16                       libpcre2
+  bash                                libpopt
+  bash5                               libproc2_1
+  bashrc                              libreadline8
+  binutils                            librpm
+  bison                               librpm7
+  bison-runtime                       librpmbuild
+  branding-xalt-kworkstation-release  librpmbuild7
+  bzip2                               libseccomp
+  bzlib                               libselinux
+  chkconfig                           libsframe1
+  common-licenses                     libsha1detectcoll1
+  control                             libshell
+  coreutils                           libsmartcols
+  cpio                                libstdc++6
+  cpp                                 libtcb
+  cpp13                               libtic6
+  debugedit                           libtinfo6
+  diffutils                           libtool
+  elfutils                            libtool-common
+  emacs-base                          libtool_2.4
+  etcskel                             libtsan2
+  file                                libubsan1
+  filesystem                          libudev1
+  findutils                           libunistring2
+  gawk                                libuuid
+  gcc                                 libvtv0
+  gcc-common                          libxml2
+  gcc13                               libzio
+  getopt                              libzstd
+  gettext                             m4
+  gettext-tools                       make
+  glib2                               nss_tcb
+  glib2-locales                       pam
+  glibc                               pam-config
+  glibc-core                          pam-config-control
+  glibc-devel                         pam0_mktemp
+  glibc-gconv-modules                 pam0_passwdqc
+  glibc-kernheaders                   pam0_tcb
+  glibc-kernheaders-generic           pam0_userpass
+  glibc-kernheaders-x86               passwdqc-control
+  glibc-locales                       patch
+  glibc-nss                           perl-CPAN-Meta-Requirements
+  glibc-preinstall                    perl-base
+  glibc-pthread                       perl-parent
+  glibc-timezones                     perl-threads
+  glibc-utils                         pkg-config
+  gnu-config                          procps
+  grep                                psmisc
+  gzip                                rootfiles
+  iconv                               rpm
+  info-install                        rpm-build
+  kernel-headers-common               rpm-build-file
+  libacl                              rpm-build-perl
+  libasan8                            rpm-macros-python
+  libasm                              rpm-macros-python3
+  libatomic1                          rpm-macros-systemd
+  libattr                             rpmspec
+  libaudit-common                     sed
+  libaudit1                           service
+  libbeecrypt7                        setarch
+  libblkid                            setup
+  libcap                              sh
+  libcap-ng                           sh5
+  libcap-utils                        shadow-convert
+  libcrypt                            shadow-utils
+  libcrypt-devel                      sisyphus_check
+  libctf-nobfd0                       sysvinit-utils
+  libdb4.7                            tar
+  libdw                               tcb-utils
+  libelf                              terminfo
+  libffi8                             termutils
+  libgcc1                             tzdata
+  libgcrypt20                         util-linux
+  libgmp10                            util-linux-control
+  libgpg-error                        vim-minimal
+  libgpm                              vitmp
+  libhwasan0                          which
+  libitm1                             xml-common
+  liblsan0                            xz
+  liblua5.3                           zlib
+  liblzma                             zstd
+  libmagic
+Следующие НОВЫЕ пакеты будут установлены:
+  alt-os-release                      libmount
+  autoconf                            libmpc3
+  autoconf-common                     libmpfr6
+  autoconf_2.71                       libncursesw6
+  automake                            libpam0
+  automake-common                     libpasswdqc
+  automake_1.16                       libpcre2
+  basesystem                          libpopt
+  bash                                libproc2_1
+  bash5                               libreadline8
+  bashrc                              librpm
+  binutils                            librpm7
+  bison                               librpmbuild
+  bison-runtime                       librpmbuild7
+  branding-xalt-kworkstation-release  libseccomp
+  bzip2                               libselinux
+  bzlib                               libsframe1
+  chkconfig                           libsha1detectcoll1
+  common-licenses                     libshell
+  control                             libsmartcols
+  coreutils                           libstdc++6
+  cpio                                libtcb
+  cpp                                 libtic6
+  cpp13                               libtinfo6
+  debugedit                           libtool
+  diffutils                           libtool-common
+  elfutils                            libtool_2.4
+  emacs-base                          libtsan2
+  etcskel                             libubsan1
+  file                                libudev1
+  filesystem                          libunistring2
+  findutils                           libuuid
+  gawk                                libvtv0
+  gcc                                 libxml2
+  gcc-common                          libzio
+  gcc13                               libzstd
+  getopt                              m4
+  gettext                             make
+  gettext-tools                       nss_tcb
+  glib2                               pam
+  glib2-locales                       pam-config
+  glibc                               pam-config-control
+  glibc-core                          pam0_mktemp
+  glibc-devel                         pam0_passwdqc
+  glibc-gconv-modules                 pam0_tcb
+  glibc-kernheaders                   pam0_userpass
+  glibc-kernheaders-generic           passwdqc-control
+  glibc-kernheaders-x86               patch
+  glibc-locales                       perl-CPAN-Meta-Requirements
+  glibc-nss                           perl-base
+  glibc-preinstall                    perl-parent
+  glibc-pthread                       perl-threads
+  glibc-timezones                     pkg-config
+  glibc-utils                         procps
+  gnu-config                          psmisc
+  grep                                rootfiles
+  gzip                                rpm
+  iconv                               rpm-build
+  info-install                        rpm-build-file
+  kernel-headers-common               rpm-build-perl
+  libacl                              rpm-macros-python
+  libasan8                            rpm-macros-python3
+  libasm                              rpm-macros-systemd
+  libatomic1                          rpmspec
+  libattr                             sed
+  libaudit-common                     service
+  libaudit1                           setarch
+  libbeecrypt7                        setup
+  libblkid                            sh
+  libcap                              sh5
+  libcap-ng                           shadow-convert
+  libcap-utils                        shadow-utils
+  libcrypt                            sisyphus_check
+  libcrypt-devel                      sysvinit-utils
+  libctf-nobfd0                       tar
+  libdb4.7                            tcb-utils
+  libdw                               terminfo
+  libelf                              termutils
+  libffi8                             time
+  libgcc1                             tzdata
+  libgcrypt20                         util-linux
+  libgmp10                            util-linux-control
+  libgpg-error                        vim-minimal
+  libgpm                              vitmp
+  libhwasan0                          which
+  libitm1                             xml-common
+  liblsan0                            xz
+  liblua5.3                           zlib
+  liblzma                             zstd
+  libmagic
+0 будет обновлено, 179 новых установлено, 0 пакетов будет удалено и 0 не будет обновлено.
+Необходимо получить 73,7MB/86,8MB архивов.
+После распаковки потребуется дополнительно 516MB дискового пространства.
+Получено: 1 http://127.0.0.1:8761 p11/branch/x86_64/classic libtic6 6.5.20250705-alt1:p11+414777.100.1.1@1775807998 [45,7kB]
+Получено: 2 http://127.0.0.1:8761 p11/branch/x86_64/classic termutils 6.5.20250705-alt1:p11+414777.100.1.1@1775807998 [100kB]
+Получено: 3 http://127.0.0.1:8761 p11/branch/x86_64/classic libcap-utils 1:2.69-alt2:p11+364189.200.11.1@1738139020 [36,6kB]
+Получено: 4 http://127.0.0.1:8761 p11/branch/noarch/classic control 0.8.0-alt3:p11+361706.100.1.1@1730789114 [15,5kB]
+Получено: 5 http://127.0.0.1:8761 p11/branch/noarch/classic passwdqc-control 2.0.3-alt3:p11+405461.100.1.1@1768762099 [12,2kB]
+Получено: 6 http://127.0.0.1:8761 p11/branch/x86_64/classic libpasswdqc 2.0.3-alt3:p11+405461.100.1.1@1768762099 [51,4kB]
+Получено: 7 http://127.0.0.1:8761 p11/branch/x86_64/classic libcrypt 4.4.36-alt1:sisyphus+335411.100.1.1@1701329049 [87,8kB]
+Получено: 8 http://127.0.0.1:8761 p11/branch/noarch/classic libaudit-common 4.2.2-alt1:p11+443402.100.2.1@1796829241 [20,9kB]
+Получено: 9 http://127.0.0.1:8761 p11/branch/x86_64/classic libcap-ng 0.8.5-alt1:sisyphus+348204.100.1.1@1715863011 [24,7kB]
+Получено: 10 http://127.0.0.1:8761 p11/branch/x86_64/classic libaudit1 4.2.2-alt1:p11+443402.100.2.1@1796829241 [55,2kB]
+Получено: 11 http://127.0.0.1:8761 p11/branch/x86_64/classic libtcb 1.2-alt2:p11+349608.100.1.3@1716834520 [23,3kB]
+Получено: 12 http://127.0.0.1:8761 p11/branch/x86_64/classic nss_tcb 1.2-alt2:p11+349608.100.1.3@1716834520 [14,9kB]
+Получено: 13 http://127.0.0.1:8761 p11/branch/x86_64/classic pam0_tcb 1.2-alt2:p11+349608.100.1.3@1716834520 [31,3kB]
+Получено: 14 http://127.0.0.1:8761 p11/branch/x86_64/classic pam 1.7.1-alt1:p11+390642.100.1.1@1753279873 [374kB]
+Получено: 15 http://127.0.0.1:8761 p11/branch/x86_64/classic pam0_mktemp 1.1.1-alt4:p11+349331.100.1.1@1716719151 [10,9kB]
+Получено: 16 http://127.0.0.1:8761 p11/branch/x86_64/classic pam0_passwdqc 2.0.3-alt3:p11+405461.100.1.1@1768762099 [19,1kB]
+Получено: 17 http://127.0.0.1:8761 p11/branch/x86_64/classic diffutils 3.10.0.207.774b-alt1:sisyphus+336930.1000.1.1@1703105501 [327kB]
+Получено: 18 http://127.0.0.1:8761 p11/branch/noarch/classic pam-config-control 1.10.0-alt0.p11.2:p11+405959.20.5.1@1781550898 [12,4kB]
+Получено: 19 http://127.0.0.1:8761 p11/branch/noarch/classic pam-config 1.10.0-alt0.p11.2:p11+405959.20.5.1@1781550898 [21,9kB]
+Получено: 20 http://127.0.0.1:8761 p11/branch/x86_64/classic libpam0 1.7.1-alt1:p11+390642.100.1.1@1753279873 [68,2kB]
+Получено: 21 http://127.0.0.1:8761 p11/branch/x86_64/classic libgpm 1.20.1-alt19:sisyphus+328124.100.1.1@1693248097 [21,2kB]
+Получено: 22 http://127.0.0.1:8761 p11/branch/x86_64/classic libncursesw6 6.5.20250705-alt1:p11+414777.100.1.1@1775807998 [151kB]
+Получено: 23 http://127.0.0.1:8761 p11/branch/x86_64/classic libudev1 1:258.9-alt1:p11+424648.100.13.1@1791305222 [146kB]
+Получено: 24 http://127.0.0.1:8761 p11/branch/noarch/classic util-linux-control 2.39.2-alt2:p11+375427.100.8.1@1744210694 [54,6kB]
+Получено: 25 http://127.0.0.1:8761 p11/branch/x86_64/classic libuuid 2.39.2-alt2:p11+375427.100.8.1@1744210694 [66,8kB]
+Получено: 26 http://127.0.0.1:8761 p11/branch/x86_64/classic libblkid 2.39.2-alt2:p11+375427.100.8.1@1744210694 [149kB]
+Получено: 27 http://127.0.0.1:8761 p11/branch/x86_64/classic libmount 2.39.2-alt2:p11+375427.100.8.1@1744210694 [175kB]
+Получено: 28 http://127.0.0.1:8761 p11/branch/x86_64/classic libsmartcols 2.39.2-alt2:p11+375427.100.8.1@1744210694 [94,5kB]
+Получено: 29 http://127.0.0.1:8761 p11/branch/x86_64/classic setarch 2.39.2-alt2:p11+375427.100.8.1@1744210694 [64,2kB]
+Получено: 30 http://127.0.0.1:8761 p11/branch/x86_64/classic util-linux 2.39.2-alt2:p11+375427.100.8.1@1744210694 [2239kB]
+Получено: 31 http://127.0.0.1:8761 p11/branch/noarch/classic libshell 0.4.13-alt1:sisyphus+340108.100.1.1@1707399175 [56,3kB]
+Получено: 32 http://127.0.0.1:8761 p11/branch/noarch/classic alt-os-release 0.3.0-alt1:p11+397470.100.2.1@1762855343 [4030B]
+Получено: 33 http://127.0.0.1:8761 p11/branch/noarch/classic branding-xalt-kworkstation-release 11.5.0-alt1:p11+437105.200.3.1@1794834239 [33,3kB]
+Получено: 34 http://127.0.0.1:8761 p11/branch/noarch/classic common-licenses 3.29.0-alt1:p11+434193.100.2.2@1790914544 [522kB]
+Получено: 35 http://127.0.0.1:8761 p11/branch/x86_64/classic shadow-convert 1:4.17.4-alt4:p11+434070.200.2.1@1790187847 [57,4kB]
+Получено: 36 http://127.0.0.1:8761 p11/branch/x86_64/classic tcb-utils 1.2-alt2:p11+349608.100.1.3@1716834520 [22,0kB]
+Получено: 37 http://127.0.0.1:8761 p11/branch/x86_64/classic pam0_userpass 1.0.2-alt7:p11+349333.100.1.1@1716720034 [10,3kB]
+Получено: 38 http://127.0.0.1:8761 p11/branch/x86_64/classic shadow-utils 1:4.17.4-alt4:p11+434070.200.2.1@1790187847 [490kB]
+Получено: 39 http://127.0.0.1:8761 p11/branch/x86_64/classic shadow-utils 1:4.17.4-alt4:p11+434070.200.2.1@1790187847 [490kB]
+Получено: 40 http://127.0.0.1:8761 p11/branch/noarch/classic etcskel 2.0.17-alt1:p11+348780.700.1.1@1716836002 [43,8kB]
+Получено: 41 http://127.0.0.1:8761 p11/branch/x86_64/classic gzip 1.13-alt3:p11+348780.1100.1.1@1716836206 [104kB]
+Получено: 42 http://127.0.0.1:8761 p11/branch/noarch/classic perl-parent 0.241-alt1:sisyphus+315289.100.1.1@1676475376 [8005B]
+Получено: 43 http://127.0.0.1:8761 p11/branch/x86_64/classic perl-base 1:5.38.4-alt1.p11:p11+415674.400.4.1@1776697020 [1996kB]
+Получено: 44 http://127.0.0.1:8761 p11/branch/noarch/classic rootfiles alt-alt14:p11+370924.100.1.1@1737597750 [11,7kB]
+Получено: 45 http://127.0.0.1:8761 p11/branch/x86_64/classic tar 1.35.0.20.1cdad4cc-alt1:p11+348780.1400.1.1@1716837788 [744kB]
+Получено: 46 http://127.0.0.1:8761 p11/branch/x86_64/classic vim-minimal 4:9.2.1067-alt1:p11+432562.100.1.1@1789141908 [851kB]
+Получено: 47 http://127.0.0.1:8761 p11/branch/x86_64/classic vitmp 1.0-alt4.qa1:p11+349756.100.1.1@1716928764 [6474B]
+Получено: 48 http://127.0.0.1:8761 p11/branch/x86_64/classic xz 5.4.5-alt1:p11+348780.1600.1.1@1716837944 [156kB]
+Получено: 49 http://127.0.0.1:8761 p11/branch/x86_64/classic zstd 1.5.5-alt3:p11+442992.200.4.1@1796754010 [264kB]
+Получено: 50 http://127.0.0.1:8761 p11/branch/noarch/classic basesystem 1:sisyphus-alt25:p11+349623.100.2.1@1716844434 [8831B]
+Получено: 51 http://127.0.0.1:8761 p11/branch/noarch/classic autoconf-common 0.3.2-alt1:sisyphus+264199.100.1.1@1609281515 [3426B]
+Получено: 52 http://127.0.0.1:8761 p11/branch/x86_64/classic m4 1.4.19.0.15.bb35-alt1:sisyphus+336930.2000.1.1@1703106995 [190kB]
+Получено: 53 http://127.0.0.1:8761 p11/branch/noarch/classic gnu-config 2023.01.21-alt1:sisyphus+313857.100.1.1@1674301506 [29,9kB]
+Получено: 54 http://127.0.0.1:8761 p11/branch/noarch/classic autoconf_2.71 2.71-alt3:sisyphus+327753.100.1.1@1692735633 [613kB]
+Получено: 55 http://127.0.0.1:8761 p11/branch/noarch/classic autoconf 2:2.71-alt1:sisyphus+325013.300.1.1@1690141700 [5216B]
+Получено: 56 http://127.0.0.1:8761 p11/branch/noarch/classic automake-common 0.4.2-alt1:sisyphus+264199.200.1.1@1609281542 [3482B]
+Получено: 57 http://127.0.0.1:8761 p11/branch/x86_64/classic perl-threads 1:5.38.4-alt1.p11:p11+415674.400.4.1@1776697020 [63,0kB]
+Получено: 58 http://127.0.0.1:8761 p11/branch/noarch/classic automake_1.16 1.16.5-alt1:sisyphus+325642.300.5.1@1690582104 [624kB]
+Получено: 59 http://127.0.0.1:8761 p11/branch/noarch/classic automake 1:1.16-alt1:sisyphus+226889.100.2.1@1554763109 [3090B]
+Получено: 60 http://127.0.0.1:8761 p11/branch/x86_64/classic libstdc++6 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [790kB]
+Получено: 61 http://127.0.0.1:8761 p11/branch/x86_64/classic libctf-nobfd0 1:2.41-alt2:p11+425562.100.1.1@1784279362 [115kB]
+Получено: 62 http://127.0.0.1:8761 p11/branch/x86_64/classic libsframe1 1:2.41-alt2:p11+425562.100.1.1@1784279362 [38,3kB]
+Получено: 63 http://127.0.0.1:8761 p11/branch/x86_64/classic binutils 1:2.41-alt2:p11+425562.100.1.1@1784279362 [5007kB]
+Получено: 64 http://127.0.0.1:8761 p11/branch/noarch/classic bison-runtime 3.8.2-alt1:sisyphus+336930.400.1.1@1703105149 [22,4kB]
+Получено: 65 http://127.0.0.1:8761 p11/branch/x86_64/classic bison 3.8.2-alt1:sisyphus+336930.400.1.1@1703105149 [729kB]
+Получено: 66 http://127.0.0.1:8761 p11/branch/x86_64/classic bzip2 1:1.0.8-alt3:sisyphus+327286.5000.14.1@1711487039 [46,2kB]
+Получено: 67 http://127.0.0.1:8761 p11/branch/x86_64/classic chkconfig 1.3.59-alt4:p11+348779.100.1.1@1716502552 [119kB]
+Получено: 68 http://127.0.0.1:8761 p11/branch/x86_64/classic cpio 2.15-alt1:sisyphus+338924.100.1.1@1706126736 [228kB]
+Получено: 69 http://127.0.0.1:8761 p11/branch/x86_64/classic gcc-common 1.4.28-alt1:sisyphus+348678.100.1.1@1716396142 [14,3kB]
+Получено: 70 http://127.0.0.1:8761 p11/branch/x86_64/classic libmpfr6 4.2.1-alt1:sisyphus+327740.100.1.1@1692720847 [303kB]
+Получено: 71 http://127.0.0.1:8761 p11/branch/x86_64/classic libmpc3 1.3.1-alt1:sisyphus+322962.200.2.1@1686691678 [58,1kB]
+Получено: 72 http://127.0.0.1:8761 p11/branch/x86_64/classic cpp13 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [10,0MB]
+Получено: 73 http://127.0.0.1:8761 p11/branch/x86_64/classic cpp 13-alt1:sisyphus+323337.300.1.1@1687267966 [5411B]
+Получено: 74 http://127.0.0.1:8761 p11/branch/x86_64/classic libdw 0.191-alt1:sisyphus+347509.100.1.1@1714859321 [220kB]
+Получено: 75 http://127.0.0.1:8761 p11/branch/x86_64/classic libdw 0.191-alt1:sisyphus+347509.100.1.1@1714859321 [220kB]
+Получено: 76 http://127.0.0.1:8761 p11/branch/x86_64/classic debugedit 5.0.0.27.6dd2-alt1:sisyphus+347441.100.1.1@1714777408 [46,8kB]
+Получено: 77 http://127.0.0.1:8761 p11/branch/x86_64/classic libasm 0.191-alt1:sisyphus+347509.100.1.1@1714859321 [26,4kB]
+Получено: 78 http://127.0.0.1:8761 p11/branch/x86_64/classic elfutils 0.191-alt1:sisyphus+347509.100.1.1@1714859321 [428kB]
+Получено: 79 http://127.0.0.1:8761 p11/branch/x86_64/classic elfutils 0.191-alt1:sisyphus+347509.100.1.1@1714859321 [428kB]
+Получено: 80 http://127.0.0.1:8761 p11/branch/noarch/classic emacs-base 0.0.11-alt1:sisyphus+307458.200.1.1@1664286951 [16,4kB]
+Получено: 81 http://127.0.0.1:8761 p11/branch/x86_64/classic libseccomp 2.6.1-alt1:p11+431709.100.2.1@1789652265 [47,1kB]
+Получено: 82 http://127.0.0.1:8761 p11/branch/x86_64/classic libmagic 5.45-alt1:p11+348779.700.1.1@1716502839 [81,8kB]
+Получено: 83 http://127.0.0.1:8761 p11/branch/x86_64/classic file 5.45-alt1:p11+348779.700.1.1@1716502839 [720kB]
+Получено: 84 http://127.0.0.1:8761 p11/branch/noarch/classic glibc-kernheaders-generic 6.18-alt1:p11+413702.100.2.1@1775223363 [1506kB]
+Получено: 85 http://127.0.0.1:8761 p11/branch/noarch/classic glibc-kernheaders-x86 6.18-alt1:p11+413702.100.2.1@1775223363 [62,6kB]
+Получено: 86 http://127.0.0.1:8761 p11/branch/x86_64/classic glibc-kernheaders 6.18-alt1:p11+413702.100.2.1@1775223363 [17,3kB]
+Получено: 87 http://127.0.0.1:8761 p11/branch/x86_64/classic sysvinit-utils 3.00-alt2:p11+349606.100.1.1@1716833073 [47,5kB]
+Получено: 88 http://127.0.0.1:8761 p11/branch/x86_64/classic psmisc 23.6-alt3:p11+349381.100.1.1@1716737260 [151kB]
+Получено: 89 http://127.0.0.1:8761 p11/branch/x86_64/classic service 0.5.34-alt1:p11+404496.100.1.1@1767600927 [53,7kB]
+Получено: 90 http://127.0.0.1:8761 p11/branch/x86_64/classic kernel-headers-common 1.2.9-alt1:sisyphus+320648.100.1.1@1684309073 [14,2kB]
+Получено: 91 http://127.0.0.1:8761 p11/branch/noarch/classic glib2-locales 2.84.4-alt1:p11+396318.100.2.1@1760211330 [1267kB]
+Получено: 92 http://127.0.0.1:8761 p11/branch/x86_64/classic libffi8 1:3.5.1-alt1:p11+392680.100.2.1@1757920520 [22,7kB]
+Получено: 93 http://127.0.0.1:8761 p11/branch/x86_64/classic glib2 2.84.4-alt1:p11+396318.100.2.1@1760211330 [986kB]
+Получено: 94 http://127.0.0.1:8761 p11/branch/x86_64/classic pkg-config 0.29.2-alt3:p11+349359.100.1.1@1716728182 [49,9kB]
+Получено: 95 http://127.0.0.1:8761 p11/branch/x86_64/classic libcrypt-devel 4.4.36-alt1:sisyphus+335411.100.1.1@1701329049 [18,6kB]
+Получено: 96 http://127.0.0.1:8761 p11/branch/x86_64/classic glibc-pthread 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [62,0kB]
+Получено: 97 http://127.0.0.1:8761 p11/branch/x86_64/classic glibc-nss 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [73,0kB]
+Получено: 98 http://127.0.0.1:8761 p11/branch/x86_64/classic glibc-locales 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [14,1MB]
+Получено: 99 http://127.0.0.1:8761 p11/branch/x86_64/classic glibc-gconv-modules 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [1144kB]
+Получено: 100 http://127.0.0.1:8761 p11/branch/x86_64/classic iconv 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [77,9kB]
+Получено: 101 http://127.0.0.1:8761 p11/branch/noarch/classic tzdata 2026e-alt0.p11.1:p11+436974.140.3.1@1792498903 [401kB]
+Получено: 102 http://127.0.0.1:8761 p11/branch/x86_64/classic glibc-timezones 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [82,7kB]
+Получено: 103 http://127.0.0.1:8761 p11/branch/x86_64/classic glibc-utils 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [433kB]
+Получено: 104 http://127.0.0.1:8761 p11/branch/x86_64/classic glibc 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [46,7kB]
+Получено: 105 http://127.0.0.1:8761 p11/branch/x86_64/classic glibc-devel 6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848 [2172kB]
+Получено: 106 http://127.0.0.1:8761 p11/branch/x86_64/classic libatomic1 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [43,2kB]
+Получено: 107 http://127.0.0.1:8761 p11/branch/x86_64/classic libasan8 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [437kB]
+Получено: 108 http://127.0.0.1:8761 p11/branch/x86_64/classic libtsan2 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [385kB]
+Получено: 109 http://127.0.0.1:8761 p11/branch/x86_64/classic libitm1 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [59,8kB]
+Получено: 110 http://127.0.0.1:8761 p11/branch/x86_64/classic libhwasan0 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [218kB]
+Получено: 111 http://127.0.0.1:8761 p11/branch/x86_64/classic liblsan0 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [212kB]
+Получено: 112 http://127.0.0.1:8761 p11/branch/x86_64/classic libubsan1 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [200kB]
+Получено: 113 http://127.0.0.1:8761 p11/branch/x86_64/classic libvtv0 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [45,7kB]
+Получено: 114 http://127.0.0.1:8761 p11/branch/x86_64/classic gcc13 13.2.1-alt3:sisyphus+339335.100.1.1@1706563486 [13,3MB]
+Получено: 115 http://127.0.0.1:8761 p11/branch/x86_64/classic gcc 13-alt1:sisyphus+323337.300.1.1@1687267966 [7138B]
+Получено: 116 http://127.0.0.1:8761 p11/branch/x86_64/classic gettext 0.21-alt2:sisyphus+328153.300.3.1@1693315380 [87,5kB]
+Получено: 117 http://127.0.0.1:8761 p11/branch/x86_64/classic libunistring2 0.9.10-alt1:p11+349006.100.1.2@1716604783 [373kB]
+Получено: 118 http://127.0.0.1:8761 p11/branch/noarch/classic xml-common 0.6.3-alt15:sisyphus+276099.100.1.1@1624817971 [21,4kB]
+Получено: 119 http://127.0.0.1:8761 p11/branch/x86_64/classic libxml2 1:2.12.10-alt3:p11+438062.100.4.1@1793344761 [605kB]
+Получено: 120 http://127.0.0.1:8761 p11/branch/x86_64/classic gettext-tools 0.21-alt2:sisyphus+328153.300.3.1@1693315380 [1668kB]
+Получено: 121 http://127.0.0.1:8761 p11/branch/x86_64/classic libzio 1.06-alt1:p11+349029.100.1.2@1716613752 [15,6kB]
+Получено: 122 http://127.0.0.1:8761 p11/branch/x86_64/classic info-install 7.1-alt1:sisyphus+338907.200.3.1@1706718831 [33,9kB]
+Получено: 123 http://127.0.0.1:8761 p11/branch/x86_64/classic libbeecrypt7 4.2.1-alt8:p11+348779.500.1.1@1716502739 [86,2kB]
+Получено: 124 http://127.0.0.1:8761 p11/branch/x86_64/classic libproc2_1 4.0.7-alt2:p11+438925.200.2.1@1794384209 [61,6kB]
+Получено: 125 http://127.0.0.1:8761 p11/branch/x86_64/classic librpm 4.0.4.212-alt1:p11+418655.300.5.1@1782823081 [326kB]
+Получено: 126 http://127.0.0.1:8761 p11/branch/x86_64/classic librpmbuild 4.0.4.212-alt1:p11+418655.300.5.1@1782823081 [171kB]
+Получено: 127 http://127.0.0.1:8761 p11/branch/x86_64/classic librpmbuild7 4.13.0.1-alt45:p11+418689.100.2.1@1781016121 [147kB]
+Получено: 128 http://127.0.0.1:8761 p11/branch/x86_64/classic libtool-common 0.2.3-alt1:p11+349000.100.1.1@1716588432 [7119B]
+Получено: 129 http://127.0.0.1:8761 p11/branch/x86_64/classic libtool_2.4 2.4.7-alt5:sisyphus+341963.200.3.1@1711659208 [395kB]
+Получено: 130 http://127.0.0.1:8761 p11/branch/noarch/classic libtool 3:2.4.2-alt7@1533461531 [2738B]
+Получено: 131 http://127.0.0.1:8761 p11/branch/x86_64/classic make 2:4.4.0-alt2:p11+349160.100.1.1@1716618644 [497kB]
+Получено: 132 http://127.0.0.1:8761 p11/branch/x86_64/classic patch 2.7.6.0.27.7623-alt1:sisyphus+336930.2300.1.1@1703107341 [101kB]
+Получено: 133 http://127.0.0.1:8761 p11/branch/noarch/classic perl-CPAN-Meta-Requirements 2.143-alt1:sisyphus+323462.100.1.1@1687421801 [15,4kB]
+Получено: 134 http://127.0.0.1:8761 p11/branch/x86_64/classic procps 4.0.7-alt2:p11+438925.200.2.1@1794384209 [292kB]
+Получено: 135 http://127.0.0.1:8761 p11/branch/x86_64/classic rpm-build-file 4.26-alt18:p11+349465.100.1.1@1716791164 [142kB]
+Получено: 136 http://127.0.0.1:8761 p11/branch/noarch/classic rpm-build-perl 0.85-alt6:sisyphus+335974.100.1.1@1701887945 [37,0kB]
+Получено: 137 http://127.0.0.1:8761 p11/branch/noarch/classic rpm-macros-python 0.43.2-alt1:sisyphus+271106.100.1.1@1619868598 [22,3kB]
+Получено: 138 http://127.0.0.1:8761 p11/branch/noarch/classic rpm-macros-python3 0.1.29-alt1:p11+398031.540.1.1@1762796334 [22,0kB]
+Получено: 139 http://127.0.0.1:8761 p11/branch/noarch/classic rpm-macros-systemd 6-alt2:p11+356646.100.26.1@1729360985 [5995B]
+Получено: 140 http://127.0.0.1:8761 p11/branch/x86_64/classic rpmspec 4.13.0.1-alt45:p11+418689.100.2.1@1781016121 [94,6kB]
+Получено: 141 http://127.0.0.1:8761 p11/branch/noarch/classic sisyphus_check 0.8.71-alt1:p11+383039.100.3.1@1749570640 [39,1kB]
+Получено: 142 http://127.0.0.1:8761 p11/branch/x86_64/classic time 1:1.7-alt4:p11+349641.100.1.1@1716880527 [16,8kB]
+Получено: 143 http://127.0.0.1:8761 p11/branch/x86_64/classic which 2.20-alt2.qa1:p11+349768.100.1.1@1716936615 [22,1kB]
+Получено: 144 http://127.0.0.1:8761 p11/branch/x86_64/classic rpm-build 4.0.4.212-alt1:p11+418655.300.5.1@1782823081 [182kB]
+Невозможно получить http://127.0.0.1:8761/p11/branch/x86_64/RPMS.classic/util-linux-2.39.2-alt2.x86_64.rpm  Checksum mismatch
+Получено 73,7MB за 0s (142MB/s).
+E: Получить некоторые архивы невозможно. Попробуйте ввести команду apt-get update или добавить параметр --fix-missing.
+hsh-initroot: Failed to calculate package file list.
+hsh-initroot: Failed to generate build package file list.
