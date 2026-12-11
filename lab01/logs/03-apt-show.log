@@ -1,0 +1,93 @@
+Package: liblz4
+Section: System/Libraries
+Installed Size: 138999
+Maintainer: Dmitry V. Levin <ldv@altlinux.org>
+Version: 1:1.9.4-alt1:sisyphus+309416.100.1.1@1667412981
+Pre-Depends: rpmlib(PayloadIsLzma)
+Depends: libc.so.6(GLIBC_2.14)(64bit), libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.4)(64bit), rtld(GNU_HASH)
+Provides: liblz4.so.1()(64bit) (= set:kdM5gNUbF3KIMt3ooTZHOp2fldcuDMknnKl5orJK759Af8VRAc7Z0Kn1SgSvsiLihMW1acRgjOHNzPqQPpQMfKoPdjoe4pZjCvX4sYK1ROZ4XJiap0NcuzRgiLh0iELAxziAxIvOiFM9MwOHBqNte1OYb2F19YqrnabgGpHW6FhdJZdu5413fH8r5), liblz4 (= 1:1.9.4-alt1:sisyphus+309416.100.1.1)
+Architecture: x86_64
+Size: 57468
+MD5Sum: f52780b0691e11762f6d7d06ce78ef8e
+Filename: liblz4-1.9.4-alt1.x86_64.rpm
+Description: Fast LZ compression algorithm shared library
+ LZ4 is a very fast lossless compression algorithm, providing compression
+ speed at 400 MB/s per core, scalable with multi-cores CPU.  It also
+ features an extremely fast decoder, with speed in multiple GB/s per
+ core, typically reaching RAM speed limits on multi-core systems.
+ 
+ This package contains liblz4 shared library.
+Changelog:
+ * Пн авг 15 2022 Dmitry V. Levin <ldv@altlinux.org> 1:1.9.4-alt1
+ - v1.9.3-5-g416bc96 -> v1.9.4.
+ * Ср ноя 18 2020 Dmitry V. Levin <ldv@altlinux.org> 1:1.9.3-alt1
+ - v1.9.2 -> v1.9.3-5-g416bc96.
+ * Чт авг 15 2019 Dmitry V. Levin <ldv@altlinux.org> 1:1.9.2-alt1
+ - v1.9.1 -> v1.9.2.
+ * Вт апр 23 2019 Dmitry V. Levin <ldv@altlinux.org> 1:1.9.1-alt1
+ - v1.8.3 -> v1.9.1.
+ * Чт янв 10 2019 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.3-alt2
+ - %check: avoid obscure races by disabling parallelized tests.
+ * Вт сен 11 2018 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.3-alt1
+ - v1.8.2 -> v1.8.3.
+ * Сб июл 14 2018 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.2-alt2
+ - Fixed location of manpages that was broken in 1.8.2.
+ * Ср июл 11 2018 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.2-alt1
+ - v1.8.1.2 -> v1.8.2.
+ * Вс янв 14 2018 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.1.2-alt1
+ - v1.8.0 -> v1.8.1.2.
+ * Вс окт 29 2017 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.0-alt1
+ - v1.7.5-84-g84246b9 -> v1.8.0.
+ * Сб мар 25 2017 Dmitry V. Levin <ldv@altlinux.org> 1:1.7.5.0.84.8424-alt1
+ - v1.7.5 -> v1.7.5-84-g84246b9.
+ * Пн мар 06 2017 Dmitry V. Levin <ldv@altlinux.org> 1:1.7.5-alt1
+ - Initial revision.
+
+
+Package: liblz4-devel
+Section: Development/C
+Installed Size: 96555
+Maintainer: Dmitry V. Levin <ldv@altlinux.org>
+Version: 1:1.9.4-alt1:sisyphus+309416.100.1.1@1667412981
+Pre-Depends: rpmlib(PayloadIsLzma)
+Depends: /usr/lib64/pkgconfig, liblz4 (= 1:1.9.4-alt1:sisyphus+309416.100.1.1)
+Provides: pkgconfig(liblz4) (= 1.9.4), liblz4-devel (= 1:1.9.4-alt1:sisyphus+309416.100.1.1)
+Architecture: x86_64
+Size: 27127
+MD5Sum: 7cd64e37ac234f75a88f5d7e126183da
+Filename: liblz4-devel-1.9.4-alt1.x86_64.rpm
+Description: Fast LZ compression algorithm development files
+ LZ4 is a very fast lossless compression algorithm, providing compression
+ speed at 400 MB/s per core, scalable with multi-cores CPU.  It also
+ features an extremely fast decoder, with speed in multiple GB/s per
+ core, typically reaching RAM speed limits on multi-core systems.
+ 
+ This package contains development files required to build applications
+ using liblz4 library.
+Changelog:
+ * Пн авг 15 2022 Dmitry V. Levin <ldv@altlinux.org> 1:1.9.4-alt1
+ - v1.9.3-5-g416bc96 -> v1.9.4.
+ * Ср ноя 18 2020 Dmitry V. Levin <ldv@altlinux.org> 1:1.9.3-alt1
+ - v1.9.2 -> v1.9.3-5-g416bc96.
+ * Чт авг 15 2019 Dmitry V. Levin <ldv@altlinux.org> 1:1.9.2-alt1
+ - v1.9.1 -> v1.9.2.
+ * Вт апр 23 2019 Dmitry V. Levin <ldv@altlinux.org> 1:1.9.1-alt1
+ - v1.8.3 -> v1.9.1.
+ * Чт янв 10 2019 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.3-alt2
+ - %check: avoid obscure races by disabling parallelized tests.
+ * Вт сен 11 2018 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.3-alt1
+ - v1.8.2 -> v1.8.3.
+ * Сб июл 14 2018 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.2-alt2
+ - Fixed location of manpages that was broken in 1.8.2.
+ * Ср июл 11 2018 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.2-alt1
+ - v1.8.1.2 -> v1.8.2.
+ * Вс янв 14 2018 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.1.2-alt1
+ - v1.8.0 -> v1.8.1.2.
+ * Вс окт 29 2017 Dmitry V. Levin <ldv@altlinux.org> 1:1.8.0-alt1
+ - v1.7.5-84-g84246b9 -> v1.8.0.
+ * Сб мар 25 2017 Dmitry V. Levin <ldv@altlinux.org> 1:1.7.5.0.84.8424-alt1
+ - v1.7.5 -> v1.7.5-84-g84246b9.
+ * Пн мар 06 2017 Dmitry V. Levin <ldv@altlinux.org> 1:1.7.5-alt1
+ - Initial revision.
+
+

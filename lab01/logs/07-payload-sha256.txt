@@ -1,0 +1,2 @@
+5960b287795002ef32b2e1089dba0ba6b5a07a4fdc856236ea121d42a1802d2f  ../artifacts/extracted-manual/usr/bin/hello-shepkin
+5960b287795002ef32b2e1089dba0ba6b5a07a4fdc856236ea121d42a1802d2f  ../artifacts/extracted-auto/usr/bin/hello-shepkin

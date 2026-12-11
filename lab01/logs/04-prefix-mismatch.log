@@ -1,0 +1,2 @@
+hasher-privd: check_cwd: /home/user/work/shepkin/hasher-lab01/chroot: prefix mismatch, working directory should start with one of directories listed in colon-separated prefix list (/home/user/.tmp/.private)
+hsh-rmchroot: Failed to remove files owned by user2.

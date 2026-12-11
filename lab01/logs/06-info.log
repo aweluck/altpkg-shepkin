@@ -1,0 +1,18 @@
+Name        : hello-shepkin
+Version     : 1.0
+Release     : alt2
+Architecture: noarch
+Install Date: (not installed)
+Group       : Other
+Size        : 105
+License     : MIT
+Signature   : (none)
+Source RPM  : hello-shepkin-1.0-alt2.src.rpm
+Build Date  : Пт 11 дек 2026 06:05:29
+Build Host  : user.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Shepkin V.A. <shepkin@altlinux.org>
+Vendor      : ALT Linux Team
+Summary     : Greeting for laboratory work 1
+Description :
+Prints the student surname, group and laboratory number.

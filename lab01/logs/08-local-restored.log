@@ -1,0 +1,33 @@
+PASS 2: p11 repositories
+PASS 2: required packages
+PASS 2: hasher-privd enabled
+PASS 2: hasher-privd active
+PASS 2: host inventory
+package liblz4-devel is not installed
+FAIL 3: library, symlink, header and provider
+PASS 4: service groups
+PASS 4: Hasher users
+PASS 4: RPM tree
+PASS 4: init log
+/usr/bin/tree
+PASS 4: tree utility
+PASS 5: minimal RPM
+PASS 5: minimal SRPM
+PASS 5: metadata and empty payload
+package hello-shepkin is not installed
+<13>Dec 11 03:18:34 rpm: hello-shepkin-1.0-alt1 1796958220 installed
+hello-shepkin-1.0-alt1.noarch
+<13>Dec 11 03:18:34 rpm: hello-shepkin-1.0-alt1 1796958220 removed
+PASS 5: installation without executable
+PASS 6: one executable in /usr/bin
+PASS 6: computed requirements
+package hello-shepkin is not installed
+<13>Dec 11 03:18:34 rpm: hello-shepkin-1.0-alt2 1796958329 installed
+hello-shepkin-1.0-alt2.noarch
+<13>Dec 11 03:18:34 rpm: hello-shepkin-1.0-alt2 1796958329 removed
+PASS 6: output, installation and removal
+PASS 7: manual SRPM
+PASS 7: NVR, file list and runtime requirements
+PASS 7: SHA-256 of extracted payload
+PASS 7: host and isolated installed packages
+Total 22, PASS 21, FAIL 1

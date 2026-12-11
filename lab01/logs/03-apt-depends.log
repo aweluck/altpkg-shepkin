@@ -1,0 +1,13 @@
+liblz4-devel-1:1.9.4-alt1:sisyphus+309416.100.1.1@1667412981
+  Depends: </usr/lib64/pkgconfig>
+    pkg-config-0.29.2-alt3:p11+349359.100.1.1@1716728182
+  Depends: liblz4 = 1:1.9.4-alt1:sisyphus+309416.100.1.1
+liblz4-1:1.9.4-alt1:sisyphus+309416.100.1.1@1667412981
+  Depends: <libc.so.6(GLIBC_2.14)(64bit)>
+    glibc-core-6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848
+  Depends: <libc.so.6(GLIBC_2.2.5)(64bit)>
+    glibc-core-6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848
+  Depends: <libc.so.6(GLIBC_2.4)(64bit)>
+    glibc-core-6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848
+  Depends: <rtld(GNU_HASH)>
+    glibc-core-6:2.38.0.223.f053ff-alt1.p11.1:p11+422743.100.3.2@1782898848

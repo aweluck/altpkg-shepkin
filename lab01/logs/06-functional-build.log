@@ -1,0 +1,26 @@
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.AFIxEM
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/hello-shepkin-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/hello-shepkin-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/bin:/bin:/usr/local/bin
++ install -Dm755 /usr/src/RPM/SOURCES/hello-shepkin-1.0.sh /usr/src/tmp/hello-shepkin-buildroot/usr/bin/hello-shepkin
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/hello-shepkin-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/hello-shepkin-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/hello-shepkin-buildroot/ (default)
+Compressing files in /usr/src/tmp/hello-shepkin-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/hello-shepkin-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/hello-shepkin-buildroot
+Processing files: hello-shepkin-1.0-alt2
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.HdZ9dr
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.7Dvhhl
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+Requires: /bin/sh
+Wrote: /usr/src/RPM/SRPMS/hello-shepkin-1.0-alt2.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/noarch/hello-shepkin-1.0-alt2.noarch.rpm (w2.lzdio)

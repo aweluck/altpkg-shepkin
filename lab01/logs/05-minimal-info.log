@@ -1,0 +1,18 @@
+Name        : hello-shepkin
+Version     : 1.0
+Release     : alt1
+Architecture: noarch
+Install Date: (not installed)
+Group       : Other
+Size        : 0
+License     : MIT
+Signature   : (none)
+Source RPM  : hello-shepkin-1.0-alt1.src.rpm
+Build Date  : Пт 11 дек 2026 06:03:40
+Build Host  : user.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Shepkin V.A. <shepkin@altlinux.org>
+Vendor      : ALT Linux Team
+Summary     : Minimal package for laboratory work 1
+Description :
+Minimal RPM package without installed files.

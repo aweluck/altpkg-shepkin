@@ -1,0 +1,53 @@
+Name        : liblz4
+Epoch       : 1
+Version     : 1.9.4
+Release     : alt1
+DistTag     : sisyphus+309416.100.1.1
+Architecture: x86_64
+Install Date: Чт 05 ноя 2026 13:55:11
+Group       : System/Libraries
+Size        : 138999
+License     : BSD
+Signature   : RSA/SHA512, Ср 02 ноя 2022 21:16:24, Key ID ff979dedda2773bb
+Source RPM  : lz4-1.9.4-alt1.src.rpm
+Build Date  : Ср 02 ноя 2022 21:16:21
+Build Host  : ldv-sisyphus.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Dmitry V. Levin <ldv@altlinux.org>
+Vendor      : ALT Linux Team
+URL         : https://lz4.github.io/lz4/
+Summary     : Fast LZ compression algorithm shared library
+Description :
+LZ4 is a very fast lossless compression algorithm, providing compression
+speed at 400 MB/s per core, scalable with multi-cores CPU.  It also
+features an extremely fast decoder, with speed in multiple GB/s per
+core, typically reaching RAM speed limits on multi-core systems.
+
+This package contains liblz4 shared library.
+Name        : liblz4-devel
+Epoch       : 1
+Version     : 1.9.4
+Release     : alt1
+DistTag     : sisyphus+309416.100.1.1
+Architecture: x86_64
+Install Date: Пт 11 дек 2026 06:28:39
+Group       : Development/C
+Size        : 96555
+License     : BSD
+Signature   : RSA/SHA512, Ср 02 ноя 2022 21:16:24, Key ID ff979dedda2773bb
+Source RPM  : lz4-1.9.4-alt1.src.rpm
+Build Date  : Ср 02 ноя 2022 21:16:21
+Build Host  : ldv-sisyphus.hasher.altlinux.org
+Relocations : (not relocatable)
+Packager    : Dmitry V. Levin <ldv@altlinux.org>
+Vendor      : ALT Linux Team
+URL         : https://lz4.github.io/lz4/
+Summary     : Fast LZ compression algorithm development files
+Description :
+LZ4 is a very fast lossless compression algorithm, providing compression
+speed at 400 MB/s per core, scalable with multi-cores CPU.  It also
+features an extremely fast decoder, with speed in multiple GB/s per
+core, typically reaching RAM speed limits on multi-core systems.
+
+This package contains development files required to build applications
+using liblz4 library.

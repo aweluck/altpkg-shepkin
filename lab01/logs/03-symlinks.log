@@ -1,0 +1,2 @@
+lrwxrwxrwx 1 root root 15 авг 16  2022 /lib64/liblz4.so.1 -> liblz4.so.1.9.4
+lrwxrwxrwx 1 root root 27 авг 16  2022 /usr/lib64/liblz4.so -> ../../lib64/liblz4.so.1.9.4
