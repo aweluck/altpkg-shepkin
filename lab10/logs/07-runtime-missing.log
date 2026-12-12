@@ -1,0 +1,20 @@
+Reading Package Lists...
+Building Dependency Tree...
+iconv is already the newest version.
+coreutils is already the newest version.
+gawk is already the newest version.
+findutils is already the newest version.
+grep is already the newest version.
+sed is already the newest version.
+libtinfo6 is already the newest version.
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+  curl: Depends: libcurl (= 8.24.0-alt1:p11+443990.100.2.1)
+E: Broken packages
+hsh-install: Failed to calculate package file list.
+hsh-install: Failed to generate package file list.

@@ -1,0 +1,17 @@
+diff --git a/upstream/Makefile b/upstream/Makefile
+index 6b39922..1d9bc0b 100644
+--- a/upstream/Makefile
++++ b/upstream/Makefile
+@@ -7,9 +7,9 @@ VERSION = 2.4
+ SFEED_THEME = mono
+ 
+ # paths
+-PREFIX = /usr/local
+-MANPREFIX = ${PREFIX}/man
+-DOCPREFIX = ${PREFIX}/share/doc/${NAME}
++PREFIX = /usr
++MANPREFIX = ${PREFIX}/share/man
++DOCPREFIX = ${PREFIX}/share/doc/${NAME}-${VERSION}
+ 
+ CC = gcc
+ RANLIB = ranlib

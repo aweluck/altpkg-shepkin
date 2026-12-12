@@ -1,0 +1,92 @@
+Package: libncurses-devel
+Section: Development/C
+Installed Size: 917160
+Maintainer: George V. Kouryachy (Fr. Br. George) <george@altlinux.org>
+Version: 6.5.20250705-alt1:p11+414777.100.1.1@1775807998
+Pre-Depends: rpmlib(PayloadIsLzma)
+Depends: /bin/sh, coreutils, libtinfo-devel (= 6.5.20250705-alt1:p11+414777.100.1.1), libncurses6 (= 6.5.20250705-alt1:p11+414777.100.1.1)
+Provides: ncurses-devel (= 6.5.20250705-alt1), pkgconfig(form) (= 6.5.20250705), pkgconfig(menu) (= 6.5.20250705), pkgconfig(ncurses) (= 6.5.20250705), pkgconfig(panel) (= 6.5.20250705), libncurses-devel (= 6.5.20250705-alt1:p11+414777.100.1.1)
+Architecture: x86_64
+Size: 499322
+MD5Sum: bfd69b54093af8c984454715e8840928
+Filename: libncurses-devel-6.5.20250705-alt1.x86_64.rpm
+Description: Ncurses ncurses base library development environment
+ The curses library routines are a terminal-independent method of updating
+ character screens with reasonable optimization.  The ncurses (new curses)
+ library is a freely distributable replacement for the discontinued 4.4BSD
+ classic curses library.
+ 
+ This package contains ncurses base library development environment
+Changelog:
+ * Fri Jul 11 2025 Fr. Br. George <george@altlinux.org> 6.5.20250705-alt1
+ - Autobuild version bump to 6.5.20250705
+ * Sun Aug 27 2023 Fr. Br. George <george@altlinux.org> 6.3.20220618-alt4
+ - Fix provides loss after spec redesign
+ * Wed Aug 23 2023 Fr. Br. George <george@altlinux.org> 6.3.20220618-alt3
+ - Fix requirements loss after spec redesign
+ * Thu Jul 27 2023 Fr. Br. George <george@altlinux.org> 6.3.20220618-alt2
+ - Separate API5 and API6 versions (Closes: #44811)
+ - Provide semi-automatic package spec generators
+ * Tue Jun 21 2022 Fr. Br. George <george@altlinux.org> 6.3.20220618-alt1
+ - Autobuild version bump to 6.3.20220618
+ * Mon Jan 31 2022 Sergey Bolshakov <sbolshakov@altlinux.ru> 6.3.20211106-alt2
+ - add alacritty and foot to baseterm list
+ * Tue Nov 09 2021 Fr. Br. George <george@altlinux.ru> 6.3.20211106-alt1
+ - Autobuild version bump to 6.3.20211106
+ * Thu Aug 26 2021 Dmitry V. Levin <ldv@altlinux.org> 6.2.20210123-alt2
+ - Moved infocmp from termutils-devel to termutils (closes: #40808).
+ - Added -ffat-lto-objects to %optflags_lto.
+ * Thu Jan 28 2021 Fr. Br. George <george@altlinux.ru> 6.2.20210123-alt1
+ - Autobuild version bump to 6.2.20210123
+ - Add screen kcbt (shift+tab) field
+ * Fri Nov 13 2020 Fr. Br. George <george@altlinux.ru> 6.2.20201107-alt1
+ - Autobuild version bump to 6.2.20201107
+ - (Closes: #39129)
+ * Mon Oct 29 2018 Andrew Savchenko <bircoph@altlinux.org> 6.1.20180407-alt2
+ - Move {screen,st,Eterm}-256color*, st to the base terms set.
+ * Mon Apr 16 2018 Fr. Br. George <george@altlinux.ru> 6.1.20180407-alt1
+ - Major version update
+ * Mon Apr 16 2018 Fr. Br. George <george@altlinux.ru> 5.9-alt11
+ - Fix relative path linking
+ * Tue Oct 24 2017 Dmitry V. Levin <ldv@altlinux.org> 5.9-alt10
+ - libncurses: compressed NEWS file.
+ * Tue Sep 12 2017 Fr. Br. George <george@altlinux.ru> 5.9-alt9
+ - Remove circular buildreqs
+ * Mon Feb 29 2016 Fr. Br. George <george@altlinux.ru> 5.9-alt8
+ - Rebuild with new GCC
+ * Wed Sep 16 2015 Fr. Br. George <george@altlinux.ru> 5.9-alt7
+ - Package .pc files (Closes: #30312)
+ * Mon Sep 14 2015 Fr. Br. George <george@altlinux.ru> 5.9-alt6
+ - Update to 5.9-20141206
+ * Thu Jul 16 2015 Fr. Br. George <george@altlinux.ru> 5.9-alt5
+ - Change packaging scheme
+ * Tue Jul 02 2013 Fr. Br. George <george@altlinux.ru> 5.9-alt4
+ - Thanks asdus@ for tuning this up
+ - Version up to 5.9-20130622
+ - Enable C++ bindings
+ * Mon Jan 21 2013 Fr. Br. George <george@altlinux.ru> 5.9-alt3
+ Make terminfo noarch
+ * Fri Jan 18 2013 Fr. Br. George <george@altlinux.ru> 5.9-alt2
+ - Version up to 5.9-20130112
+ - Extend baseterms list with 256-color versions of terminals (Closes: #25245)
+ - Update screen.ti from screen-4.0.3 (Closes: #28313)
+ * Mon Dec 17 2012 Fr. Br. George <george@altlinux.ru> 5.9-alt1
+ - Version up to 5.9-20121215
+ * Thu Feb 10 2011 Dmitry V. Levin <ldv@altlinux.org> 5.7-alt6
+ - Rebuilt for debuginfo.
+ * Tue Oct 12 2010 Dmitry V. Levin <ldv@altlinux.org> 5.7-alt5
+ - Packaged terminfo-extra subpackage as noarch.
+ * Tue Oct 12 2010 Dmitry V. Levin <ldv@altlinux.org> 5.7-alt4
+ - Rebuilt for soname set-versions.
+ * Tue Aug 24 2010 Alexey I. Froloff <raorn@altlinux.org> 5.7-alt3.1
+ - NMU:
+   + Updated rxvt-unicode definition (closes: #23927)
+ * Fri Nov 13 2009 Dmitry V. Levin <ldv@altlinux.org> 5.7-alt3
+ - libtic-devel: Added libtinfo-devel to the package requirements.
+ * Thu Nov 12 2009 Dmitry V. Levin <ldv@altlinux.org> 5.7-alt2
+ - Removed obsolete %post_ldconfig/%postun_ldconfig calls.
+ - Updated BuildRequires.
+ * Wed Nov 05 2008 Stanislav Ievlev <inger@altlinux.org> 5.7-alt1
+ - 5.7
+
+

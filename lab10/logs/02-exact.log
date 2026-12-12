@@ -1,0 +1,19 @@
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- target.txt
+|+++ target.txt
+--------------------------
+patching file target.txt
+Using Plan A...
+Hunk #1 succeeded at 2.
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- target.txt
+|+++ target.txt
+--------------------------
+patching file target.txt
+Using Plan A...
+Hunk #1 succeeded at 22.
+done

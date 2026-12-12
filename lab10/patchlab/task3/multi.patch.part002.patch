@@ -1,0 +1,5 @@
+--- aux.txt
++++ aux.txt
+@@ -1 +1 @@
+-Old auxiliary
++New auxiliary

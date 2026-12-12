@@ -1,0 +1,20 @@
+make: Entering directory '/tmp/sfeed-2.4'
+gcc -o sfeed.o -c sfeed.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o util.o -c util.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+ar -rc libutil.a util.o
+ranlib libutil.a
+gcc -o xml.o -c xml.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+ar -rc libxml.a xml.o
+ranlib libxml.a
+gcc -o strlcat.o -c strlcat.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o strlcpy.o -c strlcpy.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed sfeed.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_atom.o -c sfeed_atom.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_atom sfeed_atom.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_curses.o -c sfeed_curses.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE  -DSFEED_THEME=\"themes/mono.h\"
+sfeed_curses.c:22:10: fatal error: curses.h: No such file or directory
+   22 | #include <curses.h>
+      |          ^~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:117: sfeed_curses.o] Error 1
+make: Leaving directory '/tmp/sfeed-2.4'

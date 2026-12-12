@@ -1,0 +1,39 @@
+<13>Dec 12 13:47:41 rpmi: libidn2-2.3.8-alt1 p11+393467.100.2.1 1758791477 installed
+<13>Dec 12 13:47:41 rpmi: libnettle8-3.10.1-alt1 p11+372009.100.2.1 1738563797 installed
+<13>Dec 12 13:47:41 rpmi: libp11-kit-1:0.26.6-alt1 p11+441813.100.3.1 1796745922 installed
+<13>Dec 12 13:47:41 rpmi: libtasn1-4.21.0-alt2 p11+420752.100.2.1 1782199433 installed
+<13>Dec 12 13:47:41 rpmi: libhogweed6-3.10.1-alt1 p11+372009.100.2.1 1738563797 installed
+<13>Dec 12 13:47:41 rpmi: publicsuffix-list-dafsa-20261007-alt1 p11+435934.100.2.1 1791962156 installed
+<13>Dec 12 13:47:41 rpmi: libpsl-0.21.5-alt1 sisyphus+338474.100.1.1 1705684769 installed
+<13>Dec 12 13:47:41 rpmi: libnghttp3.9-1.8.0-alt1 p11+375943.100.5.1 1744228693 installed
+<13>Dec 12 13:47:41 rpmi: libnghttp2-1.69.0-alt2 p11+428573.300.2.1 1787170742 installed
+<13>Dec 12 13:47:41 rpmi: openldap-common-2.6.13-alt1 p11+411714.200.1.1 1773763004 installed
+<13>Dec 12 13:47:41 rpmi: libverto-0.3.2-alt1_1 sisyphus+321176.2200.10.2 1684803947 installed
+<13>Dec 12 13:47:41 rpmi: liblmdb-0.9.35-alt1 p11+411714.100.1.1 1773761665 installed
+<13>Dec 12 13:47:41 rpmi: libkeyutils-1.6.3-alt1 sisyphus+346336.200.2.2 1716472658 installed
+<13>Dec 12 13:47:41 rpmi: openssl-config-3.2.0-alt1 p11+370688.200.3.1 1738846989 installed
+<13>Dec 12 13:47:41 rpmi: libcrypto3-3.5.9-alt1 p11+438877.100.4.1 1794987113 installed
+<13>Dec 12 13:47:41 rpmi: libssh2-1.11.1-alt4 p11+428600.100.2.1 1786697726 installed
+<13>Dec 12 13:47:41 rpmi: libcom_err-1.47.1.0.10.ad56-alt2 p11+363484.200.2.1 1732737732 installed
+<13>Dec 12 13:47:41 rpmi: libbrotlicommon-1.2.1-alt1 p11+402177.100.2.1 1793171496 installed
+<13>Dec 12 13:47:41 rpmi: libbrotlidec-1.2.1-alt1 p11+402177.100.2.1 1793171496 installed
+<13>Dec 12 13:47:41 rpmi: rpm-macros-alternatives-0.5.3-alt1 p11+371884.100.2.1 1738152096 installed
+<13>Dec 12 13:47:41 rpmi: alternatives-0.5.3-alt1 p11+371884.100.2.1 1738152096 installed
+<13>Dec 12 13:47:42 rpmi: ca-certificates-2026.10.22-alt1 p11+438156.200.2.1 1793121994 installed
+<13>Dec 12 13:47:42 rpmi: ca-trust-0.2.0-alt1 sisyphus+344843.100.1.1 1712743326 installed
+<13>Dec 12 13:47:42 rpmi: p11-kit-trust-1:0.26.6-alt1 p11+441813.100.3.1 1796745922 installed
+<13>Dec 12 13:47:42 rpmi: libssl3-3.5.9-alt1 p11+438877.100.4.1 1794987113 installed
+<86>Dec 12 13:47:42 groupadd[763629]: group added to /etc/group: name=_keytab, GID=999
+<86>Dec 12 13:47:42 groupadd[763629]: group added to /etc/gshadow: name=_keytab
+<86>Dec 12 13:47:42 groupadd[763629]: new group: name=_keytab, GID=999
+<13>Dec 12 13:47:42 rpmi: libkrb5-1.22.3-alt1 p11+441831.100.5.2 1796755322 installed
+<13>Dec 12 13:47:42 rpmi: libgnutls30-3.8.14-alt1 p11+443256.200.2.1 1796814784 installed
+<13>Dec 12 13:47:42 rpmi: libngtcp2.16-1.11.0-alt2 p11+375943.300.5.1 1744228749 installed
+<13>Dec 12 13:47:42 rpmi: libngtcp2_crypto_gnutls8-1.11.0-alt2 p11+375943.300.5.1 1744228749 installed
+<86>Dec 12 13:47:42 groupadd[763642]: group added to /etc/group: name=sasl, GID=998
+<86>Dec 12 13:47:42 groupadd[763642]: group added to /etc/gshadow: name=sasl
+<86>Dec 12 13:47:42 groupadd[763642]: new group: name=sasl, GID=998
+<13>Dec 12 13:47:42 rpmi: libsasl2-3-2.1.28-alt4 p11+418777.100.3.1 1780409771 installed
+<13>Dec 12 13:47:42 rpmi: libldap2-2.6.13-alt1 p11+411714.200.1.1 1773763004 installed
+<13>Dec 12 13:47:42 rpmi: libcurl-8.24.0-alt1 p11+443990.100.2.1 1797322539 installed
+<13>Dec 12 13:47:42 rpmi: curl-8.24.0-alt1 p11+443990.100.2.1 1797322539 installed

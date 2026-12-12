@@ -1,0 +1,2 @@
+patching file target.txt
+cmp reverse: 0

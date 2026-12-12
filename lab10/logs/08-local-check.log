@@ -1,0 +1,16 @@
+PASS 1: four diff formats
+PASS 1: two hunks, forward and reverse
+PASS 2: exact context
+PASS 2: fuzz and offset
+PASS 2: rejected hunk and manual resolution
+PASS 2: dry run and backup
+PASS 3: combined patches and cancelled change
+PASS 3: interdiff transition
+PASS 3: repair with rediff
+PASS 3: lsdiff, filterdiff, splitdiff
+PASS 4: git apply, patch, format-patch and git am
+PASS 5: teaching project and patch
+PASS 6-7: pristine source, patches, build and parser
+PASS 5: installed teaching RPM
+PASS 7: installed sfeed RPM
+PASS=15 FAIL=0 SKIP=0

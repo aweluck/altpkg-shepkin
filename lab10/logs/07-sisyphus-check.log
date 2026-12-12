@@ -1,0 +1,2 @@
+/home/user/.tmp/.private/shepkin-lab10-sfeed-build/repo/x86_64/RPMS.hasher/sfeed-2.4-alt1.x86_64.rpm: signature not found
+sisyphus_check: check-gpg ERROR: package signatures violation

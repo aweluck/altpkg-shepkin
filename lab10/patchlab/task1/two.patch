@@ -1,0 +1,20 @@
+--- target.txt
++++ target.txt
+@@ -2,7 +2,7 @@
+ Line 02: original
+ Line 03: original
+ Line 04: original
+-Line 05: original
++Line 05: modified
+ Line 06: original
+ Line 07: original
+ Line 08: original
+@@ -22,7 +22,7 @@
+ Line 22: original
+ Line 23: original
+ Line 24: original
+-Line 25: original
++Line 25: updated
+ Line 26: original
+ Line 27: original
+ Line 28: original

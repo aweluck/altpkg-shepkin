@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Lab 10 RSS</title>
+    <link>https://example.org/</link>
+    <description>Testing</description>
+    <item>
+      <title>RSS item</title>
+      <link>https://example.org/rss</link>
+      <description>RSS content</description>
+      <pubDate>Tue, 02 Jan 2024 03:04:05 GMT</pubDate>
+      <guid isPermaLink="false">rss-1</guid>
+      <category>news</category>
+    </item>
+  </channel>
+</rss>

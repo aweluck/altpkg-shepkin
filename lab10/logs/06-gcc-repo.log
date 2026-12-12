@@ -1,0 +1,61 @@
+Package: gcc
+Section: Development/C
+Installed Size: 0
+Maintainer: Gleb Fotengauer-Malinovskiy <glebfm@altlinux.org>
+Version: 13-alt1:sisyphus+323337.300.1.1@1687267966
+Pre-Depends: rpmlib(PayloadIsLzma)
+Depends: gcc13, /usr/bin/x86_64-alt-linux-gcc-13, /usr/bin/x86_64-alt-linux-gcc-ar-13, /usr/bin/x86_64-alt-linux-gcc-nm-13, /usr/bin/x86_64-alt-linux-gcc-ranlib-13, /usr/bin/x86_64-alt-linux-gcov-13, /usr/bin/x86_64-alt-linux-gcov-dump-13, /usr/bin/x86_64-alt-linux-gcov-tool-13, /usr/bin/x86_64-alt-linux-lto-dump-13, /usr/lib64/gcc/x86_64-alt-linux/13/liblto_plugin.so, cpp (= 13-alt1:sisyphus+323337.300.1.1)
+Conflicts: gcc3.4 (< 3.4.5-alt18), gcc4.1 (< 4.1.2-alt13), gcc4.3 (< 4.3.2-alt21), gcc4.4 (< 4.4.7-alt5), gcc4.5 (< 4.5.4-alt5), gcc4.6 (< 4.6.3-alt12), gcc4.7 (< 4.7.2-alt11), gcc4.8 (< 4.8.2-alt6), gcc4.9 (< 4.9.2-alt6), gcc5 (< 5.3.1-alt5), gcc6 (< 6.3.1-alt3)
+Provides: gcc (= 13-alt1:sisyphus+323337.300.1.1)
+Architecture: x86_64
+Size: 7138
+MD5Sum: c585e214498f6fae398ce43750f73448
+Filename: gcc-13-alt1.x86_64.rpm
+Description: Dependency package for GNU C compiler
+ This is metapackage for the default GNU C compiler.
+Changelog:
+ * Tue Jun 13 2023 Gleb F-Malinovskiy <glebfm@altlinux.org> 13-alt1
+ - Changed the default compiler to gcc13.
+ * Tue May 10 2022 Gleb F-Malinovskiy <glebfm@altlinux.org> 12-alt1
+ - Changed the default compiler to gcc12.
+ * Sat May 07 2022 Gleb F-Malinovskiy <glebfm@altlinux.org> 11-alt2
+ - Added libgphobos-devel and libgphobos-devel-static subpackages.
+ * Sun Sep 12 2021 Gleb F-Malinovskiy <glebfm@altlinux.org> 11-alt1
+ - Changed the default compiler to gcc11.
+ - Added libhwasan-devel-static subpackage.
+ * Fri Jul 30 2021 Vitaly Chikunov <vt@altlinux.org> 10-alt2
+ - Install LTO linker plugin for BFD.
+ * Wed Dec 02 2020 Gleb F-Malinovskiy <glebfm@altlinux.org> 10-alt1
+ - Changed default compiler to gcc10.
+ - gcc: added lto-dump symlinks.
+ * Mon May 18 2020 Andrew Savchenko <bircoph@altlinux.org> 9-alt2
+ - Added libquadmath-devel-static subpackage.
+ * Wed Oct 09 2019 Gleb F-Malinovskiy <glebfm@altlinux.org> 9-alt1
+ - Added gcc-gdc metapacakge.
+ - Dropped libmpx-devel-static subpackage.
+ * Wed Aug 07 2019 Gleb F-Malinovskiy <glebfm@altlinux.org> 8-alt2
+ - Added ppc64le (ALT#37086) and riscv64 support.
+ - Added gcc-gdb-plugin subpackage.
+ * Mon Oct 29 2018 Gleb F-Malinovskiy <glebfm@altlinux.org> 8-alt1
+ - Changed default gcc version to 8.
+ - Dropped libcilkrts-* subpackages.
+ * Wed Jun 06 2018 Gleb F-Malinovskiy <glebfm@altlinux.org> 7-alt6
+ - Fixed installation (with rpm --excludedocs option) of subpackages containing
+   symlinks on gcc manpages (ALT#34996).
+ * Sun May 13 2018 Ivan Zakharyaschev <imz@altlinux.org> 7-alt5
+ - (.spec) Made possible to disable noarch subpkgs.
+ - More specific Group for gcc-c++. (ALT#34901)
+ - Filled URL. (ALT#34624)
+ * Sun Feb 18 2018 Dmitry V. Levin <ldv@altlinux.org> 7-alt4
+ - aarch64: packaged liblsan-devel-static and libtsan-devel-static.
+ * Sat Feb 17 2018 Dmitry V. Levin <ldv@altlinux.org> 7-alt3
+ - Upgraded Conflicts tags.
+ * Sat Feb 17 2018 Dmitry V. Levin <ldv@altlinux.org> 7-alt2
+ - gcc-fortran: provide gcc-g77.
+ - Fixed conditional packaging of subpackages.
+ - Fixed symlinks.
+ - Made arch-agnostic dependency packages noarch.
+ * Wed Jan 17 2018 Gleb F-Malinovskiy <glebfm@altlinux.org> 7-alt1
+ - Initial build.
+
+

@@ -1,0 +1,42 @@
+diff --git a/upstream/Makefile b/upstream/Makefile
+index 199cc29..5ffc1b3 100644
+--- a/upstream/Makefile
++++ b/upstream/Makefile
+@@ -4,7 +4,7 @@ PREFIX ?= /usr
+ 
+ all: shepkin-patchdemo
+ 
+-shepkin-patchdemo: main.c message.h
++shepkin-patchdemo: main.c message.h extra.h
+ 	$(CC) $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) -o $@ main.c
+ 
+ install: shepkin-patchdemo
+diff --git a/upstream/extra.h b/upstream/extra.h
+new file mode 100644
+index 0000000..34b4c5e
+--- /dev/null
++++ b/upstream/extra.h
+@@ -0,0 +1 @@
++#define EXTRA "; new module"
+diff --git a/upstream/main.c b/upstream/main.c
+index bbcd54b..8f7da2d 100644
+--- a/upstream/main.c
++++ b/upstream/main.c
+@@ -1,8 +1,9 @@
+ #include <stdio.h>
+ #include "message.h"
++#include "extra.h"
+ 
+ int main(void)
+ {
+-    puts(MESSAGE);
++    puts(MESSAGE EXTRA);
+     return 0;
+ }
+diff --git a/upstream/message.h b/upstream/message.h
+index 2dfd7f7..98cd1b4 100644
+--- a/upstream/message.h
++++ b/upstream/message.h
+@@ -1 +1 @@
+-#define MESSAGE "Patch demonstration: original"
++#define MESSAGE "Patch demonstration: patched"

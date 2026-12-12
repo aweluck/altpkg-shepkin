@@ -1,0 +1,4 @@
+tar.gz: upstream name=@name@-@version@
+copy: 0001-use-gcc.patch
+copy: 0002-install-paths.patch
+tar.gz: tests name=sfeed-tests

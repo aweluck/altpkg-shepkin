@@ -1,0 +1,8 @@
+x86_64
+2
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.9Gi       561Mi       596Mi       2.3Gi       2.0Gi
+Swap:          7.7Gi       1.8Gi       5.9Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        76G   71G  975M  99% /
+/dev/sdb         32G   26G  6.2G  81% /mnt/lab05-hasher

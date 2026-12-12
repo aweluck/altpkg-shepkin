@@ -1,0 +1,17 @@
+diff -u target.txt target.txt
+--- target.txt
++++ target.txt
+@@ -22,7 +22,7 @@
+ Line 22: original
+ Line 23: original
+ Line 24: original
+-Line 25: original
++Line 25: persistent
+ Line 26: original
+ Line 27: original
+ Line 28: original
+--- aux.txt
++++ aux.txt
+@@ -1 +1 @@
+-Old auxiliary
++New auxiliary

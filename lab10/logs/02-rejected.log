@@ -1,0 +1,20 @@
+Hmm...  Looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- target.txt
+|+++ target.txt
+--------------------------
+patching file target.txt
+Using Plan A...
+Hunk #1 FAILED at 2.
+1 out of 1 hunk FAILED -- saving rejects to file target.txt.rej
+Hmm...  The next patch looks like a unified diff to me...
+The text leading up to this was:
+--------------------------
+|--- target.txt
+|+++ target.txt
+--------------------------
+patching file target.txt
+Using Plan A...
+Hunk #1 succeeded at 22.
+done

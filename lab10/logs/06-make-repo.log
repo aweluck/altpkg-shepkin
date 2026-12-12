@@ -1,0 +1,75 @@
+Package: make
+Section: Development/Other
+Installed Size: 1765077
+Maintainer: Alexey Gladkov <legion@altlinux.org>
+Version: 2:4.4.0-alt2:p11+349160.100.1.1@1716618644
+Pre-Depends: rpmlib(PayloadIsLzma)
+Depends: /lib64/ld-linux-x86-64.so.2, libc.so.6(GLIBC_2.14)(64bit), libc.so.6(GLIBC_2.15)(64bit), libc.so.6(GLIBC_2.17)(64bit), libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.27)(64bit), libc.so.6(GLIBC_2.3)(64bit), libc.so.6(GLIBC_2.3.4)(64bit), libc.so.6(GLIBC_2.33)(64bit), libc.so.6(GLIBC_2.34)(64bit), libc.so.6(GLIBC_2.38)(64bit), libc.so.6(GLIBC_2.4)(64bit), rtld(GNU_HASH)
+Provides: make (= 2:4.4.0-alt2:p11+349160.100.1.1)
+Architecture: x86_64
+Size: 496771
+MD5Sum: 9b40e476f5e08fda2a9a24d99b0a72f8
+Filename: make-4.4.0-alt2.x86_64.rpm
+Description: A GNU tool which simplifies the build process for users
+ A GNU tool for controlling the generation of executables and other
+ non-source files of a program from the program's source files.
+ Make allows users to build and install packages without any significant
+ knowledge about the details of the build process.  The details about
+ how the program should be built are provided for make in the program's
+ makefile.
+Changelog:
+ * Sun Dec 11 2022 Alexey Gladkov <legion@altlinux.ru> 2:4.4.0-alt2
+ - Backported upstream fix:
+   + Handle SIGPIPE as a fatal signal.
+ * Sat Nov 05 2022 Alexey Gladkov <legion@altlinux.ru> 2:4.4.0-alt1
+ - New version (4.4).
+ * Wed Apr 01 2020 Alexey Gladkov <legion@altlinux.ru> 2:4.3.0-alt1
+ - New version (4.3).
+ * Sat Mar 02 2019 Alexey Gladkov <legion@altlinux.ru> 2:4.2.1-alt5
+ - Disable the flaking text.
+ * Tue Jan 15 2019 Alexey Gladkov <legion@altlinux.ru> 2:4.2.1-alt4
+ - Increase timeout for slow test once more.
+ * Thu Jul 05 2018 Alexey Gladkov <legion@altlinux.ru> 2:4.2.1-alt3
+ - Increase timeout for slow test.
+ * Thu Feb 08 2018 Aleksei Nikiforov <darktemplar@altlinux.org> 2:4.2.1-alt2
+ - Fixed build with new toolchain.
+ * Sat Dec 30 2017 Alexey Gladkov <legion@altlinux.ru> 2:4.2.1-alt1
+ - New version (4.2.1).
+ - Sync with make-4.2.1-4 from fedora.
+ * Sat Feb 06 2016 Michael Shigorin <mike@altlinux.org> 2:3.82-alt6
+ - Fixed FTBFS:
+   + BR: makeinfo;
+   + added backported 4.0 patch to fix texinfo build (thx OE).
+ * Fri Oct 05 2012 Dmitry V. Levin <ldv@altlinux.org> 2:3.82-alt5
+ - Backported more upstream changes to fix quotation bugs,
+   thanks to Alexey Morozov for reporting this.
+ - Made command-line-length-limit.patch portable to architectures
+   where <sys/user.h> does not define PAGE_SIZE,
+   thanks to Sergey Bolshakov for reporting this.
+ * Wed Sep 26 2012 Dmitry V. Levin <ldv@altlinux.org> 2:3.82-alt4
+ - Adopted a patch from Ralf Wildenhues to evade the command line length limit:
+   http://lists.gnu.org/archive/html/bug-make/2009-07/msg00012.html
+ * Fri Sep 21 2012 Dmitry V. Levin <ldv@altlinux.org> 2:3.82-alt3
+ - Backported assorted upstream fixes.
+ - Synced with make-3.82-13 from fedora.
+ - Resurrected our patches from 3.81-alt5.
+ * Thu Feb 24 2011 Alexey Gladkov <legion@altlinux.ru> 2:3.82-alt2
+ - Add upstream fixes.
+ - Add fedora patches.
+ * Sat Aug 21 2010 Alexey Gladkov <legion@altlinux.ru> 2:3.82-alt1
+ - Updated to 3.82.
+ - Package was renamed because of incompatibility with the previous version.
+ * Sat Jun 05 2010 Dmitry V. Levin <ldv@altlinux.org> 2:3.81-alt5
+ - Fixed tests/scripts/features/recursion.
+ - Updated fixes from Debian make-3.81-8.
+ * Wed Sep 09 2009 Dmitry V. Levin <ldv@altlinux.org> 2:3.81-alt4
+ - Moved "make check" to %check section.
+ * Tue May 19 2009 Dmitry V. Levin <ldv@altlinux.org> 2:3.81-alt3
+ - Removed obsolete %install_info/%uninstall_info calls.
+ - Imported fixes from Debian make-3.81-5.
+ * Fri Apr 13 2007 Dmitry V. Levin <ldv@altlinux.org> 2:3.81-alt2
+ - Backported upstream fix to ENULLLOOP macro.
+ - Fixed getcwd() redeclaration.
+ - Added -jN sanity check.
+
+

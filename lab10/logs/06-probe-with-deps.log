@@ -1,0 +1,24 @@
+make: Entering directory '/tmp/sfeed-2.4'
+gcc -o sfeed_curses.o -c sfeed_curses.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE  -DSFEED_THEME=\"themes/mono.h\"
+gcc -o sfeed_curses sfeed_curses.o libutil.a libxml.a strlcat.o strlcpy.o  -lcurses
+gcc -o sfeed_frames.o -c sfeed_frames.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_frames sfeed_frames.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_gopher.o -c sfeed_gopher.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_gopher sfeed_gopher.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_html.o -c sfeed_html.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_html sfeed_html.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_json.o -c sfeed_json.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_json sfeed_json.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_mbox.o -c sfeed_mbox.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_mbox sfeed_mbox.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_opml_import.o -c sfeed_opml_import.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_opml_import sfeed_opml_import.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_plain.o -c sfeed_plain.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_plain sfeed_plain.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_twtxt.o -c sfeed_twtxt.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_twtxt sfeed_twtxt.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_web.o -c sfeed_web.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_web sfeed_web.o libutil.a libxml.a strlcat.o strlcpy.o 
+gcc -o sfeed_xmlenc.o -c sfeed_xmlenc.c -O1 -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=700 -D_BSD_SOURCE
+gcc -o sfeed_xmlenc sfeed_xmlenc.o libutil.a libxml.a strlcat.o strlcpy.o 
+make: Leaving directory '/tmp/sfeed-2.4'

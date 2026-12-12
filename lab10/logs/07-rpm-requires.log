@@ -1,0 +1,18 @@
+curl
+iconv
+coreutils
+gawk
+findutils
+grep
+sed
+/bin/sh
+/lib64/ld-linux-x86-64.so.2
+libc.so.6(GLIBC_2.14)(64bit)
+libc.so.6(GLIBC_2.2.5)(64bit)
+libc.so.6(GLIBC_2.3.4)(64bit)
+libc.so.6(GLIBC_2.34)(64bit)
+libc.so.6(GLIBC_2.4)(64bit)
+libtinfo.so.6()(64bit) >= set:mkiaDt5mTqk0
+rpmlib(SetVersions)
+rtld(GNU_HASH)
+rpmlib(PayloadIsLzma)

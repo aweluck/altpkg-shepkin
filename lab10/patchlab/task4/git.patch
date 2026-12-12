@@ -1,0 +1,20 @@
+diff --git a/resource.txt b/resource.txt
+new file mode 100644
+index 0000000..b9a411a
+--- /dev/null
++++ b/resource.txt
+@@ -0,0 +1 @@
++New resource
+diff --git a/target.txt b/target.txt
+index 1d6b7c7..feb26a9 100644
+--- a/target.txt
++++ b/target.txt
+@@ -2,7 +2,7 @@ Line 01: original
+ Line 02: original
+ Line 03: original
+ Line 04: original
+-Line 05: original
++Line 05: modified
+ Line 06: original
+ Line 07: original
+ Line 08: original

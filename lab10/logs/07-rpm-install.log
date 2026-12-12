@@ -1,0 +1,5 @@
+Preparing...                            ################################# [100%]
+Updating / installing...
+1: sfeed-2.4-alt1                       ################################# [100%]
+<13>Dec 12 13:47:53 rpm: sfeed-2.4-alt1 1797082845 installed
+Running /usr/lib/rpm/posttrans-filetriggers

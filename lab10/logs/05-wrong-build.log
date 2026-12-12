@@ -1,0 +1,89 @@
+mkdir: created directory '/tmp/.private/user/gear.UdNlqKoo/out'
+gear: Extracted archive: shepkin-patchdemo-1.0.tar
+gear: Compressed file `shepkin-patchdemo-1.0.tar' using `gzip -9n'
+gear: Extracted file by pattern "change.patch": change.patch
+gear: Extracted specfile: shepkin-patchdemo.spec
+gear: Executing: gear-command-hasher hsh --lazy --apt-config=/home/user/work/shepkin/lab08-rpms/p11.conf --packager=Shepkin <shepkin@altlinux.org> /home/user/.tmp/.private/shepkin-lab10-teaching
+gear-command-tar: Created output tarball: /tmp/.private/user/gear.UdNlqKoo/work/pkg.tar
+gear-command-hasher: Executing: hsh --lazy --apt-config=/home/user/work/shepkin/lab08-rpms/p11.conf --packager=Shepkin <shepkin@altlinux.org> /home/user/.tmp/.private/shepkin-lab10-teaching /tmp/.private/user/gear.UdNlqKoo/work/pkg.tar
+<86>Dec 12 13:25:33 userdel[729679]: delete user 'rooter'
+<86>Dec 12 13:25:33 userdel[729679]: removed shadow group 'rooter' owned by 'rooter'
+<86>Dec 12 13:25:33 groupadd[729686]: group added to /etc/group: name=rooter, GID=1001
+<86>Dec 12 13:25:33 groupadd[729686]: group added to /etc/gshadow: name=rooter
+<86>Dec 12 13:25:33 groupadd[729686]: new group: name=rooter, GID=1001
+<86>Dec 12 13:25:34 useradd[729692]: new user: name=rooter, UID=1001, GID=1001, home=/root, shell=/bin/bash, from=none
+<86>Dec 12 13:25:34 userdel[729702]: delete user 'builder'
+<86>Dec 12 13:25:34 groupadd[729709]: group added to /etc/group: name=builder, GID=1002
+<86>Dec 12 13:25:34 groupadd[729709]: group added to /etc/gshadow: name=builder
+<86>Dec 12 13:25:34 groupadd[729709]: new group: name=builder, GID=1002
+<86>Dec 12 13:25:34 useradd[729715]: new user: name=builder, UID=1002, GID=1002, home=/usr/src, shell=/bin/bash, from=none
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/shepkin-patchdemo-1.0-alt2.src.rpm (w1.gzdio)
+Installing shepkin-patchdemo-1.0-alt2.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.0xXaav
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf shepkin-patchdemo-1.0
++ echo 'Source #0 (shepkin-patchdemo-1.0.tar.gz):'
+Source #0 (shepkin-patchdemo-1.0.tar.gz):
++ /bin/tar -xf -
++ /usr/bin/gzip -dc /usr/src/RPM/SOURCES/shepkin-patchdemo-1.0.tar.gz
++ cd shepkin-patchdemo-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ echo 'Patch #0 (change.patch):'
+Patch #0 (change.patch):
++ /usr/bin/patch -p1
+can't find file to patch at input line 5
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/upstream/Makefile b/upstream/Makefile
+|index 199cc29..5ffc1b3 100644
+|--- a/upstream/Makefile
+|+++ b/upstream/Makefile
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+1 out of 1 hunk ignored
+patching file upstream/extra.h
+can't find file to patch at input line 25
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/upstream/main.c b/upstream/main.c
+|index bbcd54b..8f7da2d 100644
+|--- a/upstream/main.c
+|+++ b/upstream/main.c
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+1 out of 1 hunk ignored
+can't find file to patch at input line 40
+Perhaps you used the wrong -p or --strip option?
+The text leading up to this was:
+--------------------------
+|diff --git a/upstream/message.h b/upstream/message.h
+|index 2dfd7f7..98cd1b4 100644
+|--- a/upstream/message.h
+|+++ b/upstream/message.h
+--------------------------
+File to patch: 
+Skip this patch? [y] 
+Skipping patch.
+1 out of 1 hunk ignored
+error: Bad exit status from /usr/src/tmp/rpmb-tmp.0xXaav (%prep)
+
+
+RPM build errors:
+    Bad exit status from /usr/src/tmp/rpmb-tmp.0xXaav (%prep)
+Command exited with non-zero status 1
+0.03user 0.01system 0:00.08elapsed 59%CPU (0avgtext+0avgdata 5636maxresident)k
+0inputs+104outputs (0major+3968minor)pagefaults 0swaps
+hsh-rebuild: rebuild of `pkg.tar' failed.

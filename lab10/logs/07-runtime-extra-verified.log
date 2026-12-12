@@ -1,0 +1,8 @@
+ca-trust-0.2.0-alt1.noarch.rpm: OK
+openssl-config-3.2.0-alt1.noarch.rpm: OK
+liblmdb-0.9.35-alt1.x86_64.rpm: OK
+libverto-0.3.2-alt1_1.x86_64.rpm: OK
+openldap-common-2.6.13-alt1.noarch.rpm: OK
+publicsuffix-list-dafsa-20261007-alt1.noarch.rpm: OK
+p11-kit-trust-0.26.6-alt1.x86_64.rpm: OK
+p11-kit-0.26.6-alt1.x86_64.rpm: OK

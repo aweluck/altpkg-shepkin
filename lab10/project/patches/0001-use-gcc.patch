@@ -1,0 +1,12 @@
+diff --git a/upstream/Makefile b/upstream/Makefile
+index 02910e4..6b39922 100644
+--- a/upstream/Makefile
++++ b/upstream/Makefile
+@@ -11,6 +11,7 @@ PREFIX = /usr/local
+ MANPREFIX = ${PREFIX}/man
+ DOCPREFIX = ${PREFIX}/share/doc/${NAME}
+ 
++CC = gcc
+ RANLIB = ranlib
+ 
+ # use system flags.

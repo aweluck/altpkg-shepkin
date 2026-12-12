@@ -1,0 +1,21 @@
+From 184741f834020352e2dfcabf9ac9804459a4a8a2 Mon Sep 17 00:00:00 2001
+From: Shepkin <lilykropaga1@gmail.com>
+Date: Sat, 12 Dec 2026 16:19:55 +0300
+Subject: [PATCH 2/3] Append second change
+
+---
+ target.txt | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/target.txt b/target.txt
+index feb26a9..48ed132 100644
+--- a/target.txt
++++ b/target.txt
+@@ -28,3 +28,4 @@ Line 27: original
+ Line 28: original
+ Line 29: original
+ Line 30: original
++Second change
+-- 
+2.50.1
+
