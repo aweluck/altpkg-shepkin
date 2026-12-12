@@ -83,7 +83,7 @@ signals выполняет три итерации создания, запис�
 
 Журналы gear-good.log, gear-bad-reference.log, gear-restored.log, gear-no-strace.log, gear-final.log. Итоговый пакет shepkin-tracing-1.0-alt1.x86_64.rpm, исходный и debuginfo RPM.
 
-Адрес отдельного пакета: https://github.com/aweluck/shepkin-tracing (публикация ожидает создания и предоставления доступа: GitHub API HTTP 403 Resource not accessible by personal access token).
+Адрес опубликованного пакета: https://github.com/aweluck/shepkin-tracing. Ветка master, коммит d27b0b271a9cf069a7a3b492e7e8d3c001e5569e, аннотированный тег 1.0-alt1. Первоначально GitHub API вернул HTTP 403; после создания репозитория и предоставления доступа выполнен push.
 
 ## 8. Автоматизированная проверка
 
@@ -95,4 +95,4 @@ signals выполняет три итерации создания, запис�
 
 Проверка на стенде: PASS=23 FAIL=0 SKIP=1, код 0. Пропущено повторное чтение ftrace без административных прав; список трассировщиков получен от root отдельно. Свежий локальный клон GEAR: четыре PASS, код 0.
 
-Основной репозиторий: https://github.com/aweluck/altpkg-shepkin/tree/dev/lab07. Аннотированный тег lab07 указывает на коммит 558dcb7. Проверка из свежего клона GitHub: 22 PASS, 0 FAIL, 2 SKIP (код 0); после добавления строки broken в normal.expected: 21 PASS, 1 FAIL, 2 SKIP (код 1); после git restore: 22 PASS, 0 FAIL, 2 SKIP (код 0). Журналы acceptance-pass.log, acceptance-fail.log, acceptance-restored.log и соответствующие .rc. Пропуски относятся к повторному чтению ftrace и необязательной повторной сборке Hasher. Все эти действия выполнены на подготовленном стенде отдельно. Локальный GEAR на коммите d27b0b2 и теге 1.0-alt1 сохранён; повторная попытка push дала Repository not found.
+Основной репозиторий: https://github.com/aweluck/altpkg-shepkin/tree/dev/lab07. Аннотированный тег lab07 указывает на коммит 558dcb7. Проверка из свежего клона GitHub: 22 PASS, 0 FAIL, 2 SKIP (код 0); после добавления строки broken в normal.expected: 21 PASS, 1 FAIL, 2 SKIP (код 1); после git restore: 22 PASS, 0 FAIL, 2 SKIP (код 0). Журналы acceptance-pass.log, acceptance-fail.log, acceptance-restored.log и соответствующие .rc. Пропуски относятся к повторному чтению ftrace и необязательной повторной сборке Hasher. Все эти действия выполнены на подготовленном стенде отдельно. Отдельный GEAR на коммите d27b0b2 и теге 1.0-alt1 опубликован. Из свежего клона GitHub lab07-gear-remote-acceptance команда make -C sources check дала четыре PASS и код 0 (gear-remote-acceptance.log, gear-remote-acceptance.rc). Три проверки diff подтвердили совпадение signals.c, spec и .gear/rules с персональным репозиторием.
