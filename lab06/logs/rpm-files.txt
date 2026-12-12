@@ -1,0 +1,4 @@
+/usr/bin/shepkin-regex-find
+/usr/bin/shepkin-regex-replace
+/usr/share/doc/shepkin-regex-1.0
+/usr/share/doc/shepkin-regex-1.0/LICENSE

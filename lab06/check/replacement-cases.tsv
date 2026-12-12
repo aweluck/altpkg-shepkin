@@ -1,0 +1,12 @@
+ab	X	ab ab
+([a-z]+)-([0-9]+)	\2:\1	prefix pkg-42 suffix
+([a-z]+)([0-9]+)	[\1][\2]	item42
+(ab)(cd)	\2\1	abcd
+(a|ab)	<&>	ab
+(ab)	\\	ab
+(ab)	\\\1	ab
+([a-z]*)-([0-9]+)	\1/number=\2	-3
+^(a)?b$	\1!	b
+z+	X	abc
+([a-z]+)	\&-\1	abc
+([a-z]+)	\0/\1	abc

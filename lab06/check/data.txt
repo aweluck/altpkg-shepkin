@@ -1,0 +1,40 @@
+alpha
+beta
+a
+aa
+aaa
+b
+bb
+ab
+abb
+abbb
+abab
+aXb
+acb
+xabcab
+ab12
+foo42
+_name
+9name
+0
+42
+007
+-7
+12.5
+a+
+(ab)
+ab{2}
+word word
+word other
+echo echo
+cat cat0
+cat dog0
+red red red
+abc123
+абв
+ёж
+Zebra
+f1
+f2
+zzabbbabxx
+

@@ -1,0 +1,25 @@
+make: Entering directory '/home/user/work/shepkin/lab06-gear-local-acceptance/sources'
+cc  -O2 -g -Wall -Wextra  -o shepkin-regex-find regex-find.c
+bash ../check/program-tests.sh search "/home/user/work/shepkin/lab06-gear-local-acceptance/sources"
+grep -E / find / captures: a OK
+grep -E / find / captures: ^ab OK
+grep -E / find / captures: [0-9] OK
+grep -E / find / captures: ^[0-9]+$ OK
+grep -E / find / captures: ^(ab){2}$ OK
+grep -E / find / captures: ^[A-Za-z_][A-Za-z0-9_]*$ OK
+Capture positions match byte substrings
+cc  -O2 -g -Wall -Wextra  -o shepkin-regex-replace regex-replace.c
+bash ../check/program-tests.sh replace "/home/user/work/shepkin/lab06-gear-local-acceptance/sources"
+sed -E / replace: case 1 OK
+sed -E / replace: case 2 OK
+sed -E / replace: case 3 OK
+sed -E / replace: case 4 OK
+sed -E / replace: case 5 OK
+sed -E / replace: case 6 OK
+sed -E / replace: case 7 OK
+sed -E / replace: case 8 OK
+sed -E / replace: case 9 OK
+sed -E / replace: case 10 OK
+sed -E / replace: case 11 OK
+sed -E / replace: case 12 OK
+make: Leaving directory '/home/user/work/shepkin/lab06-gear-local-acceptance/sources'

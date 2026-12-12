@@ -1,0 +1,8 @@
+bash ../check/program-tests.sh search "/home/user/work/shepkin/lab06-work/lab06/sources"
+grep -E / find / captures: a OK
+grep -E / find / captures: ^ab OK
+grep -E / find / captures: [0-9] OK
+grep -E / find / captures: ^[0-9]+$ OK
+grep -E / find / captures: ^(ab){2}$ OK
+grep -E / find / captures: ^[A-Za-z_][A-Za-z0-9_]*$ OK
+Capture positions match byte substrings

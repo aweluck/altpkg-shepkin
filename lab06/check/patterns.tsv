@@ -1,0 +1,12 @@
+a	23	literal a
+a.b	5	any character
+[0-9]	14	digit range
+^[^0-9]+$	25	exclude digits
+(ab)	10	group
+a*	40	zero or more
+a+	23	one or more
+^ab	7	start
+ab$	3	end
+^ab$	1	whole line
+^[A-Za-z_][A-Za-z0-9_]*$	22	identifier
+^[0-9]+$	3	nonnegative integer

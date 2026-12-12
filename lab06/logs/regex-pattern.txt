@@ -1,0 +1,5 @@
+a
+ab
+ab1
+abc
+ac

@@ -1,0 +1,12 @@
+X ab
+prefix 42:pkg suffix
+[item][42]
+cdab
+<ab>
+\
+\ab
+/number=3
+!
+abc
+&-abc
+abc/abc

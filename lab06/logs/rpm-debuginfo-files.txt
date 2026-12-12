@@ -1,0 +1,12 @@
+/usr/lib/debug/.build-id/1a
+/usr/lib/debug/.build-id/1a/61bb793c9575adb4ee70816467a0d4c936e8f8
+/usr/lib/debug/.build-id/1a/61bb793c9575adb4ee70816467a0d4c936e8f8.debug
+/usr/lib/debug/.build-id/26
+/usr/lib/debug/.build-id/26/91ea005fe257a746975b5366d768d41d98c2f2
+/usr/lib/debug/.build-id/26/91ea005fe257a746975b5366d768d41d98c2f2.debug
+/usr/lib/debug/usr/bin/shepkin-regex-find.debug
+/usr/lib/debug/usr/bin/shepkin-regex-replace.debug
+/usr/src/debug/shepkin-regex-1.0
+/usr/src/debug/shepkin-regex-1.0/sources
+/usr/src/debug/shepkin-regex-1.0/sources/regex-find.c
+/usr/src/debug/shepkin-regex-1.0/sources/regex-replace.c

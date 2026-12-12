@@ -1,0 +1,2 @@
+shepkin-regex 1.0-alt1 x86_64
+shepkin-regex-debuginfo 1.0-alt1 x86_64

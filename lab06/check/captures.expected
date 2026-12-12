@@ -1,0 +1,9 @@
+ab12
+capture	1	0	2	ab
+capture	2	2	4	12
+foo42
+capture	1	0	3	foo
+capture	2	3	5	42
+abc123
+capture	1	0	3	abc
+capture	2	3	6	123

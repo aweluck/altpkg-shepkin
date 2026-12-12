@@ -1,0 +1,13 @@
+bash ../check/program-tests.sh replace "/home/user/work/shepkin/lab06-work/lab06/sources"
+sed -E / replace: case 1 OK
+sed -E / replace: case 2 OK
+sed -E / replace: case 3 OK
+sed -E / replace: case 4 OK
+sed -E / replace: case 5 OK
+sed -E / replace: case 6 OK
+sed -E / replace: case 7 OK
+sed -E / replace: case 8 OK
+sed -E / replace: case 9 OK
+sed -E / replace: case 10 OK
+sed -E / replace: case 11 OK
+sed -E / replace: case 12 OK
