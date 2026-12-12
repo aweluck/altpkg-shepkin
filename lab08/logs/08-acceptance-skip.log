@@ -1,0 +1,36 @@
+PASS 1 prepare independent sources
+PASS 1 manual compilation
+PASS 1 F1 recognition
+PASS 1 F1 disabled
+PASS 1 non-terminal diagnostic
+PASS 1 autoscan compiler and headers
+PASS 1 configure profile growth >= 100
+PASS 2 generate full configuration
+PASS 2 mandatory library check and exit code
+PASS 2 configure with libraries present
+PASS 2 headers and optional absent library
+PASS 2 detected library in link command
+SKIP 2 Hasher without ncurses-devel (set LAB08_HASHER_MISSING)
+PASS 3 configure help
+PASS 3 configure disabled with second margin
+PASS 3 generated macro values
+PASS 3 compile without manual definitions
+PASS 3 configured on behavior
+PASS 3 configured off behavior
+PASS 4 before TESTS
+PASS 4 PASS-FAIL-PASS
+PASS 5 separate source and build, rebuild
+PASS 5 generated files excluded from Git
+PASS 6 prepare rhasher
+PASS 6 required librhash
+PASS 6 default build and redirected hash tests
+PASS 6 disabled readline hash tests
+PASS 6 no readline dynamic dependency
+PASS 6 hexadecimal and Base64 fixed reference
+SKIP 6 Hasher without librhash (set LAB08_HASHER_MISSING)
+SKIP 6 Hasher without readline (set LAB08_HASHER_NO_READLINE)
+PASS 7 RPM macros, detection, tests and switches in build logs
+SKIP 7 GEAR repository comparison (set LAB08_GEAR_DIR)
+SKIP 7 installed RPM enabled (set LAB08_RPM_ON_ENV and LAB08_RPM_OFF_ENV)
+SKIP 7 installed RPM disabled (set LAB08_RPM_ON_ENV and LAB08_RPM_OFF_ENV)
+PASS=29 FAIL=0 SKIP=6
