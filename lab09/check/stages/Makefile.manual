@@ -1,0 +1,27 @@
+CC = cc
+CFLAGS = -Wall -Wextra
+DOMAIN = shepkin-i18n
+LOCALEDIR = $(CURDIR)/locale
+POT = po/$(DOMAIN).pot
+PO = po/ru.po
+MO = $(LOCALEDIR)/ru/LC_MESSAGES/$(DOMAIN).mo
+
+.PHONY: all clean
+all: counter $(MO)
+
+counter: src/counter.c
+	$(CC) $(CFLAGS) -DDOMAIN='"$(DOMAIN)"' -DLOCALEDIR='"$(LOCALEDIR)"' $< -o $@
+
+$(POT): src/counter.c
+	xgettext --keyword=_ --keyword=ngettext:1,2 --add-comments=TRANSLATORS --from-code=UTF-8 --package-name=$(DOMAIN) --package-version=0.1 --msgid-bugs-address=shepkin@altlinux.org -o $@ $<
+
+$(PO): $(POT)
+	msgmerge --update --backup=none $@ $<
+	touch $@
+
+$(MO): $(PO)
+	mkdir -p $(dir $@)
+	msgfmt --check --statistics -o $@ $<
+
+clean:
+	rm -f counter $(POT) $(MO)
