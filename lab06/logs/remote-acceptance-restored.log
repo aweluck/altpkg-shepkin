@@ -1,0 +1,33 @@
+PASS 01 glob selections
+PASS 01 case patterns
+PASS 01 glob and regex difference
+PASS 01 quoting and set -f
+PASS 02 expression count table
+PASS 02 zero and one or more
+PASS 02 full line
+PASS 02 leftmost longest positions
+PASS 02 identifier and integer
+PASS 03 equivalent BRE and ERE
+PASS 03 repeat syntax
+PASS 03 alternative and repetition range
+PASS 03 national and C locale
+PASS 03 Bash and Zsh escaping
+PASS 04 backreferences
+PASS 04 double-digit reference
+PASS 04 single and global replacements
+PASS 04 nested captures
+PASS 04 character substitution
+PASS 05 build programs
+PASS 05 six expressions and capture positions
+PASS 05 missing and invalid regex
+PASS 05 long input
+PASS 05 allocation measurement
+PASS 06 twelve sed comparisons
+PASS 06 invalid reference and regex
+PASS 06 backslash argument bytes
+PASS 06 color per capture
+PASS 06 combined Makefile check
+PASS 07 export rules and spec
+PASS 07 RPM and debuginfo and exact bin contents
+PASS 07 installed search, captures and replacement
+PASS=32 FAIL=0 SKIP=0 TOTAL=32
