@@ -1,0 +1,46 @@
+PASS 1 installed locale set and package
+PASS 1 collation, time and numeric categories
+PASS 1 untranslated baseline for three languages
+PASS 2 gettext without MO files
+PASS 2 trace missing MO files in both directories
+PASS 3 POT messages and translator comments
+PASS 3 msginit language and plural rule
+PASS 3 translated and original reference output
+PASS 4 fuzzy, untranslated, obsolete after msgmerge
+PASS 4 fuzzy skipped, restored translation applied
+PASS 4 make regenerates POT, PO and MO after touch
+PASS 4/8 generated files excluded from Git
+PASS 5 three Russian forms, two English and all ten counts
+FAIL 6 final PO complete and valid
+4 translated messages, 1 fuzzy translation.
+PASS 6 native Gettext and Autotools bootstrap
+PASS 6 configure, build and install summary enabled
+PASS 6 configure, build and install summary disabled
+PASS 6 config.h switch and declared languages
+PASS 6 PO files match LINGUAS
+FAIL 6 installed native builds and three languages
+--- /home/user/work/shepkin/lab09-published-acceptance/lab09/check/summary-ru.expected	2026-12-12 15:41:13.705167407 +0300
++++ /tmp/.private/user/tmp.2PRijOXDMS/actual	2026-12-12 15:43:26.733179441 +0300
+@@ -1,4 +1,4 @@
+-Добро пожаловать в программу подсчёта файлов.
++Welcome to the file counter tool.
+ Подсчёт файлов.
+ Результаты приведены ниже.
+ Найден 1 файл
+FAIL 6 LC_MESSAGES, LC_ALL and LANGUAGE priority
+--- /home/user/work/shepkin/lab09-published-acceptance/lab09/check/summary-ru.expected	2026-12-12 15:41:13.705167407 +0300
++++ /tmp/.private/user/tmp.2PRijOXDMS/messages-ru	2026-12-12 15:43:26.742179442 +0300
+@@ -1,4 +1,4 @@
+-Добро пожаловать в программу подсчёта файлов.
++Welcome to the file counter tool.
+ Подсчёт файлов.
+ Результаты приведены ниже.
+ Найден 1 файл
+PASS 7 RPM processing and two opposite switches
+FAIL 7 package sources, spec and export rules
+/home/user/work/shepkin/lab09-published-acceptance/lab09/po/ru.po /home/user/work/shepkin/lab09-gear-remote-acceptance/po/ru.po differ: char 895, line 24
+PASS 7 installed RPM enabled, three languages
+PASS 7 enabled RPM file list and ownership
+PASS 7 installed RPM disabled, three languages
+PASS 7 disabled RPM file list and ownership
+PASS=23 FAIL=4 SKIP=0

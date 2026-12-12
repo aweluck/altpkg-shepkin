@@ -1,0 +1,28 @@
+PASS 1 installed locale set and package
+PASS 1 collation, time and numeric categories
+PASS 1 untranslated baseline for three languages
+PASS 2 gettext without MO files
+PASS 2 trace missing MO files in both directories
+PASS 3 POT messages and translator comments
+PASS 3 msginit language and plural rule
+PASS 3 translated and original reference output
+PASS 4 fuzzy, untranslated, obsolete after msgmerge
+PASS 4 fuzzy skipped, restored translation applied
+PASS 4 make regenerates POT, PO and MO after touch
+PASS 4/8 generated files excluded from Git
+PASS 5 three Russian forms, two English and all ten counts
+PASS 6 final PO complete and valid
+PASS 6 native Gettext and Autotools bootstrap
+PASS 6 configure, build and install summary enabled
+PASS 6 configure, build and install summary disabled
+PASS 6 config.h switch and declared languages
+PASS 6 PO files match LINGUAS
+PASS 6 installed native builds and three languages
+PASS 6 LC_MESSAGES, LC_ALL and LANGUAGE priority
+PASS 7 RPM processing and two opposite switches
+PASS 7 package sources, spec and export rules
+PASS 7 installed RPM enabled, three languages
+PASS 7 enabled RPM file list and ownership
+PASS 7 installed RPM disabled, three languages
+PASS 7 disabled RPM file list and ownership
+PASS=27 FAIL=0 SKIP=0

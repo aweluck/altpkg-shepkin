@@ -1,0 +1,91 @@
+make  all-recursive
+make[1]: Entering directory '/home/user/work/shepkin/lab09-gear-remote-acceptance'
+Making all in src
+make[2]: Entering directory '/home/user/work/shepkin/lab09-gear-remote-acceptance/src'
+gcc -DHAVE_CONFIG_H -I. -I..  -I.. -DLOCALEDIR='"/home/user/work/shepkin/lab09-gear-remote-acceptance/install-acceptance/share/locale"'  -Wall -Wextra -g -O2 -MT counter.o -MD -MP -MF .deps/counter.Tpo -c -o counter.o counter.c
+mv -f .deps/counter.Tpo .deps/counter.Po
+gcc -Wall -Wextra -g -O2   -o shepkin-i18n counter.o  
+make[2]: Leaving directory '/home/user/work/shepkin/lab09-gear-remote-acceptance/src'
+Making all in po
+make[2]: Entering directory '/home/user/work/shepkin/lab09-gear-remote-acceptance/po'
+make shepkin-i18n.pot-update
+make[3]: Entering directory '/home/user/work/shepkin/lab09-gear-remote-acceptance/po'
+sed -e '/^#/d' remove-potcdate.sin > t-remove-potcdate.sed
+mv t-remove-potcdate.sed remove-potcdate.sed
+package_gnu="no"; \
+test -n "$package_gnu" || { \
+  if { if (LC_ALL=C find --version) 2>/dev/null | grep GNU >/dev/null; then \
+         LC_ALL=C find -L .. -maxdepth 1 -type f -size -10000000c -exec grep -i 'GNU shepkin-i18n' /dev/null '{}' ';' 2>/dev/null; \
+       else \
+         LC_ALL=C grep -i 'GNU shepkin-i18n' ../* 2>/dev/null; \
+       fi; \
+     } | grep -v 'libtool:' >/dev/null; then \
+     package_gnu=yes; \
+   else \
+     package_gnu=no; \
+   fi; \
+}; \
+if test "$package_gnu" = "yes"; then \
+  package_prefix='GNU '; \
+else \
+  package_prefix=''; \
+fi; \
+if test -n 'shepkin@altlinux.org' || test 'shepkin@altlinux.org' = '@'PACKAGE_BUGREPORT'@'; then \
+  msgid_bugs_address='shepkin@altlinux.org'; \
+else \
+  msgid_bugs_address='shepkin@altlinux.org'; \
+fi; \
+case `/usr/bin/xgettext --version | sed 1q | sed -e 's,^[^0-9]*,,'` in \
+  '' | 0.[0-9] | 0.[0-9].* | 0.1[0-5] | 0.1[0-5].* | 0.16 | 0.16.[0-1]*) \
+    /usr/bin/xgettext --default-domain=shepkin-i18n --directory=.. \
+      --add-comments=TRANSLATORS: \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Shepkin V.A.' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=ngettext:1,2 --add-comments=TRANSLATORS --from-code=UTF-8  \
+    ;; \
+  *) \
+    /usr/bin/xgettext --default-domain=shepkin-i18n --directory=.. \
+      --add-comments=TRANSLATORS: \
+      --files-from=./POTFILES.in \
+      --copyright-holder='Shepkin V.A.' \
+      --package-name="${package_prefix}shepkin-i18n" \
+      --package-version='0.1' \
+      --msgid-bugs-address="$msgid_bugs_address" \
+      --keyword=_ --keyword=ngettext:1,2 --add-comments=TRANSLATORS --from-code=UTF-8  \
+    ;; \
+esac
+test ! -f shepkin-i18n.po || { \
+  if test -f ./shepkin-i18n.pot-header; then \
+    sed -e '1,/^#$/d' < shepkin-i18n.po > shepkin-i18n.1po && \
+    cat ./shepkin-i18n.pot-header shepkin-i18n.1po > shepkin-i18n.po && \
+    rm -f shepkin-i18n.1po \
+    || exit 1; \
+  fi; \
+  if test -f ./shepkin-i18n.pot; then \
+    sed -f remove-potcdate.sed < ./shepkin-i18n.pot > shepkin-i18n.1po && \
+    sed -f remove-potcdate.sed < shepkin-i18n.po > shepkin-i18n.2po && \
+    if cmp shepkin-i18n.1po shepkin-i18n.2po >/dev/null 2>&1; then \
+      rm -f shepkin-i18n.1po shepkin-i18n.2po shepkin-i18n.po; \
+    else \
+      rm -f shepkin-i18n.1po shepkin-i18n.2po ./shepkin-i18n.pot && \
+      mv shepkin-i18n.po ./shepkin-i18n.pot; \
+    fi; \
+  else \
+    mv shepkin-i18n.po ./shepkin-i18n.pot; \
+  fi; \
+}
+make[3]: Leaving directory '/home/user/work/shepkin/lab09-gear-remote-acceptance/po'
+test ! -f ./shepkin-i18n.pot || \
+  test -z "ru.gmo" || make ru.gmo
+make[3]: Entering directory '/home/user/work/shepkin/lab09-gear-remote-acceptance/po'
+/usr/bin/msgmerge --update  --lang=ru --previous ru.po shepkin-i18n.pot
+. done.
+rm -f ru.gmo && /usr/bin/msgmerge --for-msgfmt -o ru.1po ru.po shepkin-i18n.pot && /usr/bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+ru.1po: 5 translated messages.
+make[3]: Leaving directory '/home/user/work/shepkin/lab09-gear-remote-acceptance/po'
+touch ./stamp-po
+make[2]: Leaving directory '/home/user/work/shepkin/lab09-gear-remote-acceptance/po'
+make[2]: Entering directory '/home/user/work/shepkin/lab09-gear-remote-acceptance'
+make[2]: Leaving directory '/home/user/work/shepkin/lab09-gear-remote-acceptance'
+make[1]: Leaving directory '/home/user/work/shepkin/lab09-gear-remote-acceptance'
