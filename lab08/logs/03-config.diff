@@ -1,0 +1,17 @@
+--- ../logs/03-on.config.h	2026-12-12 08:45:46.909912561 +0300
++++ ../logs/03-off.config.h	2026-12-12 08:46:02.649913985 +0300
+@@ -53,7 +53,7 @@
+ #define PACKAGE_VERSION "0.1"
+ 
+ /* Recognize function keys */
+-#define RECOGNIZE_KEYS 1
++/* #undef RECOGNIZE_KEYS */
+ 
+ /* Define to 1 if all of the C90 standard headers exist (not just the ones
+    required in a freestanding environment). This macro is provided for
+@@ -61,4 +61,4 @@
+ #define STDC_HEADERS 1
+ 
+ /* Window margin */
+-#define WINDOW_MARGIN 2
++#define WINDOW_MARGIN 5

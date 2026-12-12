@@ -1,0 +1,6 @@
+make  all-am
+make[1]: Entering directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'
+gcc -DHAVE_CONFIG_H -I.   -D_DEFAULT_SOURCE -D_XOPEN_SOURCE=600  -Wall -Wextra -g -O2 -MT rhasher.o -MD -MP -MF .deps/rhasher.Tpo -c -o rhasher.o rhasher.c
+mv -f .deps/rhasher.Tpo .deps/rhasher.Po
+gcc -Wall -Wextra -g -O2   -o rhasher rhasher.o -lrhash -lreadline 
+make[1]: Leaving directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'

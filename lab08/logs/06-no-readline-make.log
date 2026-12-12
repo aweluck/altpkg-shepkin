@@ -1,0 +1,8 @@
+make: Entering directory '/usr/src/rhasher-0.1'
+make  all-am
+make[1]: Entering directory '/usr/src/rhasher-0.1'
+gcc -DHAVE_CONFIG_H -I.     -Wall -Wextra -g -O2 -MT rhasher.o -MD -MP -MF .deps/rhasher.Tpo -c -o rhasher.o rhasher.c
+mv -f .deps/rhasher.Tpo .deps/rhasher.Po
+gcc -Wall -Wextra -g -O2   -o rhasher rhasher.o -lrhash  
+make[1]: Leaving directory '/usr/src/rhasher-0.1'
+make: Leaving directory '/usr/src/rhasher-0.1'

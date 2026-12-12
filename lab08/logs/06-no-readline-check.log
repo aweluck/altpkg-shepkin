@@ -1,0 +1,19 @@
+make: Entering directory '/usr/src/rhasher-0.1'
+make  check-TESTS
+make[1]: Entering directory '/usr/src/rhasher-0.1'
+make[2]: Entering directory '/usr/src/rhasher-0.1'
+PASS: test-hashes.sh
+============================================================================
+Testsuite summary for rhasher 0.1
+============================================================================
+# TOTAL: 1
+# PASS:  1
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[2]: Leaving directory '/usr/src/rhasher-0.1'
+make[1]: Leaving directory '/usr/src/rhasher-0.1'
+make: Leaving directory '/usr/src/rhasher-0.1'

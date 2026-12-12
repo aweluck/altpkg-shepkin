@@ -44,5 +44,6 @@
 /rhasher/*.log
 /rhasher/*.trs
 /rhasher/rhasher
+/rhasher/rhasher-*.tar.gz
 /rhasher/build*/
 *~

@@ -1,0 +1,23 @@
+make  check-TESTS
+make[1]: Entering directory '/home/user/work/shepkin/lab08-work/lab08/keyscan'
+make[2]: Entering directory '/home/user/work/shepkin/lab08-work/lab08/keyscan'
+FAIL: test-no-terminal.sh
+============================================================================
+Testsuite summary for keyscan 0.1
+============================================================================
+# TOTAL: 1
+# PASS:  0
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  1
+# XPASS: 0
+# ERROR: 0
+============================================================================
+See ./test-suite.log
+Please report to shepkin@altlinux.org
+============================================================================
+make[2]: *** [Makefile:683: test-suite.log] Error 1
+make[2]: Leaving directory '/home/user/work/shepkin/lab08-work/lab08/keyscan'
+make[1]: *** [Makefile:791: check-TESTS] Error 2
+make[1]: Leaving directory '/home/user/work/shepkin/lab08-work/lab08/keyscan'
+make: *** [Makefile:1002: check-am] Error 2

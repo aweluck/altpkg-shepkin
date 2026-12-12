@@ -1,0 +1,17 @@
+make  dist-gzip am__post_remove_distdir='@:'
+make[1]: Entering directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'
+make  distdir-am
+make[2]: Entering directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'
+if test -d "rhasher-0.1"; then find "rhasher-0.1" -type d ! -perm -200 -exec chmod u+w {} ';' && rm -rf "rhasher-0.1" || { sleep 5 && rm -rf "rhasher-0.1"; }; else :; fi
+test -d "rhasher-0.1" || mkdir "rhasher-0.1"
+test -n "" \
+|| find "rhasher-0.1" -type d ! -perm -755 \
+	-exec chmod u+rwx,go+rx {} \; -o \
+  ! -type d ! -perm -444 -links 1 -exec chmod a+r {} \; -o \
+  ! -type d ! -perm -400 -exec chmod a+r {} \; -o \
+  ! -type d ! -perm -444 -exec /bin/sh /home/user/work/shepkin/lab08-work/lab08/rhasher/install-sh -c -m a+r {} {} \; \
+|| chmod -R a+r "rhasher-0.1"
+make[2]: Leaving directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'
+tardir=rhasher-0.1 && ${TAR-tar} chof - "$tardir" | eval GZIP= gzip --best -c >rhasher-0.1.tar.gz
+make[1]: Leaving directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'
+if test -d "rhasher-0.1"; then find "rhasher-0.1" -type d ! -perm -200 -exec chmod u+w {} ';' && rm -rf "rhasher-0.1" || { sleep 5 && rm -rf "rhasher-0.1"; }; else :; fi

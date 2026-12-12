@@ -1,0 +1,17 @@
+make  check-TESTS
+make[1]: Entering directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'
+make[2]: Entering directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'
+PASS: test-hashes.sh
+============================================================================
+Testsuite summary for rhasher 0.1
+============================================================================
+# TOTAL: 1
+# PASS:  1
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[2]: Leaving directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'
+make[1]: Leaving directory '/home/user/work/shepkin/lab08-work/lab08/rhasher'

@@ -1,0 +1,6 @@
+make  all-am
+make[1]: Entering directory '/home/user/work/shepkin/lab08-work/lab08/keyscan/build-lab08'
+gcc -DHAVE_CONFIG_H -I. -I..    -Wall -Wextra -g -O2 -MT keyscan.o -MD -MP -MF .deps/keyscan.Tpo -c -o keyscan.o ../keyscan.c
+mv -f .deps/keyscan.Tpo .deps/keyscan.Po
+gcc -Wall -Wextra -g -O2   -o keyscan keyscan.o  -lncursesw 
+make[1]: Leaving directory '/home/user/work/shepkin/lab08-work/lab08/keyscan/build-lab08'
