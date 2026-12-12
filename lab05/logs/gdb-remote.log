@@ -1,0 +1,19 @@
+warning: Selected architecture i386:x86-64 is not compatible with reported target architecture i386
+warning: Architecture rejected target-supplied description
+Invalid hex digit 59
+warning: Source file is more recent than executable.
+The program is not being run.
+7	{
+8	    unsigned long index = 0;
+9	    for (long long value = first;
+10	         step > 0 ? value <= last : value >= last;
+11	         value += step) {
+12	        printf("%s%lld", index ? " " : "", value);
+13	        ++index;
+14	    }
+15	    if (index)
+16	        putchar('\n');
+Breakpoint 1 at 0x11cd: file progression.c, line 12.
+No frame selected.
+No symbol "step" in current context.
+The program is not being run.

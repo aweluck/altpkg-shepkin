@@ -1,0 +1,22 @@
+2	#include <limits.h>
+3	#include <stdio.h>
+4	#include <stdlib.h>
+5	
+6	void progression(int first, int last, int step)
+7	{
+8	    unsigned long index = 0;
+9	    for (long long value = first;
+10	         step > 0 ? value <= last : value >= last;
+11	         value += step) {
+Breakpoint 1 at 0x11cd: file progression.c, line 12.
+Starting program: /home/user/work/shepkin/lab05-work/lab05/sources/progression-debug 2 14 3
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, progression (first=2, last=14, step=3) at progression.c:12
+12	        printf("%s%lld", index ? " " : "", value);
+value = 2
+index = 0
+$1 = 0
+13	        ++index;
+11	         value += step) {

@@ -1,0 +1,49 @@
+Breakpoint 1 at 0x1171: file stack-bug.c, line 8.
+Breakpoint 2 at 0x117c: file stack-bug.c, line 13.
+Num     Type           Disp Enb Address            What
+1       breakpoint     keep y   0x0000000000001171 in remember at stack-bug.c:8
+2       breakpoint     keep y   0x000000000000117c in update at stack-bug.c:13
+Starting program: /home/user/work/shepkin/lab05-work/lab05/sources/stack-bug 
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, remember (target=0x7fffffffe3d0, scratch=0x7fffffffe3d4) at stack-bug.c:8
+8	}
+$1 = (int **) 0x7fffffffe3b8
+$2 = (int *) 0x7fffffffe3d4
+$3 = 20
+Continuing.
+
+Breakpoint 2, update (target=0x7fffffffe3d0) at stack-bug.c:13
+13	    *pointer = *target + 5;
+$4 = (int **) 0x7fffffffe3b8
+$5 = (int *) 0x7fffffffe3d4
+$6 = (int *) 0x7fffffffe3d0
+0x7fffffffe3a0:	0x00007fffffffe3d4	0x00007fffffffe3d0
+0x7fffffffe3b0:	0x0000000000000000	0x00007fffffffe3d4
+0x7fffffffe3c0:	0x00007fffffffe3e0	0x00005555555551d2
+0x7fffffffe3d0:	0x000000140000000a	0x124883db5e4cbc00
+0x7fffffffe3b8:	0x00007fffffffe3d4
+$7 = 20
+#0  update (target=0x7fffffffe3d0) at stack-bug.c:13
+#1  0x00005555555551d2 in calculate () at stack-bug.c:21
+#2  0x00005555555551f4 in main () at stack-bug.c:27
+target = 0x7fffffffe3d0
+pointer = 0x7fffffffe3d4
+$8 = 10
+#1  0x00005555555551d2 in calculate () at stack-bug.c:21
+21	    update(&total);
+No arguments.
+total = 10
+scratch = 20
+$9 = (int *) 0x7fffffffe3d4
+#2  0x00005555555551f4 in main () at stack-bug.c:27
+27	    printf("total=%d\n", calculate());
+No arguments.
+No locals.
+#1  0x00005555555551d2 in calculate () at stack-bug.c:21
+21	    update(&total);
+#0  update (target=0x7fffffffe3d0) at stack-bug.c:13
+13	    *pointer = *target + 5;
+Continuing.
+[Inferior 1 (process 464944) exited normally]

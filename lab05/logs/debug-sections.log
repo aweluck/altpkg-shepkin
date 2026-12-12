@@ -1,0 +1,6 @@
+  [30] .debug_aranges    PROGBITS        0000000000000000 003184 000070 00      0   0  1
+  [31] .debug_info       PROGBITS        0000000000000000 0031f4 0005f6 00      0   0  1
+  [32] .debug_abbrev     PROGBITS        0000000000000000 0037ea 000266 00      0   0  1
+  [33] .debug_line       PROGBITS        0000000000000000 003a50 00022e 00      0   0  1
+  [34] .debug_str        PROGBITS        0000000000000000 003c7e 00044f 01  MS  0   0  1
+  [35] .debug_line_str   PROGBITS        0000000000000000 0040cd 00018a 01  MS  0   0  1

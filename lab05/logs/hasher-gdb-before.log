@@ -1,0 +1,18 @@
+Breakpoint 1 at 0x11cd: file progression.c, line 12.
+warning: /proc is not accessible.
+warning: opening /proc/self/mem file failed: No such file or directory (2)
+warning: opening /proc/PID/mem file for lwp 475051.475051 failed: No such file or directory (2)
+Missing separate debuginfo for /lib64/ld-linux-x86-64.so.2.
+Try to install the hash file /usr/lib/debug/.build-id/62/429d699c6000d36d1a89b6a7def69e8ce8144a.debug
+Warning:
+Cannot insert breakpoint 1.
+Cannot access memory at address 0x11cd
+
+No symbol table info available.
+#0  0x00007ffff7fe4140 in _start () from /lib64/ld-linux-x86-64.so.2
+#1  0x0000000000000004 in ?? ()
+#2  0x00007fffffffef32 in ?? ()
+#3  0x00007fffffffef4d in ?? ()
+#4  0x00007fffffffef4f in ?? ()
+#5  0x00007fffffffef52 in ?? ()
+#6  0x0000000000000000 in ?? ()

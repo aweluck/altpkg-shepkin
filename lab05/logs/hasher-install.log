@@ -1,0 +1,89 @@
+Reading Package Lists...
+Building Dependency Tree...
+The following extra packages will be installed:
+  alternatives     libexpat     libnghttp2                libverto
+  ca-certificates  libgdbm      libnghttp3.9              openldap-common
+  ca-trust         libgnutls30  libngtcp2.16              openssl-config
+  debuginfod-urls  libhogweed6  libngtcp2_crypto_gnutls8  p11-kit-trust
+  libb2            libidn2      libp11-kit                publicsuffix-list-dafsa
+  libbrotlicommon  libkeyutils  libpsl                    python3
+  libbrotlidec     libkrb5      libpython3                python3-base
+  libcom_err       libldap2     libsasl2-3                rpm-macros-alternatives
+  libcrypto3       liblmdb      libssh2
+  libcurl          libmpdec3    libssl3
+  libdebuginfod    libnettle8   libtasn1
+The following NEW packages will be installed:
+  alternatives     libgdbm                   libpsl
+  ca-certificates  libgnutls30               libpython3
+  ca-trust         libhogweed6               libsasl2-3
+  debuginfod-urls  libidn2                   libssh2
+  gdb              libkeyutils               libssl3
+  gdb-common       libkrb5                   libtasn1
+  gdbserver        libldap2                  libverto
+  libb2            liblmdb                   openldap-common
+  libbrotlicommon  libmpdec3                 openssl-config
+  libbrotlidec     libnettle8                p11-kit-trust
+  libcom_err       libnghttp2                publicsuffix-list-dafsa
+  libcrypto3       libnghttp3.9              python3
+  libcurl          libngtcp2.16              python3-base
+  libdebuginfod    libngtcp2_crypto_gnutls8  rpm-macros-alternatives
+  libexpat         libp11-kit
+0 upgraded, 44 newly installed, 0 removed and 0 not upgraded.
+Need to get 24.2MB of archives.
+After unpacking 91.2MB of additional disk space will be used.
+Get:1 http://127.0.0.1:8761 p11/branch/noarch/classic rpm-macros-alternatives 0.5.3-alt1:p11+371884.100.2.1@1738152096 [11.9kB]
+Get:2 http://127.0.0.1:8761 p11/branch/noarch/classic alternatives 0.5.3-alt1:p11+371884.100.2.1@1738152096 [25.1kB]
+Get:3 http://127.0.0.1:8761 p11/branch/x86_64/classic libtasn1 4.21.0-alt2:p11+420752.100.2.1@1782199433 [53.6kB]
+Get:4 http://127.0.0.1:8761 p11/branch/x86_64/classic libp11-kit 1:0.26.6-alt1:p11+441813.100.3.1@1796745922 [282kB]
+Get:5 http://127.0.0.1:8761 p11/branch/x86_64/classic p11-kit-trust 1:0.26.6-alt1:p11+441813.100.3.1@1796745922 [135kB]
+Get:6 http://127.0.0.1:8761 p11/branch/noarch/classic ca-trust 0.2.0-alt1:sisyphus+344843.100.1.1@1712743326 [15.3kB]
+Get:7 http://127.0.0.1:8761 p11/branch/noarch/classic ca-certificates 2026.10.22-alt1:p11+438156.200.2.1@1793121994 [383kB]
+Get:8 http://127.0.0.1:8761 p11/branch/noarch/classic debuginfod-urls 0.191-alt1:sisyphus+347509.100.1.1@1714859321 [15.5kB]
+Err http://127.0.0.1:8761 p11/branch/noarch/classic gdb-common 14.1.0.56.d739d4fd457-alt1:sisyphus+338901.300.3.1@1706109034
+  502  Bad Gateway
+Get:9 http://127.0.0.1:8761 p11/branch/x86_64/classic gdbserver 14.1.0.56.d739d4fd457-alt1:sisyphus+338901.300.3.1@1706109034 [236kB]
+Get:10 http://127.0.0.1:8761 p11/branch/x86_64/classic libb2 0.98.1-alt1_1:p11+348811.100.1.1@1716520221 [17.2kB]
+Get:11 http://127.0.0.1:8761 p11/branch/x86_64/classic libbrotlicommon 1.2.1-alt1:p11+402177.100.2.1@1793171496 [60.0kB]
+Get:12 http://127.0.0.1:8761 p11/branch/x86_64/classic libbrotlidec 1.2.1-alt1:p11+402177.100.2.1@1793171496 [25.0kB]
+Err http://127.0.0.1:8761 p11/branch/x86_64/classic libcom_err 1.47.1.0.10.ad56-alt2:p11+363484.200.2.1@1732737732
+  502  Bad Gateway
+Get:13 http://127.0.0.1:8761 p11/branch/noarch/classic openssl-config 3.2.0-alt1:p11+370688.200.3.1@1738846989 [7785B]
+Get:14 http://127.0.0.1:8761 p11/branch/x86_64/classic libcrypto3 3.5.9-alt1:p11+438877.100.4.1@1794987113 [2010kB]
+Get:15 http://127.0.0.1:8761 p11/branch/x86_64/classic libnettle8 3.10.1-alt1:p11+372009.100.2.1@1738563797 [184kB]
+Get:16 http://127.0.0.1:8761 p11/branch/x86_64/classic libhogweed6 3.10.1-alt1:p11+372009.100.2.1@1738563797 [196kB]
+Get:17 http://127.0.0.1:8761 p11/branch/x86_64/classic libidn2 2.3.8-alt1:p11+393467.100.2.1@1758791477 [143kB]
+Get:18 http://127.0.0.1:8761 p11/branch/x86_64/classic libgnutls30 3.8.14-alt1:p11+443256.200.2.1@1796814784 [1349kB]
+Get:19 http://127.0.0.1:8761 p11/branch/x86_64/classic libkeyutils 1.6.3-alt1:sisyphus+346336.200.2.2@1716472658 [13.2kB]
+Get:20 http://127.0.0.1:8761 p11/branch/x86_64/classic liblmdb 0.9.35-alt1:p11+411714.100.1.1@1773761665 [50.5kB]
+Get:21 http://127.0.0.1:8761 p11/branch/x86_64/classic libssl3 3.5.9-alt1:p11+438877.100.4.1@1794987113 [381kB]
+Get:22 http://127.0.0.1:8761 p11/branch/x86_64/classic libverto 0.3.2-alt1_1:sisyphus+321176.2200.10.2@1684803947 [14.8kB]
+Get:23 http://127.0.0.1:8761 p11/branch/x86_64/classic libkrb5 1.22.3-alt1:p11+441831.100.5.2@1796755322 [855kB]
+Get:24 http://127.0.0.1:8761 p11/branch/x86_64/classic libsasl2-3 2.1.28-alt4:p11+418777.100.3.1@1780409771 [196kB]
+Get:25 http://127.0.0.1:8761 p11/branch/noarch/classic openldap-common 2.6.13-alt1:p11+411714.200.1.1@1773763004 [60.7kB]
+Get:26 http://127.0.0.1:8761 p11/branch/x86_64/classic libldap2 2.6.13-alt1:p11+411714.200.1.1@1773763004 [207kB]
+Get:27 http://127.0.0.1:8761 p11/branch/x86_64/classic libnghttp2 1.69.0-alt2:p11+428573.300.2.1@1787170742 [63.1kB]
+Get:28 http://127.0.0.1:8761 p11/branch/x86_64/classic libnghttp3.9 1.8.0-alt1:p11+375943.100.5.1@1744228693 [57.4kB]
+Get:29 http://127.0.0.1:8761 p11/branch/x86_64/classic libngtcp2_crypto_gnutls8 1.11.0-alt2:p11+375943.300.5.1@1744228749 [20.8kB]
+Get:30 http://127.0.0.1:8761 p11/branch/x86_64/classic libngtcp2.16 1.11.0-alt2:p11+375943.300.5.1@1744228749 [116kB]
+Get:31 http://127.0.0.1:8761 p11/branch/noarch/classic publicsuffix-list-dafsa 20261007-alt1:p11+435934.100.2.1@1791962156 [57.8kB]
+Get:32 http://127.0.0.1:8761 p11/branch/x86_64/classic libpsl 0.21.5-alt1:sisyphus+338474.100.1.1@1705684769 [13.7kB]
+Get:33 http://127.0.0.1:8761 p11/branch/x86_64/classic libssh2 1.11.1-alt4:p11+428600.100.2.1@1786697726 [132kB]
+Err http://127.0.0.1:8761 p11/branch/x86_64/classic libcurl 8.23.0-alt1:p11+436931.100.1.1@1792011609
+  404  Not Found
+Get:34 http://127.0.0.1:8761 p11/branch/x86_64/classic libdebuginfod 0.191-alt1:sisyphus+347509.100.1.1@1714859321 [29.2kB]
+Err http://127.0.0.1:8761 p11/branch/x86_64/classic libexpat 2.7.1-alt1:p11+379972.100.3.1@1744981636
+  502  Bad Gateway
+Get:35 http://127.0.0.1:8761 p11/branch/x86_64/classic libgdbm 1.8.3-alt10:sisyphus+346222.200.3.2@1716468404 [20.4kB]
+Get:36 http://127.0.0.1:8761 p11/branch/x86_64/classic libmpdec3 2.5.1-alt3:p11+349211.100.1.1@1716635063 [74.1kB]
+Get:37 http://127.0.0.1:8761 p11/branch/x86_64/classic python3 3.12.13-alt1:p11+427596.100.2.1@1786178037 [1679kB]
+Get:38 http://127.0.0.1:8761 p11/branch/x86_64/classic python3-base 3.12.13-alt1:p11+427596.100.2.1@1786178037 [8412kB]
+Get:39 http://127.0.0.1:8761 p11/branch/x86_64/classic libpython3 3.12.13-alt1:p11+427596.100.2.1@1786178037 [1672kB]
+Get:40 http://127.0.0.1:8761 p11/branch/x86_64/classic gdb 14.1.0.56.d739d4fd457-alt1:sisyphus+338901.300.3.1@1706109034 [3598kB]
+Failed to fetch http://127.0.0.1:8761/p11/branch/noarch/RPMS.classic/gdb-common-14.1.0.56.d739d4fd457-alt1.noarch.rpm  502  Bad Gateway
+Failed to fetch http://127.0.0.1:8761/p11/branch/x86_64/RPMS.classic/libcom_err-1.47.1.0.10.ad56-alt2.x86_64.rpm  502  Bad Gateway
+Failed to fetch http://127.0.0.1:8761/p11/branch/x86_64/RPMS.classic/libcurl-8.23.0-alt1.x86_64.rpm  404  Not Found
+Failed to fetch http://127.0.0.1:8761/p11/branch/x86_64/RPMS.classic/libexpat-2.7.1-alt1.x86_64.rpm  502  Bad Gateway
+Fetched 22.9MB in 1m4s (356kB/s)
+E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+hsh-install: Failed to calculate package file list.
+hsh-install: Failed to generate package file list.

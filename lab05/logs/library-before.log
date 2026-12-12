@@ -1,0 +1,10 @@
+Breakpoint 1 at 0x1040
+Missing separate debuginfo for /lib64/libz.so.1.
+Try to install the hash file /usr/lib/debug/.build-id/ed/2c5efb5863b7328819826b6c1aeba3491847c7.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, 0x00007ffff7f9f420 in zlibVersion () from /lib64/libz.so.1
+No current source file.
+#0  0x00007ffff7f9f420 in zlibVersion () from /lib64/libz.so.1
+#1  0x0000555555555152 in main () at library.c:7

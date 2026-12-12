@@ -1,0 +1,26 @@
+Breakpoint 1 at 0x1040
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, zlibVersion () at /usr/src/debug/zlib-1.3.1-alt1/zutil.c:28
+28	    return ZLIB_VERSION;
+Current source file is /usr/src/debug/zlib-1.3.1-alt1/zutil.c
+Compilation directory is /usr/src/debug/zlib-1.3.1-alt1
+Located in /usr/src/debug/zlib-1.3.1-alt1/zutil.c
+Contains 299 lines.
+Source language is c.
+Producer is GNU GIMPLE 13.2.1 20240128 (ALT Sisyphus 13.2.1-alt3) -fstack-protector-strong -fstack-clash-protection -mtune=generic -march=x86-64 -g -g -O3 -O3 -fno-openmp -fno-openacc -fcf-protection=none -ffat-lto-objects -fPIC -fltrans.
+Compiled with DWARF 5 debugging format.
+Does not include preprocessor macro info.
+23	    (z_const char *)""
+24	};
+25	
+26	
+27	const char * ZEXPORT zlibVersion(void) {
+28	    return ZLIB_VERSION;
+29	}
+30	
+31	uLong ZEXPORT zlibCompileFlags(void) {
+32	    uLong flags;
+#0  zlibVersion () at /usr/src/debug/zlib-1.3.1-alt1/zutil.c:28
+#1  0x0000555555555152 in main () at library.c:7

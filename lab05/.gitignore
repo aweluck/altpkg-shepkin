@@ -1,0 +1,12 @@
+/sources/build/
+/sources/progression
+/sources/progression-normal
+/sources/progression-debug
+/sources/progression-opt
+/sources/progression-exec
+/sources/progression-stripped
+/sources/progression.o
+/sources/libprogression.so
+/sources/stack-bug
+/sources/stack-fixed
+/sources/library

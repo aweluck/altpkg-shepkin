@@ -1,0 +1,7 @@
+stack-bug.c: In function 'update':
+stack-bug.c:13:14: warning: 'pointer' is used uninitialized [-Wuninitialized]
+   13 |     *pointer = *target + 5;
+      |     ~~~~~~~~~^~~~~~~~~~~~~
+stack-bug.c:12:10: note: 'pointer' was declared here
+   12 |     int *pointer;
+      |          ^~~~~~~

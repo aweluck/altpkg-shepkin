@@ -1,0 +1,37 @@
+
+Тип файла ELF — DYN (Position-Independent Executable file)
+Entry point 0x10c0
+There are 13 program headers, starting at offset 64
+
+Заголовки программы:
+  Тип            Смещ.    Вирт.адр           Физ.адр            Рзм.фйл  Рзм.пм   Флг Выравн
+  PHDR           0x000040 0x0000000000000040 0x0000000000000040 0x0002d8 0x0002d8 R   0x8
+  INTERP         0x000318 0x0000000000000318 0x0000000000000318 0x00001c 0x00001c R   0x1
+      [Запрашиваемый интерпретатор программы: /lib64/ld-linux-x86-64.so.2]
+  LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x000828 0x000828 R   0x1000
+  LOAD           0x001000 0x0000000000001000 0x0000000000001000 0x00044d 0x00044d R E 0x1000
+  LOAD           0x002000 0x0000000000002000 0x0000000000002000 0x00018c 0x00018c R   0x1000
+  LOAD           0x002d78 0x0000000000003d78 0x0000000000003d78 0x00028c 0x0002b8 RW  0x1000
+  DYNAMIC        0x002d90 0x0000000000003d90 0x0000000000003d90 0x0001f0 0x0001f0 RW  0x8
+  NOTE           0x000338 0x0000000000000338 0x0000000000000338 0x000040 0x000040 R   0x8
+  NOTE           0x000378 0x0000000000000378 0x0000000000000378 0x000044 0x000044 R   0x4
+  GNU_PROPERTY   0x000338 0x0000000000000338 0x0000000000000338 0x000040 0x000040 R   0x8
+  GNU_EH_FRAME   0x002088 0x0000000000002088 0x0000000000002088 0x000034 0x000034 R   0x4
+  GNU_STACK      0x000000 0x0000000000000000 0x0000000000000000 0x000000 0x000000 RW  0x10
+  GNU_RELRO      0x002d78 0x0000000000003d78 0x0000000000003d78 0x000288 0x000288 R   0x1
+
+ Соответствие раздел-сегмент:
+  Сегмент Разделы...
+   00     
+   01     .interp 
+   02     .interp .note.gnu.property .note.gnu.build-id .note.ABI-tag .gnu.hash .dynsym .dynstr .gnu.version .gnu.version_r .rela.dyn .rela.plt 
+   03     .init .plt .plt.got .text .fini 
+   04     .rodata .eh_frame_hdr .eh_frame 
+   05     .init_array .fini_array .data.rel.ro .dynamic .got .data .bss 
+   06     .dynamic 
+   07     .note.gnu.property 
+   08     .note.gnu.build-id .note.ABI-tag 
+   09     .note.gnu.property 
+   10     .eh_frame_hdr 
+   11     
+   12     .init_array .fini_array .data.rel.ro .dynamic .got 

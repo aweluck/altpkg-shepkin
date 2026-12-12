@@ -1,0 +1,8 @@
+Listening on 127.0.0.1:23466 as 3.
+Communication attempt on fd 3.
+Execing gdbserver (gdbserver --once - ./sources/progression-debug 2 14 3)
+stdin/stdout redirected
+Process ./sources/progression-debug created; pid = 475279
+Remote debugging using stdio
+readchar: Transport endpoint is not connected
+Killing process(es): 475279

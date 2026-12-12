@@ -1,0 +1,68 @@
+Using existing Hasher: /home/user/.tmp/.private/shepkin-lab05-remote
+package gdb is not installed
+package gdb-common is not installed
+package gdbserver is not installed
+gcc-13-alt1.x86_64
+glibc-devel-2.38.0.223.f053ff-alt1.p11.1.x86_64
+make-4.4.0-alt2.x86_64
+binutils-2.41-alt2.x86_64
+file-5.45-alt1.x86_64
+<13>Dec 12 01:39:58 rpmi: libidn2-2.3.8-alt1 p11+393467.100.2.1 1758791477 installed
+<13>Dec 12 01:39:58 rpmi: libnettle8-3.10.1-alt1 p11+372009.100.2.1 1738563797 installed
+<13>Dec 12 01:39:58 rpmi: libexpat-2.7.1-alt1 p11+379972.100.3.1 1744981636 installed
+<13>Dec 12 01:39:58 rpmi: libp11-kit-1:0.26.6-alt1 p11+441813.100.3.1 1796745922 installed
+<13>Dec 12 01:39:58 rpmi: libtasn1-4.21.0-alt2 p11+420752.100.2.1 1782199433 installed
+<13>Dec 12 01:39:58 rpmi: libhogweed6-3.10.1-alt1 p11+372009.100.2.1 1738563797 installed
+<13>Dec 12 01:39:58 rpmi: libmpdec3-2.5.1-alt3 p11+349211.100.1.1 1716635063 installed
+<13>Dec 12 01:39:58 rpmi: libgdbm-1.8.3-alt10 sisyphus+346222.200.3.2 1716468404 installed
+<13>Dec 12 01:39:58 rpmi: publicsuffix-list-dafsa-20261007-alt1 p11+435934.100.2.1 1791962156 installed
+<13>Dec 12 01:39:58 rpmi: libpsl-0.21.5-alt1 sisyphus+338474.100.1.1 1705684769 installed
+<13>Dec 12 01:39:58 rpmi: libnghttp3.9-1.8.0-alt1 p11+375943.100.5.1 1744228693 installed
+<13>Dec 12 01:39:58 rpmi: libnghttp2-1.69.0-alt2 p11+428573.300.2.1 1787170742 installed
+<13>Dec 12 01:39:58 rpmi: openldap-common-2.6.13-alt1 p11+411714.200.1.1 1773763004 installed
+<13>Dec 12 01:39:58 rpmi: libverto-0.3.2-alt1_1 sisyphus+321176.2200.10.2 1684803947 installed
+<13>Dec 12 01:39:58 rpmi: liblmdb-0.9.35-alt1 p11+411714.100.1.1 1773761665 installed
+<13>Dec 12 01:39:58 rpmi: libkeyutils-1.6.3-alt1 sisyphus+346336.200.2.2 1716472658 installed
+<13>Dec 12 01:39:58 rpmi: openssl-config-3.2.0-alt1 p11+370688.200.3.1 1738846989 installed
+<13>Dec 12 01:39:58 rpmi: libcrypto3-3.5.9-alt1 p11+438877.100.4.1 1794987113 installed
+<13>Dec 12 01:39:58 rpmi: libssh2-1.11.1-alt4 p11+428600.100.2.1 1786697726 installed
+<13>Dec 12 01:39:58 rpmi: libcom_err-1.47.1.0.10.ad56-alt2 p11+363484.200.2.1 1732737732 installed
+<13>Dec 12 01:39:58 rpmi: libbrotlicommon-1.2.1-alt1 p11+402177.100.2.1 1793171496 installed
+<13>Dec 12 01:39:58 rpmi: libbrotlidec-1.2.1-alt1 p11+402177.100.2.1 1793171496 installed
+<13>Dec 12 01:39:58 rpmi: libb2-0.98.1-alt1_1 p11+348811.100.1.1 1716520221 installed
+<13>Dec 12 01:39:58 rpmi: gdb-common-14.1.0.56.d739d4fd457-alt1 sisyphus+338901.300.3.1 1706109034 installed
+<13>Dec 12 01:39:58 rpmi: debuginfod-urls-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 12 01:39:58 rpmi: rpm-macros-alternatives-0.5.3-alt1 p11+371884.100.2.1 1738152096 installed
+<13>Dec 12 01:39:58 rpmi: alternatives-0.5.3-alt1 p11+371884.100.2.1 1738152096 installed
+<13>Dec 12 01:39:59 rpmi: ca-certificates-2026.10.22-alt1 p11+438156.200.2.1 1793121994 installed
+<13>Dec 12 01:39:59 rpmi: ca-trust-0.2.0-alt1 sisyphus+344843.100.1.1 1712743326 installed
+<13>Dec 12 01:39:59 rpmi: p11-kit-trust-1:0.26.6-alt1 p11+441813.100.3.1 1796745922 installed
+<13>Dec 12 01:39:59 rpmi: libssl3-3.5.9-alt1 p11+438877.100.4.1 1794987113 installed
+<13>Dec 12 01:39:59 rpmi: python3-3.12.13-alt1 p11+427596.100.2.1 1786178037 installed
+<13>Dec 12 01:40:00 rpmi: python3-base-3.12.13-alt1 p11+427596.100.2.1 1786178037 installed
+<86>Dec 12 01:40:00 groupadd[473932]: group added to /etc/group: name=_keytab, GID=999
+<86>Dec 12 01:40:00 groupadd[473932]: group added to /etc/gshadow: name=_keytab
+<86>Dec 12 01:40:00 groupadd[473932]: new group: name=_keytab, GID=999
+<13>Dec 12 01:40:00 rpmi: libkrb5-1.22.3-alt1 p11+441831.100.5.2 1796755322 installed
+<13>Dec 12 01:40:00 rpmi: libgnutls30-3.8.14-alt1 p11+443256.200.2.1 1796814784 installed
+<13>Dec 12 01:40:00 rpmi: libngtcp2.16-1.11.0-alt2 p11+375943.300.5.1 1744228749 installed
+<13>Dec 12 01:40:00 rpmi: libngtcp2_crypto_gnutls8-1.11.0-alt2 p11+375943.300.5.1 1744228749 installed
+<86>Dec 12 01:40:00 groupadd[473939]: group added to /etc/group: name=sasl, GID=998
+<86>Dec 12 01:40:00 groupadd[473939]: group added to /etc/gshadow: name=sasl
+<86>Dec 12 01:40:00 groupadd[473939]: new group: name=sasl, GID=998
+<13>Dec 12 01:40:00 rpmi: libsasl2-3-2.1.28-alt4 p11+418777.100.3.1 1780409771 installed
+<13>Dec 12 01:40:00 rpmi: libldap2-2.6.13-alt1 p11+411714.200.1.1 1773763004 installed
+<13>Dec 12 01:40:00 rpmi: libcurl-8.24.0-alt1 p11+443990.100.2.1 1797322539 installed
+<13>Dec 12 01:40:00 rpmi: libdebuginfod-0.191-alt1 sisyphus+347509.100.1.1 1714859321 installed
+<13>Dec 12 01:40:00 rpmi: libpython3-3.12.13-alt1 p11+427596.100.2.1 1786178037 installed
+<13>Dec 12 01:40:00 rpmi: gdb-14.1.0.56.d739d4fd457-alt1 sisyphus+338901.300.3.1 1706109034 installed
+<13>Dec 12 01:40:00 rpmi: gdbserver-14.1.0.56.d739d4fd457-alt1 sisyphus+338901.300.3.1 1706109034 installed
+gcc-13-alt1.x86_64
+glibc-devel-2.38.0.223.f053ff-alt1.p11.1.x86_64
+make-4.4.0-alt2.x86_64
+gdb-14.1.0.56.d739d4fd457-alt1.x86_64
+gdb-common-14.1.0.56.d739d4fd457-alt1.noarch
+gdbserver-14.1.0.56.d739d4fd457-alt1.x86_64
+binutils-2.41-alt2.x86_64
+file-5.45-alt1.x86_64
+gdb-14.1.0.56.d739d4fd457-alt1.x86_64

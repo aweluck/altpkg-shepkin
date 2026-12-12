@@ -1,0 +1,16 @@
+2026/12/12 01:43:22 socat[475168] N listening on AF=2 127.0.0.1:23465
+2026/12/12 01:43:42 socat[475168] N accepting connection from AF=2 127.0.0.1:53588 on AF=2 127.0.0.1:23465
+2026/12/12 01:43:42 socat[475168] N forking off child, using socket for reading and writing
+2026/12/12 01:43:42 socat[475168] N forked off child process 475249
+2026/12/12 01:43:42 socat[475249] N execvp'ing "gdbserver"
+2026/12/12 01:43:42 socat[475168] N forked off child process 475249
+2026/12/12 01:43:42 socat[475168] N starting data transfer loop with FDs [6,6] and [5,5]
+gdbserver: /proc is not accessible.
+stdin/stdout redirected
+Process /usr/src/progression-debug created; pid = 475252
+Remote debugging using stdio
+2026/12/12 01:43:42 socat[475168] N socket 1 (fd 6) is at EOF
+Killing process(es): 475252
+2026/12/12 01:43:42 socat[475168] N socket 2 (fd 5) is at EOF
+2026/12/12 01:43:42 socat[475168] N childdied(): handling signal 17
+2026/12/12 01:43:42 socat[475168] N exiting with status 0

@@ -1,0 +1,36 @@
+file: "/usr/include/bits/stdio.h", line number: 84, symbol: "progression"
+79	
+80	/* Write a character to stdout.  */
+81	__STDIO_INLINE int
+82	putchar (int __c)
+83	{
+84	  return putc (__c, stdout);
+85	}
+86	
+87	
+88	# ifdef __USE_MISC
+file: "progression.c", line number: 9, symbol: "progression"
+4	#include <stdlib.h>
+5	
+6	void progression(int first, int last, int step)
+7	{
+8	    unsigned long index = 0;
+9	    for (long long value = first;
+10	         step > 0 ? value <= last : value >= last;
+11	         value += step) {
+12	        printf("%s%lld", index ? " " : "", value);
+13	        ++index;
+Breakpoint 1 at 0x13a5: file progression.c, line 12.
+Starting program: /home/user/work/shepkin/lab05-work/lab05/sources/progression-opt 2 14 3
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, progression (first=<optimized out>, last=14, step=3) at progression.c:12
+12	        printf("%s%lld", index ? " " : "", value);
+value = 2
+index = 0
+$1 = 0
+10	         step > 0 ? value <= last : value >= last;
+
+Breakpoint 1, progression (first=<optimized out>, last=14, step=3) at progression.c:12
+12	        printf("%s%lld", index ? " " : "", value);

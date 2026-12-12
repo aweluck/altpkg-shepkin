@@ -1,0 +1,11 @@
+Temporary breakpoint 1 at 0x114d: file library.c, line 7.
+Missing separate debuginfo for /lib64/libz.so.1.
+Try to install the hash file /usr/lib/debug/.build-id/ed/2c5efb5863b7328819826b6c1aeba3491847c7.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Temporary breakpoint 1, main () at library.c:7
+7	    puts(zlibVersion());
+From                To                  Syms Read   Shared Object Library
+0x00007ffff7f90330  0x00007ffff7fa1c3f  Yes (*)     /lib64/libz.so.1
+(*): Shared library is missing debugging information.

@@ -1,0 +1,2 @@
+Dir::Etc::SourceList "@SOURCES@";
+Dir::Etc::SourceParts "/var/empty";

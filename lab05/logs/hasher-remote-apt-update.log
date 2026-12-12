@@ -1,0 +1,10 @@
+Get:1 http://127.0.0.1:8765 p11/branch/x86_64 release [4210B]
+Get:2 http://127.0.0.1:8765 p11/branch/noarch release [2831B]
+Fetched 7041B in 0s (27.5kB/s)
+Get:1 http://127.0.0.1:8765 p11/branch/x86_64/classic pkglist [29.3MB]
+Get:2 http://127.0.0.1:8765 p11/branch/x86_64/classic release [137B]
+Get:3 http://127.0.0.1:8765 p11/branch/noarch/classic pkglist [7994kB]
+Get:4 http://127.0.0.1:8765 p11/branch/noarch/classic release [137B]
+Fetched 37.2MB in 3s (10.7MB/s)
+Reading Package Lists...
+Building Dependency Tree...

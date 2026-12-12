@@ -1,0 +1,16 @@
+warning: 1	init.c: No such file or directory
+Breakpoint 1 at 0x11ad
+Starting program: /home/user/work/shepkin/lab05-work/lab05/sources/progression-normal 2 14 3
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Breakpoint 1, 0x00005555555551ad in progression ()
+No symbol table info available.
+$1 = {<text gnu-indirect-function variable, no debug info>} 0x7ffff7e620c0 <strchr_ifunc>
+Single stepping until exit from function progression,
+which has no line number information.
+0x0000555555555427 in main ()
+Single stepping until exit from function main,
+which has no line number information.
+__libc_start_call_main (main=main@entry=0x555555555245 <main>, argc=argc@entry=4, argv=argv@entry=0x7fffffffe4e8) at ../sysdeps/nptl/libc_start_call_main.h:74
+74	  exit (result);

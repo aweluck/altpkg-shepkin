@@ -1,0 +1,35 @@
+Temporary breakpoint 1 at 0x114d: file library.c, line 7.
+debuginfod_find_debuginfo 04ee718c24c504507c530f132e16a246ffbba883
+server urls "https://debuginfod.altlinux.org/"
+checking build-id
+checking cache dir /home/user/work/shepkin/artifacts/lab05/debuginfod.OTjlnq
+using timeout 5
+init server 0 https://debuginfod.altlinux.org/buildid
+url 0 https://debuginfod.altlinux.org/buildid/04ee718c24c504507c530f132e16a246ffbba883/debuginfo
+query 1 urls in parallel
+server response SSL connect error
+url 0 GnuTLS, handshake failed: The TLS connection was non-properly terminated.
+not found No such file or directory (err=-2)
+Downloading separate debug info for system-supplied DSO at 0x7ffff7fc7000...
+debuginfod_find_debuginfo ed2c5efb5863b7328819826b6c1aeba3491847c7
+server urls "https://debuginfod.altlinux.org/"
+checking build-id
+checking cache dir /home/user/work/shepkin/artifacts/lab05/debuginfod.OTjlnq
+using timeout 5
+init server 0 https://debuginfod.altlinux.org/buildid
+url 0 https://debuginfod.altlinux.org/buildid/ed2c5efb5863b7328819826b6c1aeba3491847c7/debuginfo
+query 1 urls in parallel
+server response SSL connect error
+url 0 GnuTLS, handshake failed: The TLS connection was non-properly terminated.
+not found No such file or directory (err=-2)
+Downloading separate debug info for /lib64/libz.so.1...
+Missing separate debuginfo for /lib64/libz.so.1.
+Try to install the hash file /usr/lib/debug/.build-id/ed/2c5efb5863b7328819826b6c1aeba3491847c7.debug
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+
+Temporary breakpoint 1, main () at library.c:7
+7	    puts(zlibVersion());
+From                To                  Syms Read   Shared Object Library
+0x00007ffff7f90330  0x00007ffff7fa1c3f  Yes (*)     /lib64/libz.so.1
+(*): Shared library is missing debugging information.

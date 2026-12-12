@@ -1,0 +1,10 @@
+7	{
+8	    unsigned long index = 0;
+9	    for (long long value = first;
+10	         step > 0 ? value <= last : value >= last;
+11	         value += step) {
+12	        printf("%s%lld", index ? " " : "", value);
+13	        ++index;
+14	    }
+15	    if (index)
+16	        putchar('\n');

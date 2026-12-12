@@ -1,0 +1,38 @@
+Local checks
+PASS 01 build ELF objects and programs
+PASS 01 ELF types
+PASS 01 header counts
+PASS 01 Build ID
+PASS 01 entry point
+PASS 01 DWARF sections
+PASS 01 progression modes against independent references
+PASS 02 sizes of three builds
+PASS 02 source, variables and optimized stepping
+PASS 02 missing and restored source
+PASS 03 compiler warning
+PASS 03 current backtrace and saved stack protocol
+PASS 03 fixed output
+PASS 04 strip and debug information
+PASS 05 conditional script (three runs)
+PASS 05 range script (three runs)
+PASS 05 Makefile check
+PASS 05 changed reference and restoration
+PASS 06 preparation script syntax
+PASS 07 kernel policy on a newly started own process
+Hasher checks
+PASS 06 first Hasher toolchain
+PASS 06 repeat preparation preserves chroot and packages
+PASS 06 baseline GDB behavior
+SKIP 06 approved /proc and GDB (LAB05_HASHER_MOUNTS is unset)
+PASS 07 separate Hasher service groups
+PASS 07 gdbserver in first Hasher
+PASS 07 GDB in second Hasher
+PASS 07 matching remote binaries
+PASS 07 recorded local server connection
+SKIP 07 breakpoint in prepared Hasher (LAB05_REMOTE_APPROVED is unset)
+Network checks
+SKIP 04 debuginfod lookup (URL and Build ID for the designated object required)
+Administrator-prepared checks
+PASS 04 installed debug file list
+SKIP 07 kernel policy restoration experiment (LAB05_PTRACE_APPROVED is unset)
+PASS=29 FAIL=0 SKIP=4 TOTAL=33
