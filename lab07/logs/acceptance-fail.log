@@ -1,0 +1,69 @@
+PASS 1 stdout/stderr and call counts
+PASS 1 summary statistics
+PASS 1 monotonically decreasing filters
+PASS 1 descriptor paths and locale
+PASS 1 string length and test environment
+PASS 2 child ratio, execve, PID and SIGCHLD
+PASS 2 compile programs
+PASS 2 debug and stripped stacks
+PASS 3 library and system calls
+PASS 3 static linking
+SKIP 3 ftrace live (administrator resource)
+PASS 3 saved ftrace evidence
+PASS 3 ptrace and gdb restriction
+PASS 4 rand symbols
+PASS 4 three normal and preloaded runs
+PASS 4 preload resolution order
+PASS 5-6 move cases, errors, signals, protection and expected output
+PASS 6 saved loader offset
+FAIL 7 four signal tests and expected output
+make: Entering directory '/home/user/work/shepkin/lab07-acceptance/lab07/sources'
+bash ../check/test-signals.sh
+--- /home/user/work/shepkin/lab07-acceptance/lab07/check/normal.expected	2026-12-12 08:07:46.033706236 +0300
++++ normal.actual	2026-12-12 08:07:53.718706931 +0300
+@@ -5,4 +5,3 @@
+ Iteration 3
+ read=1
+ Completed
+-broken
+normal FAIL exit=0 expected=0
+Iteration 1
+read=1
+Iteration 2
+read=1
+Iteration 3
+read=1
+Completed
+read-error PASS exit=0
+Iteration 1
+read=-1
+Iteration 2
+read=1
+Iteration 3
+read=1
+Completed
+read(4, 0x7ffee39d29ef, 1)              = -1 EIO (Input/output error) (INJECTED)
+signals PASS exit=0
+Iteration 1
+SIGUSR1
+read=0
+SIGUSR2
+Iteration 2
+read=1
+SIGUSR2
+Stopped
+read(4, "", 1)                          = 0 (INJECTED)
+../check/test-signals.sh: line 10: 527403 User defined signal 1   strace -o "$label.trace" "$@" "$program"
+missing-handler PASS exit=138
+SIGUSR1 handler failed
+Iteration 1
++++ killed by SIGUSR1 +++
+rt_sigaction(SIGUSR1, {sa_handler=0x56354e9941d9, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f29939a2a20}, NULL, 8) = -1 EINVAL (Invalid argument) (INJECTED)
+make: *** [Makefile:26: check-signals] Error 1
+make: Leaving directory '/home/user/work/shepkin/lab07-acceptance/lab07/sources'
+PASS 7 RPM spec check and dependency
+PASS 7 successful RPM and check log
+PASS 7 mutated reference and restored build
+PASS 7 missing dependency and final build
+SKIP 7 live Hasher build (configure LAB07_GEAR_DIR, LAB07_HASHER_DIR, LAB07_APT_CONFIG)
+PASS=21 FAIL=1 SKIP=2
