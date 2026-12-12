@@ -1,0 +1,23 @@
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libc.so.6>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/gconv/gconv-modules.cache>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_TELEPHONE>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_ADDRESS>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_NAME>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_PAPER>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_MESSAGES>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_MONETARY>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_COLLATE>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_TIME>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_NUMERIC>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/usr/lib/locale/ru_RU.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_CTYPE>
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/home/user/work/shepkin/lab09-work/lab09/locale-alt/ru_RU.utf8/LC_MESSAGES/shepkin-i18n.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/home/user/work/shepkin/lab09-work/lab09/locale-alt/ru_RU/LC_MESSAGES/shepkin-i18n.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/home/user/work/shepkin/lab09-work/lab09/locale-alt/ru.utf8/LC_MESSAGES/shepkin-i18n.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/home/user/work/shepkin/lab09-work/lab09/locale-alt/ru/LC_MESSAGES/shepkin-i18n.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
++++ exited with 0 +++

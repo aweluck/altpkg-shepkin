@@ -1,0 +1,13 @@
+Welcome to the file counter tool.
+Counting files.
+Results are listed below.
+Count: 1 file
+Count: 2 files
+Count: 4 files
+Count: 5 files
+Count: 11 files
+Count: 12 files
+Count: 14 files
+Count: 21 files
+Count: 22 files
+Count: 25 files

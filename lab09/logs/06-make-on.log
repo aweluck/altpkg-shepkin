@@ -1,0 +1,21 @@
+make  all-recursive
+make[1]: Entering directory '/home/user/work/shepkin/lab09-work/lab09/build-on'
+Making all in src
+make[2]: Entering directory '/home/user/work/shepkin/lab09-work/lab09/build-on/src'
+gcc -DHAVE_CONFIG_H -I. -I../../src -I..  -I.. -DLOCALEDIR='"/home/user/work/shepkin/lab09-work/lab09/install-on/share/locale"'  -Wall -Wextra -g -O2 -MT counter.o -MD -MP -MF .deps/counter.Tpo -c -o counter.o ../../src/counter.c
+mv -f .deps/counter.Tpo .deps/counter.Po
+gcc -Wall -Wextra -g -O2   -o shepkin-i18n counter.o  
+make[2]: Leaving directory '/home/user/work/shepkin/lab09-work/lab09/build-on/src'
+Making all in po
+make[2]: Entering directory '/home/user/work/shepkin/lab09-work/lab09/build-on/po'
+test ! -f ../../po/shepkin-i18n.pot || \
+  test -z "../../po/ru.gmo" || make ../../po/ru.gmo
+make[3]: Entering directory '/home/user/work/shepkin/lab09-work/lab09/build-on/po'
+cd ../../po && rm -f ru.gmo && /usr/bin/msgmerge --for-msgfmt -o ru.1po ru.po shepkin-i18n.pot && /usr/bin/msgfmt -c --statistics --verbose -o ru.gmo ru.1po && rm -f ru.1po
+ru.1po: 5 translated messages.
+make[3]: Leaving directory '/home/user/work/shepkin/lab09-work/lab09/build-on/po'
+touch ../../po/stamp-po
+make[2]: Leaving directory '/home/user/work/shepkin/lab09-work/lab09/build-on/po'
+make[2]: Entering directory '/home/user/work/shepkin/lab09-work/lab09/build-on'
+make[2]: Leaving directory '/home/user/work/shepkin/lab09-work/lab09/build-on'
+make[1]: Leaving directory '/home/user/work/shepkin/lab09-work/lab09/build-on'

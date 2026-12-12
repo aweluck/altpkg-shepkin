@@ -1,0 +1,2 @@
+/usr/bin/shepkin-i18n
+/usr/share/locale/ru/LC_MESSAGES/shepkin-i18n.mo

@@ -1,0 +1,13 @@
+Welcome to the file counter.
+Counting files.
+Ready.
+Count: 1 file(s)
+Count: 2 file(s)
+Count: 4 file(s)
+Count: 5 file(s)
+Count: 11 file(s)
+Count: 12 file(s)
+Count: 14 file(s)
+Count: 21 file(s)
+Count: 22 file(s)
+Count: 25 file(s)

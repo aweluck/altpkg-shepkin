@@ -1,0 +1,6 @@
+cc -Wall -Wextra -DDOMAIN='"shepkin-i18n"' -DLOCALEDIR='"/home/user/work/shepkin/lab09-work/lab09/locale"' src/counter.c -o counter
+xgettext --keyword=_ --keyword=ngettext:1,2 --add-comments=TRANSLATORS --from-code=UTF-8 --package-name=shepkin-i18n --package-version=0.1 --msgid-bugs-address=shepkin@altlinux.org -o po/shepkin-i18n.pot src/counter.c
+msgmerge --update --backup=none po/ru.po po/shepkin-i18n.pot
+touch po/ru.po
+mkdir -p /home/user/work/shepkin/lab09-work/lab09/locale/ru/LC_MESSAGES/
+msgfmt --check --statistics -o /home/user/work/shepkin/lab09-work/lab09/locale/ru/LC_MESSAGES/shepkin-i18n.mo po/ru.po

@@ -1,0 +1,45 @@
+# Russian translations for shepkin-i18n package
+# Русские переводы для пакета shepkin-i18n.
+# Copyright (C) 2026 THE shepkin-i18n'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the shepkin-i18n package.
+# Shepkin V.A. <shepkin@altlinux.org>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: shepkin-i18n 0.1\n"
+"Report-Msgid-Bugs-To: shepkin@altlinux.org\n"
+"POT-Creation-Date: 2026-12-12 10:28+0300\n"
+"PO-Revision-Date: 2026-12-12 10:23+0300\n"
+"Last-Translator: Shepkin V.A. <shepkin@altlinux.org>\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#. TRANSLATORS: Greeting shown before file counts.
+#: src/counter.c:17
+msgid "Welcome to the file counter tool."
+msgstr "Добро пожаловать в программу подсчёта файлов."
+
+#: src/counter.c:18
+msgid "Counting files."
+msgstr "Подсчёт файлов."
+
+#: src/counter.c:19
+msgid "Results are listed below."
+msgstr "Результаты приведены ниже."
+
+#. TRANSLATORS: %d is the number of files.
+#: src/counter.c:22
+#, c-format
+msgid "Count: %d file\n"
+msgid_plural "Count: %d files\n"
+msgstr[0] "Найден %d файл\n"
+msgstr[1] "Найдено %d файла\n"
+msgstr[2] "Найдено %d файлов\n"
+
+#~ msgid "Ready."
+#~ msgstr "Готово."

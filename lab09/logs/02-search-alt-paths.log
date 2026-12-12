@@ -1,0 +1,4 @@
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/home/user/work/shepkin/lab09-work/lab09/locale-alt/ru_RU.utf8/LC_MESSAGES/shepkin-i18n.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/home/user/work/shepkin/lab09-work/lab09/locale-alt/ru_RU/LC_MESSAGES/shepkin-i18n.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/home/user/work/shepkin/lab09-work/lab09/locale-alt/ru.utf8/LC_MESSAGES/shepkin-i18n.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab09-work/lab09>, "/home/user/work/shepkin/lab09-work/lab09/locale-alt/ru/LC_MESSAGES/shepkin-i18n.mo", O_RDONLY) = -1 ENOENT (Нет такого файла или каталога)

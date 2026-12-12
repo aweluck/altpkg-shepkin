@@ -38,6 +38,7 @@
 /config.rpath
 /ABOUT-NLS
 /m4/
+/build-aux/
 /compile
 /depcomp
 /install-sh
