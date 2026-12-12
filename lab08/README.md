@@ -74,7 +74,7 @@ Autoconf компилирует и компонует временный `confte
 
 В релизе alt2 макрос `%def_enable functional_keys` задаёт включённый режим по умолчанию; `%{subst_enable functional_keys}` передаёт соответствующий аргумент configure. RPM-макрос использует подчёркивание, которое Autoconf нормализует как часть имени параметра. `--rpmbuild-args=--enable=functional_keys` и `--rpmbuild-args=--disable=functional_keys` задают вариант без редактирования spec. Журналы `07-on-build.log`, `07-off-build.log` содержат противоположные аргументы, а SHA-256 spec совпадает. RPM сохранены отдельно в `lab08-rpm-output/on` и `lab08-rpm-output/off`. Протоколы установленных программ записаны в `07-installed-on.typescript`, `07-installed-off.typescript`.
 
-Предназначенный для публикации адрес GEAR: https://github.com/aweluck/shepkin-keyscan (ветка dev). Локальный GEAR-репозиторий содержит историю релизов и коммит `9fa194932a75f3716be9ddc3bd040183f527d6ec`. API GitHub при создании репозитория вернул HTTP 403, попытка push — Repository not found. Полная история отдельного репозитория доступна в `specs/shepkin-keyscan.bundle`; из файла можно получить самостоятельный клон командой `git clone -b dev lab08/specs/shepkin-keyscan.bundle lab08-gear-clone`.
+Опубликованный GEAR-репозиторий: https://github.com/aweluck/shepkin-keyscan (ветка `dev`, коммит `9fa194932a75f3716be9ddc3bd040183f527d6ec`). Первоначально API GitHub вернул HTTP 403 при создании репозитория. После создания репозитория владельцем выполнен `git push -u origin dev`, сохранена история обоих релизов. В свежем клоне GEAR с GitHub выполнены autoreconf, configure и make check, результат PASS 1, FAIL 0, код 0. Журналы `08-gear-remote-autoreconf.log`, `08-gear-remote-configure.log`, `08-gear-remote-check.log` и `.rc`. Резервная копия истории также доступна в `specs/shepkin-keyscan.bundle`.
 
 ## 8. Автоматизированная приёмка
 
@@ -90,8 +90,11 @@ Autoconf компилирует и компонует временный `confte
 | Удалена обязательная проверка ncursesw (только проверочный клон) | 25 | 10 | 0 | 1 |
 | После `git restore` | 35 | 0 | 0 | 0 |
 | Без передачи путей к изолированным окружениям и GEAR | 29 | 0 | 6 | 0 |
+| Два свежих клона непосредственно с GitHub | 35 | 0 | 0 | 0 |
 
 В отрицательном прогоне выведен `FAIL 2 mandatory library check and exit code`; остальные отказы связаны с последствиями отсутствия `-lncursesw` и отличием от GEAR-профиля. Восстановление исходника возвратило все 35 PASS. Изменённая копия не публиковалась. Журналы `08-acceptance-pass.log`, `08-acceptance-fail.log`, `08-acceptance-restored.log`, `08-acceptance-skip.log` и соответствующие `.rc` сохранены. Исходный комплект полного клона проверен через `git ls-files`; файлы Autotools, порождаемые во время настройки и сборки, в отслеживаемых каталогах отсутствуют.
+
+После прямой публикации GEAR оба репозитория заново клонированы с GitHub в каталоги `lab08-final-remote-acceptance` и `lab08-gear-remote-acceptance`. Повторный полный сценарий с доступными окружениями Hasher и свежим GEAR-клоном дал **PASS=35 FAIL=0 SKIP=0**, код 0 (`08-remote-both-check.log`, `08-remote-both-check.rc`). Проверены совпадение исходных файлов и spec с отдельным опубликованным пакетом, работа установленных вариантов RPM и отсутствие порождаемых файлов в Git. Все восемь заданий завершены.
 
 ## Сопоставление средств сборки
 

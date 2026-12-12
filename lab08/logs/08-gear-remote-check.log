@@ -1,0 +1,20 @@
+gcc -DHAVE_CONFIG_H -I.    -Wall -Wextra -g -O2 -MT keyscan.o -MD -MP -MF .deps/keyscan.Tpo -c -o keyscan.o keyscan.c
+mv -f .deps/keyscan.Tpo .deps/keyscan.Po
+gcc -Wall -Wextra -g -O2   -o keyscan keyscan.o  -lncursesw 
+make  check-TESTS
+make[1]: Entering directory '/home/user/work/shepkin/lab08-gear-remote-acceptance'
+make[2]: Entering directory '/home/user/work/shepkin/lab08-gear-remote-acceptance'
+PASS: test-no-terminal.sh
+============================================================================
+Testsuite summary for keyscan 0.1
+============================================================================
+# TOTAL: 1
+# PASS:  1
+# SKIP:  0
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+============================================================================
+make[2]: Leaving directory '/home/user/work/shepkin/lab08-gear-remote-acceptance'
+make[1]: Leaving directory '/home/user/work/shepkin/lab08-gear-remote-acceptance'
