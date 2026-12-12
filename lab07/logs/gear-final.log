@@ -1,0 +1,125 @@
+<86>Dec 12 03:57:05 userdel[520097]: delete user 'rooter'
+<86>Dec 12 03:57:05 userdel[520097]: removed shadow group 'rooter' owned by 'rooter'
+<86>Dec 12 03:57:06 groupadd[520104]: group added to /etc/group: name=rooter, GID=1003
+<86>Dec 12 03:57:06 groupadd[520104]: group added to /etc/gshadow: name=rooter
+<86>Dec 12 03:57:06 useradd[520110]: new user: name=rooter, UID=1003, GID=1003, home=/root, shell=/bin/bash, from=none
+<86>Dec 12 03:57:06 userdel[520120]: delete user 'builder'
+<86>Dec 12 03:57:06 userdel[520120]: removed group 'builder' owned by 'builder'
+<86>Dec 12 03:57:06 groupadd[520127]: group added to /etc/group: name=builder, GID=1004
+<86>Dec 12 03:57:06 groupadd[520127]: group added to /etc/gshadow: name=builder
+<86>Dec 12 03:57:06 groupadd[520127]: new group: name=builder, GID=1004
+<86>Dec 12 03:57:06 useradd[520133]: new user: name=builder, UID=1004, GID=1004, home=/usr/src, shell=/bin/bash, from=none
+<13>Dec 12 03:57:06 rpmi: strace-7.0-alt1 p11+416538.100.1.1 1777310083 installed
+Building target platforms: x86_64
+Building for target x86_64
+Wrote: /usr/src/in/srpm/shepkin-tracing-1.0-alt1.src.rpm (w1.gzdio)
+Installing shepkin-tracing-1.0-alt1.src.rpm
+Building target platforms: x86_64
+Building for target x86_64
+Executing(%prep): /bin/sh -e /usr/src/tmp/rpmb-tmp.SGCORm
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ rm -rf shepkin-tracing-1.0
++ echo 'Source #0 (shepkin-tracing-1.0.tar.gz):'
+Source #0 (shepkin-tracing-1.0.tar.gz):
++ /usr/bin/gzip -dc /usr/src/RPM/SOURCES/shepkin-tracing-1.0.tar.gz
++ /bin/tar -xf -
++ cd shepkin-tracing-1.0
++ /bin/chmod -c -Rf u+rwX,go-w .
++ exit 0
+Executing(%build): /bin/sh -e /usr/src/tmp/rpmb-tmp.jUHdlj
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd shepkin-tracing-1.0
++ make -j2 -C sources
+make: Entering directory '/usr/src/RPM/BUILD/shepkin-tracing-1.0/sources'
+cc -Wall -Wextra -g -o signals signals.c
+make: Leaving directory '/usr/src/RPM/BUILD/shepkin-tracing-1.0/sources'
++ exit 0
+Executing(%install): /bin/sh -e /usr/src/tmp/rpmb-tmp.qnBFlG
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ /bin/chmod -Rf u+rwX -- /usr/src/tmp/shepkin-tracing-buildroot
++ :
++ /bin/rm -rf -- /usr/src/tmp/shepkin-tracing-buildroot
++ PATH=/usr/libexec/rpm-build:/usr/src/bin:/usr/bin:/bin:/usr/local/bin:/usr/games
++ cd shepkin-tracing-1.0
++ install -Dm755 sources/signals /usr/src/tmp/shepkin-tracing-buildroot/usr/bin/shepkin-tracing
++ /usr/lib/rpm/brp-alt
+Cleaning files in /usr/src/tmp/shepkin-tracing-buildroot (auto)
+Verifying and fixing files in /usr/src/tmp/shepkin-tracing-buildroot (binconfig,pkgconfig,libtool,desktop,gnuconfig)
+Checking contents of files in /usr/src/tmp/shepkin-tracing-buildroot/ (default)
+Compressing files in /usr/src/tmp/shepkin-tracing-buildroot (auto)
+Verifying ELF objects in /usr/src/tmp/shepkin-tracing-buildroot (arch=normal,fhs=normal,lfs=relaxed,lint=relaxed,rpath=normal,stack=normal,textrel=normal,unresolved=normal)
+Splitting links to aliased files under /{,s}bin in /usr/src/tmp/shepkin-tracing-buildroot
+Executing(%check): /bin/sh -e /usr/src/tmp/rpmb-tmp.dQII0c
++ umask 022
++ /bin/mkdir -p /usr/src/RPM/BUILD
++ cd /usr/src/RPM/BUILD
++ cd shepkin-tracing-1.0
++ make -C sources check
+make: Entering directory '/usr/src/RPM/BUILD/shepkin-tracing-1.0/sources'
+bash ../check/test-signals.sh
+normal PASS exit=0
+Iteration 1
+read=1
+Iteration 2
+read=1
+Iteration 3
+read=1
+Completed
+read-error PASS exit=0
+Iteration 1
+read=-1
+Iteration 2
+read=1
+Iteration 3
+read=1
+Completed
+read(4, 0x7ffe959475ef, 1)              = -1 EIO (Input/output error) (INJECTED)
+signals PASS exit=0
+Iteration 1
+SIGUSR1
+read=0
+SIGUSR2
+Iteration 2
+read=1
+SIGUSR2
+Stopped
+read(4, "", 1)                          = 0 (INJECTED)
+../check/test-signals.sh: line 10: 521186 User defined signal 1   strace -o "$label.trace" "$@" "$program"
+missing-handler PASS exit=138
+SIGUSR1 handler failed
+Iteration 1
++++ killed by SIGUSR1 +++
+rt_sigaction(SIGUSR1, {sa_handler=0x55ab13f771d9, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f8d6b895a20}, NULL, 8) = -1 EINVAL (Invalid argument) (INJECTED)
+make: Leaving directory '/usr/src/RPM/BUILD/shepkin-tracing-1.0/sources'
++ exit 0
+Processing files: shepkin-tracing-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.oO4s7L
+find-provides: running scripts (debuginfo,lib,pam,perl,pkgconfig,python,python3,shell,sysusers)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.Px72LL
+find-requires: running scripts (cpp,debuginfo,files,lib,pam,perl,pkgconfig,pkgconfiglib,python,python3,rpmlib,shebang,shell,static,symlinks,systemd-services)
+Requires: /lib64/ld-linux-x86-64.so.2, libc.so.6(GLIBC_2.2.5)(64bit), libc.so.6(GLIBC_2.34)(64bit), libc.so.6(GLIBC_2.4)(64bit), rtld(GNU_HASH)
+Finding debuginfo files (using /usr/lib/rpm/find-debuginfo-files)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.UBHJHZ
+Creating shepkin-tracing-debuginfo package
+Processing files: shepkin-tracing-debuginfo-1.0-alt1
+Finding Provides (using /usr/lib/rpm/find-provides)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.7ODElD
+find-provides: running scripts (debuginfo)
+Finding Requires (using /usr/lib/rpm/find-requires)
+Executing(+autodep): /bin/sh -e /usr/src/tmp/rpmb-autodep.cWqcKW
+find-requires: running scripts (debuginfo)
+Requires: shepkin-tracing = 1.0-alt1, /usr/lib/debug/lib64/ld-linux-x86-64.so.2.debug, debug64(libc.so.6)
+Wrote: /usr/src/RPM/SRPMS/shepkin-tracing-1.0-alt1.src.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/shepkin-tracing-1.0-alt1.x86_64.rpm (w2.lzdio)
+Wrote: /usr/src/RPM/RPMS/x86_64/shepkin-tracing-debuginfo-1.0-alt1.x86_64.rpm (w2.lzdio)
+0.97user 0.49system 0:05.82elapsed 25%CPU (0avgtext+0avgdata 23336maxresident)k
+0inputs+1216outputs (0major+149178minor)pagefaults 0swaps

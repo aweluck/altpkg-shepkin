@@ -1,0 +1,20 @@
+write(3, "12345", 5)                    = 5
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450]
+ > /home/user/work/shepkin/lab07-work/lab07/sources/levels(work+0x90) [0x1259]
+ > /home/user/work/shepkin/lab07-work/lab07/sources/levels(main+0x8) [0x12f3]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b]
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44]
+ > /home/user/work/shepkin/lab07-work/lab07/sources/levels(_start+0x20) [0x1100]
+write(1, "12345\n", 6)                  = 6
+ > /usr/lib64/libc.so.6(__write+0x10) [0x100450]
+ > /usr/lib64/libc.so.6(_IO_file_write@@GLIBC_2.2.5+0x24) [0x82fd4]
+ > /usr/lib64/libc.so.6(new_do_write+0x53) [0x81303]
+ > /usr/lib64/libc.so.6(_IO_do_write@@GLIBC_2.2.5+0x18) [0x820c8]
+ > /usr/lib64/libc.so.6(_IO_file_overflow@@GLIBC_2.2.5+0x102) [0x825f2]
+ > /usr/lib64/libc.so.6(_IO_puts+0x1e9) [0x78319]
+ > /home/user/work/shepkin/lab07-work/lab07/sources/levels(work+0x10a) [0x12d3]
+ > /home/user/work/shepkin/lab07-work/lab07/sources/levels(main+0x8) [0x12f3]
+ > /usr/lib64/libc.so.6(__libc_start_call_main+0x7b) [0x27c8b]
+ > /usr/lib64/libc.so.6(__libc_start_main@@GLIBC_2.34+0x84) [0x27d44]
+ > /home/user/work/shepkin/lab07-work/lab07/sources/levels(_start+0x20) [0x1100]
++++ exited with 0 +++

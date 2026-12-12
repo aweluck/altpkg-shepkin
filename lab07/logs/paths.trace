@@ -1,0 +1,155 @@
+execve("/bin/ls", ["/bin/ls"], 0x7fff76d33038 /* 65 vars */) = 0
+brk(NULL)                               = 0x55a7aba3a000
+access("/etc/ld.so.preload", R_OK)      = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+newfstatat(3</etc/ld.so.cache>, "", {st_mode=S_IFREG|0644, st_size=89335, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 89335, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7ff830be3000
+close(3</etc/ld.so.cache>)              = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/lib64/libtinfo.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libtinfo.so.6.5>
+read(3</usr/lib64/libtinfo.so.6.5>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+newfstatat(3</usr/lib64/libtinfo.so.6.5>, "", {st_mode=S_IFREG|0644, st_size=213720, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7ff830be1000
+mmap(NULL, 216768, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libtinfo.so.6.5>, 0) = 0x7ff830bac000
+mmap(0x7ff830bbb000, 77824, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libtinfo.so.6.5>, 0xf000) = 0x7ff830bbb000
+mmap(0x7ff830bce000, 57344, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libtinfo.so.6.5>, 0x22000) = 0x7ff830bce000
+mmap(0x7ff830bdc000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libtinfo.so.6.5>, 0x2f000) = 0x7ff830bdc000
+close(3</usr/lib64/libtinfo.so.6.5>)    = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/lib64/libselinux.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libselinux.so.1>
+read(3</usr/lib64/libselinux.so.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+newfstatat(3</usr/lib64/libselinux.so.1>, "", {st_mode=S_IFREG|0644, st_size=188832, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 200248, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libselinux.so.1>, 0) = 0x7ff830b7b000
+mmap(0x7ff830b82000, 122880, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libselinux.so.1>, 0x7000) = 0x7ff830b82000
+mmap(0x7ff830ba0000, 32768, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libselinux.so.1>, 0x25000) = 0x7ff830ba0000
+mmap(0x7ff830ba8000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libselinux.so.1>, 0x2c000) = 0x7ff830ba8000
+mmap(0x7ff830baa000, 7736, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7ff830baa000
+close(3</usr/lib64/libselinux.so.1>)    = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/lib64/libcap.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libcap.so.2.69>
+read(3</usr/lib64/libcap.so.2.69>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\240x\0\0\0\0\0\0"..., 832) = 832
+newfstatat(3</usr/lib64/libcap.so.2.69>, "", {st_mode=S_IFREG|0755, st_size=48072, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 45704, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libcap.so.2.69>, 0) = 0x7ff830b6f000
+mmap(0x7ff830b72000, 20480, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libcap.so.2.69>, 0x3000) = 0x7ff830b72000
+mmap(0x7ff830b77000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libcap.so.2.69>, 0x8000) = 0x7ff830b77000
+mmap(0x7ff830b79000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libcap.so.2.69>, 0xa000) = 0x7ff830b79000
+close(3</usr/lib64/libcap.so.2.69>)     = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libc.so.6>
+read(3</usr/lib64/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0P~\2\0\0\0\0\0"..., 832) = 832
+pread64(3</usr/lib64/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+newfstatat(3</usr/lib64/libc.so.6>, "", {st_mode=S_IFREG|0755, st_size=1946536, ...}, AT_EMPTY_PATH) = 0
+pread64(3</usr/lib64/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0"..., 784, 64) = 784
+mmap(NULL, 1998288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0) = 0x7ff830987000
+mmap(0x7ff8309ad000, 1417216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0x26000) = 0x7ff8309ad000
+mmap(0x7ff830b07000, 348160, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0x180000) = 0x7ff830b07000
+mmap(0x7ff830b5c000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libc.so.6>, 0x1d4000) = 0x7ff830b5c000
+mmap(0x7ff830b62000, 52688, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7ff830b62000
+close(3</usr/lib64/libc.so.6>)          = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/lib64/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/libpcre2-8.so.0.14.0>
+read(3</usr/lib64/libpcre2-8.so.0.14.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 832) = 832
+newfstatat(3</usr/lib64/libpcre2-8.so.0.14.0>, "", {st_mode=S_IFREG|0644, st_size=690912, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 688888, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib64/libpcre2-8.so.0.14.0>, 0) = 0x7ff8308de000
+mmap(0x7ff8308e1000, 483328, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libpcre2-8.so.0.14.0>, 0x3000) = 0x7ff8308e1000
+mmap(0x7ff830957000, 188416, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libpcre2-8.so.0.14.0>, 0x79000) = 0x7ff830957000
+mmap(0x7ff830985000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib64/libpcre2-8.so.0.14.0>, 0xa7000) = 0x7ff830985000
+close(3</usr/lib64/libpcre2-8.so.0.14.0>) = 0
+mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7ff8308dc000
+mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7ff8308d9000
+arch_prctl(ARCH_SET_FS, 0x7ff8308d9800) = 0
+set_tid_address(0x7ff8308d9ad0)         = 500433
+set_robust_list(0x7ff8308d9ae0, 24)     = 0
+rseq(0x7ff8308da120, 0x20, 0, 0x53053053) = 0
+mprotect(0x7ff830b5c000, 16384, PROT_READ) = 0
+mprotect(0x7ff830985000, 4096, PROT_READ) = 0
+mprotect(0x7ff830b79000, 4096, PROT_READ) = 0
+mprotect(0x7ff830ba8000, 4096, PROT_READ) = 0
+mprotect(0x7ff830bdc000, 16384, PROT_READ) = 0
+mprotect(0x55a7aada6000, 8192, PROT_READ) = 0
+mprotect(0x7ff830c31000, 8192, PROT_READ) = 0
+prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+munmap(0x7ff830be3000, 89335)           = 0
+prctl(PR_CAPBSET_READ, CAP_MAC_OVERRIDE) = 1
+prctl(PR_CAPBSET_READ, 0x30 /* CAP_??? */) = -1 EINVAL (Недопустимый аргумент)
+prctl(PR_CAPBSET_READ, CAP_CHECKPOINT_RESTORE) = 1
+prctl(PR_CAPBSET_READ, 0x2c /* CAP_??? */) = -1 EINVAL (Недопустимый аргумент)
+prctl(PR_CAPBSET_READ, 0x2a /* CAP_??? */) = -1 EINVAL (Недопустимый аргумент)
+prctl(PR_CAPBSET_READ, 0x29 /* CAP_??? */) = -1 EINVAL (Недопустимый аргумент)
+statfs("/sys/fs/selinux", 0x7fff6471b2b0) = -1 ENOENT (Нет такого файла или каталога)
+statfs("/selinux", {f_type=EXT2_SUPER_MAGIC, f_bsize=4096, f_blocks=19725557, f_bfree=2526576, f_bavail=1652991, f_files=5021696, f_ffree=4040463, f_fsid={val=[0xbb1939c0, 0xe8d429df]}, f_namelen=255, f_frsize=4096, f_flags=ST_VALID|ST_RELATIME}) = 0
+getrandom("\xd6\x55\x8e\x04\x39\xa7\xab\x3c", 8, GRND_NONBLOCK) = 8
+brk(NULL)                               = 0x55a7aba3a000
+brk(0x55a7aba5b000)                     = 0x55a7aba5b000
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/proc/filesystems", O_RDONLY|O_CLOEXEC) = 3</proc/filesystems>
+newfstatat(3</proc/filesystems>, "", {st_mode=S_IFREG|0444, st_size=0, ...}, AT_EMPTY_PATH) = 0
+read(3</proc/filesystems>, "nodev\tsysfs\nnodev\ttmpfs\nnodev\tbd"..., 1024) = 326
+read(3</proc/filesystems>, "", 1024)    = 0
+close(3</proc/filesystems>)             = 0
+access("/etc/selinux/config", F_OK)     = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = -1 ENOENT (Нет такого файла или каталога)
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION>, "", {st_mode=S_IFREG|0644, st_size=341, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 341, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION>, 0) = 0x7ff830bf8000
+close(3</usr/lib/locale/ru_RU.utf8/LC_IDENTIFICATION>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3</usr/lib64/gconv/gconv-modules.cache>
+newfstatat(3</usr/lib64/gconv/gconv-modules.cache>, "", {st_mode=S_IFREG|0644, st_size=27012, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 27012, PROT_READ, MAP_SHARED, 3</usr/lib64/gconv/gconv-modules.cache>, 0) = 0x7ff830bf1000
+close(3</usr/lib64/gconv/gconv-modules.cache>) = 0
+futex(0x7ff830b6172c, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT>, "", {st_mode=S_IFREG|0644, st_size=23, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 23, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT>, 0) = 0x7ff830bf0000
+close(3</usr/lib/locale/ru_RU.utf8/LC_MEASUREMENT>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_TELEPHONE>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_TELEPHONE>, "", {st_mode=S_IFREG|0644, st_size=52, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 52, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_TELEPHONE>, 0) = 0x7ff830bef000
+close(3</usr/lib/locale/ru_RU.utf8/LC_TELEPHONE>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_ADDRESS>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_ADDRESS>, "", {st_mode=S_IFREG|0644, st_size=165, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 165, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_ADDRESS>, 0) = 0x7ff830bee000
+close(3</usr/lib/locale/ru_RU.utf8/LC_ADDRESS>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_NAME>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_NAME>, "", {st_mode=S_IFREG|0644, st_size=62, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 62, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_NAME>, 0) = 0x7ff830bed000
+close(3</usr/lib/locale/ru_RU.utf8/LC_NAME>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_PAPER>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_PAPER>, "", {st_mode=S_IFREG|0644, st_size=34, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 34, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_PAPER>, 0) = 0x7ff830bec000
+close(3</usr/lib/locale/ru_RU.utf8/LC_PAPER>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_MESSAGES>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_MESSAGES>, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+close(3</usr/lib/locale/ru_RU.utf8/LC_MESSAGES>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, "", {st_mode=S_IFREG|0644, st_size=70, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 70, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES>, 0) = 0x7ff830beb000
+close(3</usr/lib/locale/ru_RU.utf8/LC_MESSAGES/SYS_LC_MESSAGES>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_MONETARY>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_MONETARY>, "", {st_mode=S_IFREG|0644, st_size=294, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 294, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_MONETARY>, 0) = 0x7ff830bea000
+close(3</usr/lib/locale/ru_RU.utf8/LC_MONETARY>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_COLLATE>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_COLLATE>, "", {st_mode=S_IFREG|0644, st_size=2586930, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 2586930, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_COLLATE>, 0) = 0x7ff830600000
+close(3</usr/lib/locale/ru_RU.utf8/LC_COLLATE>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_TIME>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_TIME>, "", {st_mode=S_IFREG|0644, st_size=3416, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 3416, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_TIME>, 0) = 0x7ff830be9000
+close(3</usr/lib/locale/ru_RU.utf8/LC_TIME>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_NUMERIC>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_NUMERIC>, "", {st_mode=S_IFREG|0644, st_size=58, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 58, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_NUMERIC>, 0) = 0x7ff830be8000
+close(3</usr/lib/locale/ru_RU.utf8/LC_NUMERIC>) = 0
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, "/usr/lib/locale/ru_RU.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/ru_RU.utf8/LC_CTYPE>
+newfstatat(3</usr/lib/locale/ru_RU.utf8/LC_CTYPE>, "", {st_mode=S_IFREG|0644, st_size=357584, ...}, AT_EMPTY_PATH) = 0
+mmap(NULL, 357584, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/ru_RU.utf8/LC_CTYPE>, 0) = 0x7ff830881000
+close(3</usr/lib/locale/ru_RU.utf8/LC_CTYPE>) = 0
+ioctl(1</dev/null>, TCGETS, 0x7fff6471b150) = -1 ENOTTY (Неприменимый к данному устройству ioctl)
+openat(AT_FDCWD</home/user/work/shepkin/lab07-work/lab07>, ".", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</home/user/work/shepkin/lab07-work/lab07>
+newfstatat(3</home/user/work/shepkin/lab07-work/lab07>, "", {st_mode=S_IFDIR|0755, st_size=4096, ...}, AT_EMPTY_PATH) = 0
+getdents64(3</home/user/work/shepkin/lab07-work/lab07>, 0x55a7aba423b0 /* 6 entries */, 32768) = 168
+getdents64(3</home/user/work/shepkin/lab07-work/lab07>, 0x55a7aba423b0 /* 0 entries */, 32768) = 0
+close(3</home/user/work/shepkin/lab07-work/lab07>) = 0
+newfstatat(1</dev/null>, "", {st_mode=S_IFCHR|0666, st_rdev=makedev(0x1, 0x3), ...}, AT_EMPTY_PATH) = 0
+ioctl(1</dev/null>, TCGETS, 0x7fff64718bc0) = -1 ENOTTY (Неприменимый к данному устройству ioctl)
+write(1</dev/null>, "check\nlogs\nsources\nspecs\n", 25) = 25
+close(1</dev/null>)                     = 0
+close(2</home/user/work/shepkin/lab07-work/lab07/logs/paths.trace>) = 0
+exit_group(0)                           = ?
++++ exited with 0 +++

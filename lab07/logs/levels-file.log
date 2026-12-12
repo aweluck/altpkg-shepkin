@@ -1,0 +1,2 @@
+sources/levels:        ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=25f6c01c1bcaf0088d70338bda43731d1d32a1a8, for GNU/Linux 3.2.0, with debug_info, not stripped
+sources/levels-static: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, BuildID[sha1]=5f618d059221263d05e9530f819542ce7779b2d3, for GNU/Linux 3.2.0, with debug_info, not stripped

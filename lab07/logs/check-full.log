@@ -1,0 +1,25 @@
+PASS 1 stdout/stderr and call counts
+PASS 1 summary statistics
+PASS 1 monotonically decreasing filters
+PASS 1 descriptor paths and locale
+PASS 1 string length and test environment
+PASS 2 child ratio, execve, PID and SIGCHLD
+PASS 2 compile programs
+PASS 2 debug and stripped stacks
+PASS 3 library and system calls
+PASS 3 static linking
+SKIP 3 ftrace live (administrator resource)
+PASS 3 saved ftrace evidence
+PASS 3 ptrace and gdb restriction
+PASS 4 rand symbols
+PASS 4 three normal and preloaded runs
+PASS 4 preload resolution order
+PASS 5-6 move cases, errors, signals, protection and expected output
+PASS 6 saved loader offset
+PASS 7 four signal tests and expected output
+PASS 7 RPM spec check and dependency
+PASS 7 successful RPM and check log
+PASS 7 mutated reference and restored build
+PASS 7 missing dependency and final build
+PASS 7 live Hasher build
+PASS=23 FAIL=0 SKIP=1

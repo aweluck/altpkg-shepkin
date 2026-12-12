@@ -1,0 +1,8 @@
+Iteration 1
+SIGUSR1
+read=0
+SIGUSR2
+Iteration 2
+read=1
+SIGUSR2
+Stopped

@@ -1,0 +1,46 @@
+arguments exit=2
+Usage: move SOURCE TARGET
+missing exit=3
+open source: No such file or directory
+target absent
+unreadable exit=3
+open source: Permission denied
+source exists
+target absent
+unwritable exit=4
+open target: Permission denied
+source exists
+blocked/target absent
+success exit=0
+source absent
+target exists
+read_error exit=5
+read: Input/output error
+source exists
+target absent
+write_error exit=6
+write: No space left on device
+source exists
+target absent
+close_error exit=7
+close target: Input/output error
+source exists
+target absent
+unlink_error exit=9
+unlink source: Operation not permitted
+source exists
+target exists
+protected exit=9
+unlink source: Operation not permitted
+protected-source exists
+target exists
+unprotected exit=0
+source absent
+target exists
+zero_write exit=6
+write: Input/output error
+source exists
+target absent
+one_signal exit=0
+repeated_signal exit=0
+once=1 repeated=3

@@ -1,0 +1,37 @@
+make: Entering directory '/home/user/work/shepkin/lab07-gear-local-acceptance/sources'
+cc -Wall -Wextra -g -o signals signals.c
+bash ../check/test-signals.sh
+normal PASS exit=0
+Iteration 1
+read=1
+Iteration 2
+read=1
+Iteration 3
+read=1
+Completed
+read-error PASS exit=0
+Iteration 1
+read=-1
+Iteration 2
+read=1
+Iteration 3
+read=1
+Completed
+read(4, 0x7ffedc610a2f, 1)              = -1 EIO (Input/output error) (INJECTED)
+signals PASS exit=0
+Iteration 1
+SIGUSR1
+read=0
+SIGUSR2
+Iteration 2
+read=1
+SIGUSR2
+Stopped
+read(4, "", 1)                          = 0 (INJECTED)
+../check/test-signals.sh: line 10: 526240 User defined signal 1   strace -o "$label.trace" "$@" "$program"
+missing-handler PASS exit=138
+SIGUSR1 handler failed
+Iteration 1
++++ killed by SIGUSR1 +++
+rt_sigaction(SIGUSR1, {sa_handler=0x558669b0d1d9, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fe002f09a20}, NULL, 8) = -1 EINVAL (Invalid argument) (INJECTED)
+make: Leaving directory '/home/user/work/shepkin/lab07-gear-local-acceptance/sources'

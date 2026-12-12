@@ -1,0 +1,8 @@
+atoi('1')                                                                                        = 12345
+strlen('1')                                                                                      = 5
+open('/', 1)                                                                                     = 3
+write(3, 0x564ca76dc004, 5)                                                                      = 5
+close(3)                                                                                         = 0
+snprintf(<void>, 140734852956048, <void>)                                                        = 5
+puts('1')                                                                                        = 6
++++ exited (status 0) +++

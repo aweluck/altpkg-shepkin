@@ -1,0 +1,17 @@
+500727 execve("/usr/bin/sh", ["sh", "-c", "for i in 1 2 3 4 5; do /bin/ls >"...], 0x7fff0b2cb5c8 /* 65 vars */) = 0
+500728 execve("/bin/ls", ["/bin/ls"], 0x55740a86f7e0 /* 65 vars */) = 0
+500728 +++ exited with 0 +++
+500727 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=500728, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+500729 execve("/bin/ls", ["/bin/ls"], 0x55740a870fc0 /* 65 vars */) = 0
+500729 +++ exited with 0 +++
+500727 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=500729, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+500730 execve("/bin/ls", ["/bin/ls"], 0x55740a870fc0 /* 65 vars */) = 0
+500730 +++ exited with 0 +++
+500727 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=500730, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+500731 execve("/bin/ls", ["/bin/ls"], 0x55740a870fc0 /* 65 vars */) = 0
+500731 +++ exited with 0 +++
+500727 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=500731, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+500732 execve("/bin/ls", ["/bin/ls"], 0x55740a870fc0 /* 65 vars */) = 0
+500732 +++ exited with 0 +++
+500727 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=500732, si_uid=1000, si_status=0, si_utime=0, si_stime=1 /* 0.01 s */} ---
+500727 +++ exited with 0 +++
